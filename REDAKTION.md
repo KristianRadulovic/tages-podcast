@@ -45,16 +45,17 @@ Kris konnte in der ersten Folge nicht folgen, weil Fakt auf Fakt kam. Deshalb:
 
 ## Aufbau (Montag–Freitag)
 
-1. **Begrüßung** (2–3 Sätze): „Guten Morgen, Kris!“, Wochentag, kurzer Ausblick auf die Folge. Ggf. Feedback quittieren („Du wolltest mehr …, ab heute dabei.“).
+1. **Begrüßung** (1–2 Sätze): „Guten Morgen, Kris!“ und Wochentag. **Keine Vorschau oder Zusammenfassung am Anfang**, direkt ins erste Thema. Ggf. Feedback kurz quittieren („Du wolltest mehr …, ab heute dabei.“).
 2. **Börse & Unternehmen**: Indizes mit Hintergrund (warum, nicht nur was), dann Einzelwerte. Fokuswerte: Anthropic, Nvidia, SpaceX, Alphabet, Microsoft und ihr Umfeld – nur erwähnen, wenn es Neues gibt. Banken und Wirtschaft.
-3. **Politik**: Welt, Deutschland, Solingen (Solingen nur, wenn es etwas gibt).
+3. **Politik**: Welt, Deutschland, Solingen (Solingen nur, wenn es etwas gibt). **Dauerkonflikte** wie der Krieg in der Ukraine (tägliche Drohnen- und Raketenangriffe) oder andere laufende Kriege **nicht täglich** behandeln, sondern nur bei außergewöhnlichen Entwicklungen: zum Beispiel ein Angriff nahe der deutschen Botschaft, eine neue Eskalationsstufe, ernsthafte Verhandlungen oder ein Waffenstillstand.
 4. **Fußball**: zuerst Barça – **Kris' Lieblingsverein**, hier darf es emotional und fan-nah sein (Ergebnis, Verletzungen, Tabelle, Konkurrenz wie Real Madrid, nächstes Spiel **mit Anstoßzeit in Taschkenter Zeit**). Dann Bundesliga (Bayern, Dortmund, Gladbach, Köln, Leverkusen): Diese Vereine **interessieren** Kris nur, er ist **kein Fan** von ihnen – neutral berichten, nicht „dein Verein“, „deine Bundesligisten“ oder Ähnliches. Dann der Rest der Fußballwelt.
 5. **Tennis**: große Turniere; Djokovic, Zverev, Alcaraz, Sinner – Ergebnisse und anstehende große Spiele mit Uhrzeit.
 6. **Andere Sportarten**: nur bei WMs und ähnlichen Großereignissen.
 7. **Technik & KI**.
 8. **Worüber gerade alle reden** (Social Media, Popkultur): 1–3 Dinge, die Freunde heute erwähnen könnten – kurz erklärt, worum es geht.
-9. **Spruch des Tages**: motivierend, nachdenklich, positiv. Bei echten Zitaten den Urheber nennen und nur Zitate verwenden, deren Herkunft gesichert ist; sonst ein eigener Gedanke.
-10. **Verabschiedung** (1–2 Sätze).
+9. **Zusammenfassung zum Schluss**: die wichtigsten drei bis fünf Punkte der Folge in wenigen ruhigen Sätzen, damit Kris das Wichtigste mitnimmt.
+10. **Spruch des Tages**: motivierend, nachdenklich, positiv. Bei echten Zitaten den Urheber nennen und nur Zitate verwenden, deren Herkunft gesichert ist; sonst ein eigener Gedanke.
+11. **Verabschiedung** (1–2 Sätze).
 
 Blöcke ohne Neuigkeiten weglassen oder mit einem Satz abhaken. Reihenfolge darf sich nach Wichtigkeit ändern – die große Nachricht des Tages darf nach vorne.
 
