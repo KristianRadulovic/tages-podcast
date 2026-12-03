@@ -86,4 +86,4 @@ Nach jeder Folge aktualisieren:
 
 ## Stimme wechseln
 
-Neue kostenlose Stimmen werden beim Vertonen automatisch erkannt und einmalig mit Hörprobe am Anfang der Folge vorgestellt (`scripts/neue_stimmen.py`, bekannte Stimmen in `stimmen.json`). Wünscht Kris im Feedback eine andere Stimme, in `scripts/build.py` den Wert `VOICE` auf den Kurznamen (z. B. `de-DE-…Neural`) setzen.
+Neue kostenlose Stimmen werden beim Vertonen automatisch erkannt und einmalig vorgestellt: Sie liest die ersten ca. zwei Minuten der Folge, danach liest die gewohnte Stimme einfach weiter (`scripts/neue_stimmen.py`, bekannte Stimmen in `stimmen.json`). Wünscht Kris im Feedback eine andere Stimme, in `scripts/build.py` den Wert `VOICE` auf den Kurznamen (z. B. `de-DE-…Neural`) setzen.

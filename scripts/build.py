@@ -22,7 +22,7 @@ import hashlib
 import edge_tts
 from mutagen.mp3 import MP3
 
-from neue_stimmen import finde_neue, hoerprobe, merke
+from neue_stimmen import finde_neue, folge_mit_hoerprobe, merke
 from sprechtext import sprechtext
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -77,23 +77,23 @@ def main():
         stamp = AUDIO / f"{path.stem}.hash"
         if not mp3.exists() or not stamp.exists() or stamp.read_text().strip() != fingerprint:
             print(f"Erzeuge Audio für {path.name} ...")
-            asyncio.run(synthesize(spoken, mp3))
-            stamp.write_text(fingerprint)
-            # Neue Stimme(n)? Dann Hörprobe vor die neueste Folge setzen und Stimmen als bekannt merken
+            fertig = False
+            # Neue Stimme(n)? Dann liest sie den Anfang der neuesten Folge, danach geht es normal weiter
             if neue and path == episoden[0]:
                 try:
-                    intro = AUDIO / f"{path.stem}.intro.mp3"
-                    asyncio.run(hoerprobe(neue, spoken, VOICE, RATE, intro))
-                    mp3.write_bytes(intro.read_bytes() + mp3.read_bytes())
-                    intro.unlink()
+                    asyncio.run(folge_mit_hoerprobe(neue, spoken, VOICE, RATE, mp3))
                     (AUDIO / f"{path.stem}.stimmen").write_text(", ".join(v["ShortName"] for v in neue))
                     merke(alle_stimmen)
-                    print("Hörprobe für neue Stimme(n) eingefügt:", [v["ShortName"] for v in neue])
+                    fertig = True
+                    print("Folge mit Hörprobe neuer Stimme(n):", [v["ShortName"] for v in neue])
                 except Exception as e:
                     print("Hörprobe fehlgeschlagen, Folge ohne Hörprobe:", e)
+            if not fertig:
+                asyncio.run(synthesize(spoken, mp3))
+            stamp.write_text(fingerprint)
         stimmen_info = AUDIO / f"{path.stem}.stimmen"
         if stimmen_info.exists():
-            notes = f"Zu Beginn: Hörprobe neuer Stimme(n) – {stimmen_info.read_text().strip()}\n\n" + notes
+            notes = f"Die ersten Minuten liest eine neue Stimme: {stimmen_info.read_text().strip()}\n\n" + notes
         # Eigene Kennung pro Vertonung, damit Podcast-Apps eine neu vertonte Folge nicht mit der alten verwechseln
         version = stamp.read_text().strip()[:8]
         duration = int(MP3(mp3).info.length)

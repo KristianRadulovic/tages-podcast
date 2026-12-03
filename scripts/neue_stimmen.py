@@ -1,10 +1,10 @@
 """Erkennt neue kostenlose Stimmen, die Deutsch sprechen, und baut eine Hörprobe für den Folgenanfang.
 
 stimmen.json im Repository merkt sich alle bekannten Stimmen. Taucht beim Vertonen einer neuen
-Folge eine unbekannte Stimme auf, wird vor die Folge gesetzt:
-  1. Ankündigung in der aktuellen Stimme
-  2. ein bis zwei Minuten der heutigen Folge in der neuen Stimme
-  3. Überleitung zurück zur aktuellen Stimme
+Folge eine unbekannte Stimme auf, wird die Folge so vertont:
+  1. kurze Ankündigung in der aktuellen Stimme
+  2. die ersten ca. zwei Minuten der Folge in der neuen Stimme
+  3. die aktuelle Stimme liest einfach weiter (kein Neustart)
 Danach gilt die Stimme als bekannt und wird nicht noch einmal angekündigt.
 """
 import json
@@ -53,45 +53,43 @@ def merke(namen: list[str]):
     BEKANNT.write_text(json.dumps(namen, indent=2), encoding="utf-8")
 
 
-def ausschnitt(text: str, woerter: int) -> str:
-    """Die ersten ca. `woerter` Wörter, an einem Satzende abgeschnitten."""
+def teile_text(text: str, woerter: int) -> tuple[str, str]:
+    """Teilt den Text nach ca. `woerter` Wörtern an einem Satzende: (Anfang, Rest)."""
     saetze = re.split(r"(?<=[.!?])\s+", text)
-    out, n = [], 0
-    for s in saetze:
-        out.append(s)
-        n += len(s.split())
+    n = 0
+    for i, satz in enumerate(saetze):
+        n += len(satz.split())
         if n >= woerter:
-            break
-    return " ".join(out)
+            return " ".join(saetze[: i + 1]), " ".join(saetze[i + 1 :])
+    return text, ""
 
 
-async def hoerprobe(neue: list[dict], text: str, stimme: str, tempo: str, ziel: Path):
-    """Schreibt Ankündigung + Hörprobe(n) als MP3 nach `ziel`. Höchstens zwei Stimmen mit Probe."""
+async def folge_mit_hoerprobe(neue: list[dict], text: str, stimme: str, tempo: str, ziel: Path):
+    """Vertont die ganze Folge: kurze Ansage, dann liest die neue Stimme die ersten ca. zwei Minuten,
+    danach liest die gewohnte Stimme ohne Neustart einfach weiter. Höchstens zwei neue Stimmen
+    kommen dran (je ca. eine Minute, nacheinander)."""
     mit_probe = neue[:2]
-    # eine neue Stimme: gut zwei Minuten Probe, zwei Stimmen: je gut eine Minute
-    woerter = 280 if len(mit_probe) == 1 else 140
+    woerter = 280 if len(mit_probe) == 1 else 140  # ca. zwei Minuten insgesamt
     teile = []
 
     if len(neue) == 1:
         ansage = (f"Kurz vorweg, Kris: Es gibt eine neue kostenlose Stimme, {beschreibung(neue[0])}. "
-                  "Damit du direkt vergleichen kannst, hörst du jetzt den Anfang der heutigen Folge mit ihr.")
+                  "Sie liest dir jetzt den Anfang der heutigen Folge vor, danach geht es in gewohnter Stimme weiter. "
+                  "Wenn sie dir besser gefällt, schreib es einfach ins Feedback-Postfach.")
     else:
         liste = "; ".join(beschreibung(v) for v in neue)
         ansage = (f"Kurz vorweg, Kris: Es gibt {len(neue)} neue kostenlose Stimmen: {liste}. "
-                  + ("Du hörst jetzt von den ersten beiden jeweils den Anfang der heutigen Folge."
-                     if len(neue) > 2 else "Du hörst jetzt von beiden jeweils den Anfang der heutigen Folge."))
+                  f"{'Die ersten beiden lesen' if len(neue) > 2 else 'Beide lesen'} dir nacheinander den Anfang der heutigen Folge vor, "
+                  "danach geht es in gewohnter Stimme weiter. Wenn dir eine besser gefällt, schreib es einfach ins Feedback-Postfach.")
     teile.append((ansage, stimme))
 
-    probe = ausschnitt(text, woerter)
-    for i, v in enumerate(mit_probe):
-        name = beschreibung(v).split(",")[0]
-        if i > 0:
-            teile.append((f"Und jetzt dieselbe Stelle mit {name}.", stimme))
-        teile.append((probe, v["ShortName"]))
-
-    teile.append(("Das war die Hörprobe. Wenn dir die neue Stimme besser gefällt, schreib es einfach ins "
-                  "Feedback-Postfach, dann stelle ich um. Und jetzt die Folge in gewohnter Stimme, von vorne.",
-                  stimme))
+    rest = text
+    for v in mit_probe:
+        abschnitt, rest = teile_text(rest, woerter)
+        if abschnitt:
+            teile.append((abschnitt, v["ShortName"]))
+    if rest:
+        teile.append((rest, stimme))
 
     with open(ziel, "wb") as f:
         for i, (t, s) in enumerate(teile):
