@@ -71,14 +71,16 @@ def main():
             print(f"Erzeuge Audio für {path.name} ...")
             asyncio.run(synthesize(text, mp3))
             stamp.write_text(fingerprint)
+        # Eigene Kennung pro Vertonung, damit Podcast-Apps eine neu vertonte Folge nicht mit der alten verwechseln
+        version = stamp.read_text().strip()[:8]
         duration = int(MP3(mp3).info.length)
         date = datetime.strptime(path.stem[:10], "%Y-%m-%d").replace(hour=5, tzinfo=timezone.utc)
         items.append(f"""    <item>
       <title>{html.escape(title)}</title>
       <description>{html.escape(notes or title)}</description>
       <pubDate>{format_datetime(date)}</pubDate>
-      <guid isPermaLink="false">{path.stem}</guid>
-      <enclosure url="{BASE_URL}/audio/{mp3.name}" length="{mp3.stat().st_size}" type="audio/mpeg"/>
+      <guid isPermaLink="false">{path.stem}-{version}</guid>
+      <enclosure url="{BASE_URL}/audio/{mp3.name}?v={version}" length="{mp3.stat().st_size}" type="audio/mpeg"/>
       <itunes:duration>{duration}</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>""")
