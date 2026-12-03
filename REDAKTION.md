@@ -29,14 +29,14 @@ Alles ab `## Quellen` wird nicht vorgelesen, sondern landet in den Shownotes.
 
 ## Länge
 
-- Richtwert 12–20 Minuten (Ingrid, normales Tempo: etwa 140 Wörter pro Minute, also ca. **1.700–2.800 Wörter**).
+- Richtwert 15–25 Minuten (Ingrid, normales Tempo: etwa 140 Wörter pro Minute, also ca. **2.100–3.500 Wörter**).
 - Kris will lieber etwas länger zuhören und dafür gut folgen können, als eine Faktenflut in kurzer Zeit. Die Länge entsteht durch Erklären und Einordnen, nicht durch mehr Meldungen.
 - Ruhiger Tag → kürzer. Nichts strecken, nichts erfinden.
 
 ## Wichtigste Regel: erzählen statt aufzählen (Feedback vom 03.12.)
 
 Kris konnte in der ersten Folge nicht folgen, weil Fakt auf Fakt kam. Deshalb:
-- **Weniger Meldungen, dafür jede richtig.** Pro Themenblock lieber zwei, drei Geschichten mit Zusammenhang als sechs Schlagzeilen. Unwichtiges weglassen oder in einem Halbsatz abhaken.
+- **Themenbreite bleibt erhalten** (Kris will keins der Themen der ersten Folge missen). Nicht Meldungen streichen, sondern jede besser einbetten: Zusammenhang herstellen, verwandte Meldungen zu einer Geschichte verbinden, Übergänge schaffen. Die Folge wird dadurch länger – das ist ausdrücklich in Ordnung. Nur wirklich Belangloses weglassen.
 - **Jede Geschichte so erzählen:** Was ist passiert? Warum ist das so? Was bedeutet es (für Märkte, den Verein, Kris)? Wie geht es weiter?
 - **Höchstens eine, zwei Zahlen pro Geschichte**, und nur die, die man sich merken soll. Zahlen einordnen („das ist der höchste Stand seit dem Sommer“) statt aneinanderreihen.
 - **Daten vermeiden**: relative Angaben („gestern Abend“, „am Dienstag“, „Ende nächster Woche“) statt Kalenderdaten. Ein Datum nur, wenn Kris es sich merken muss (z. B. ein Spiel).
