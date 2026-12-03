@@ -17,6 +17,8 @@ from datetime import datetime, timezone
 from email.utils import format_datetime
 from pathlib import Path
 
+import hashlib
+
 import edge_tts
 from mutagen.mp3 import MP3
 
@@ -26,8 +28,8 @@ DOCS = ROOT / "docs"
 AUDIO = DOCS / "audio"
 
 BASE_URL = os.environ.get("BASE_URL", "https://kristianradulovic.github.io/tages-podcast")
-VOICE = os.environ.get("VOICE", "de-DE-KatjaNeural")
-RATE = os.environ.get("RATE", "+5%")
+VOICE = os.environ.get("VOICE", "de-AT-IngridNeural")
+RATE = os.environ.get("RATE", "+5%")  # Tempo; Stimmen-Liste: edge-tts --list-voices
 TITLE = "Kris' Tages-Podcast"
 DESCRIPTION = "Jeden Tag ein paar Minuten zu deinen Lieblingsthemen, erstellt mit Claude."
 AUTHOR = "Kris"
@@ -57,9 +59,13 @@ def main():
             continue
         title, notes, text = parse(path)
         mp3 = AUDIO / f"{path.stem}.mp3"
-        if not mp3.exists() or mp3.stat().st_mtime < path.stat().st_mtime:
+        # Nur neu vertonen, wenn sich Text, Stimme oder Tempo geändert haben
+        fingerprint = hashlib.sha256(f"{VOICE}|{RATE}|{text}".encode()).hexdigest()
+        stamp = AUDIO / f"{path.stem}.hash"
+        if not mp3.exists() or not stamp.exists() or stamp.read_text().strip() != fingerprint:
             print(f"Erzeuge Audio für {path.name} ...")
             asyncio.run(synthesize(text, mp3))
+            stamp.write_text(fingerprint)
         duration = int(MP3(mp3).info.length)
         date = datetime.strptime(path.stem[:10], "%Y-%m-%d").replace(hour=5, tzinfo=timezone.utc)
         items.append(f"""    <item>
