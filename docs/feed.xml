@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+  <channel>
+    <title>Kris&#x27; Tages-Podcast</title>
+    <link>https://kristianradulovic.github.io/tages-podcast/</link>
+    <language>de</language>
+    <description>Jeden Tag ein paar Minuten zu deinen Lieblingsthemen, erstellt mit Claude.</description>
+    <itunes:author>Kris</itunes:author>
+    <itunes:image href="https://kristianradulovic.github.io/tages-podcast/cover.png"/>
+    <itunes:category text="News"/>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Warum Kaffee wach macht</title>
+      <description>Testfolge – in einer Minute erklärt, wie Koffein die Müdigkeit austrickst.</description>
+      <pubDate>Thu, 03 Dec 2026 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-03</guid>
+      <enclosure url="https://kristianradulovic.github.io/tages-podcast/audio/2026-12-03.mp3" length="440928" type="audio/mpeg"/>
+      <itunes:duration>73</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
