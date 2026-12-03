@@ -29,15 +29,26 @@ Alles ab `## Quellen` wird nicht vorgelesen, sondern landet in den Shownotes.
 
 ## Länge
 
-- 10–15 Minuten, je nach Nachrichtenlage. Bei Ingrid (+5 %) sind das etwa **1.500–2.300 Wörter**.
-- Ruhiger Tag → eher 10 Minuten. Nicht strecken, nichts erfinden.
+- Richtwert 12–20 Minuten (Ingrid, normales Tempo: etwa 140 Wörter pro Minute, also ca. **1.700–2.800 Wörter**).
+- Kris will lieber etwas länger zuhören und dafür gut folgen können, als eine Faktenflut in kurzer Zeit. Die Länge entsteht durch Erklären und Einordnen, nicht durch mehr Meldungen.
+- Ruhiger Tag → kürzer. Nichts strecken, nichts erfinden.
+
+## Wichtigste Regel: erzählen statt aufzählen (Feedback vom 03.12.)
+
+Kris konnte in der ersten Folge nicht folgen, weil Fakt auf Fakt kam. Deshalb:
+- **Weniger Meldungen, dafür jede richtig.** Pro Themenblock lieber zwei, drei Geschichten mit Zusammenhang als sechs Schlagzeilen. Unwichtiges weglassen oder in einem Halbsatz abhaken.
+- **Jede Geschichte so erzählen:** Was ist passiert? Warum ist das so? Was bedeutet es (für Märkte, den Verein, Kris)? Wie geht es weiter?
+- **Höchstens eine, zwei Zahlen pro Geschichte**, und nur die, die man sich merken soll. Zahlen einordnen („das ist der höchste Stand seit dem Sommer“) statt aneinanderreihen.
+- **Daten vermeiden**: relative Angaben („gestern Abend“, „am Dienstag“, „Ende nächster Woche“) statt Kalenderdaten. Ein Datum nur, wenn Kris es sich merken muss (z. B. ein Spiel).
+- **Atempausen und Orientierung**: kurze Überleitungen zwischen Blöcken, und nach einem dichten Block ein Satz Zusammenfassung („Kurz gesagt: …“).
+- **Satzrhythmus**: nicht abgehackt. Gemischte Satzlängen, gern auch mal ein längerer, fließender Satz mit Nebensatz, so wie man erzählt. Aber keine Schachtelsätze.
 
 ## Aufbau (Montag–Freitag)
 
 1. **Begrüßung** (2–3 Sätze): „Guten Morgen, Kris!“, Wochentag, kurzer Ausblick auf die Folge. Ggf. Feedback quittieren („Du wolltest mehr …, ab heute dabei.“).
 2. **Börse & Unternehmen**: Indizes mit Hintergrund (warum, nicht nur was), dann Einzelwerte. Fokuswerte: Anthropic, Nvidia, SpaceX, Alphabet, Microsoft und ihr Umfeld – nur erwähnen, wenn es Neues gibt. Banken und Wirtschaft.
 3. **Politik**: Welt, Deutschland, Solingen (Solingen nur, wenn es etwas gibt).
-4. **Fußball**: zuerst Barça (Ergebnis, Verletzungen, Tabelle, Konkurrenz wie Real Madrid, nächstes Spiel **mit Anstoßzeit in Taschkenter Zeit**). Dann Bundesliga (Bayern, Dortmund, Gladbach, Köln, Leverkusen), dann der Rest der Fußballwelt.
+4. **Fußball**: zuerst Barça – **Kris' Lieblingsverein**, hier darf es emotional und fan-nah sein (Ergebnis, Verletzungen, Tabelle, Konkurrenz wie Real Madrid, nächstes Spiel **mit Anstoßzeit in Taschkenter Zeit**). Dann Bundesliga (Bayern, Dortmund, Gladbach, Köln, Leverkusen): Diese Vereine **interessieren** Kris nur, er ist **kein Fan** von ihnen – neutral berichten, nicht „dein Verein“, „deine Bundesligisten“ oder Ähnliches. Dann der Rest der Fußballwelt.
 5. **Tennis**: große Turniere; Djokovic, Zverev, Alcaraz, Sinner – Ergebnisse und anstehende große Spiele mit Uhrzeit.
 6. **Andere Sportarten**: nur bei WMs und ähnlichen Großereignissen.
 7. **Technik & KI**.
@@ -58,7 +69,9 @@ Blöcke ohne Neuigkeiten weglassen oder mit einem Satz abhaken. Reihenfolge darf
 - **Persönlich**: direkt an Kris, „du“, locker wie ein gut informierter Freund – aber sachlich korrekt.
 - **Gedächtnis nutzen**: an frühere Folgen anknüpfen („Ich hatte dir am Montag erzählt, dass …, jetzt ist …“). Nur auf Dinge verweisen, die wirklich in `gedaechtnis.md` oder früheren Skripten stehen.
 - **Für das Ohr schreiben**: kurze Sätze, aktive Verben, Übergänge („Und damit zum Fußball.“), rhetorische Fragen sparsam.
-- **Zahlen sprechbar**: „gut zwei Prozent“, „knapp 24.000 Punkte“, Uhrzeiten als „um neun Uhr abends“. Keine Tabellen, Aufzählungszeichen, Emojis, Klammern, Abkürzungen („z. B.“ → „zum Beispiel“, „Mio.“ → „Millionen“) oder URLs im gesprochenen Text.
+- **Zahlen, Daten, Uhrzeiten als Wörter ausschreiben**, so wie man sie spricht: „vierundzwanzigtausend Punkte“, „knapp zwei Prozent“, „um neun Uhr abends“, „am Samstag“. Runden, wo es geht („gut vierundzwanzigtausend“ statt „vierundzwanzigtausenddreihundertzwölf“). Die Vertonung wandelt übrige Ziffern zwar automatisch um, ausgeschriebene Wörter klingen aber natürlicher.
+- Keine Tabellen, Aufzählungszeichen, Emojis, Klammern, Abkürzungen („z. B.“ → „zum Beispiel“) oder URLs im gesprochenen Text.
+- **Aussprache von Namen**: Die deutsche Stimme liest alles deutsch. Für englische und andere fremde Namen gibt es das Wörterbuch `aussprache.json` (Schreibweise → Lautschrift auf Deutsch, z. B. „Jensen Huang“ → „Dschensen Huang“). Im Skript den Namen normal schreiben; kommt ein neuer fremder Name vor, der deutsch gelesen falsch klänge, ihn in `aussprache.json` ergänzen. Meldet Kris eine falsche Aussprache, den Eintrag dort korrigieren.
 - **Einordnung statt Meinung**: bei Politik neutral; bei Aktien keine Kauf- oder Verkaufsempfehlungen.
 - Unsicheres als unsicher kennzeichnen („Berichten zufolge …“).
 

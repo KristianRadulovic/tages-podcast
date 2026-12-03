@@ -61,7 +61,8 @@ Wird nach jeder Folge vom täglichen Auftrag aktualisiert (siehe REDAKTION.md).
 ## Was Kris mag / nicht mag
 - Mag: Hintergründe zu Börsenbewegungen, nicht nur Zahlen.
 - Mag: Anstoßzeiten und Spielankündigungen, damit er schauen kann.
-- Stimme: Ingrid, +5 % Tempo (am 03.12. gewählt).
+- Stimme: Ingrid, normales Tempo (am 03.12. von +5 % auf normal geändert).
+- Feedback zur ersten Folge (03.12.): Aufbau, Struktur und Themen sehr gut, Barça-Stil gut. ABER: zu viel Fakt auf Fakt, schwer zu folgen → erzählen statt aufzählen, weniger Zahlen und Daten, darf dafür länger sein. Sätze nicht abgehackt, gern auch mal länger und fließend. Bundesliga-Vereine nur aus Interesse, kein Fan. Auf Aussprache fremder Namen achten.
 
 ## Bisherige Folgen
 - 03.12.2026 – Erste Tagesausgabe „Huang vor dem Senat, Barças Sieg gegen Atlético und Zinsangst an den Märkten“ (ersetzt die Testfolge „Warum Kaffee wach macht“ unter demselben Datum).

@@ -24,7 +24,7 @@ jobs:
           python-version: "3.12"
 
       - name: Pakete installieren
-        run: pip install edge-tts mutagen
+        run: pip install edge-tts mutagen num2words
 
       - name: Audio und Feed erzeugen
         run: python scripts/build.py

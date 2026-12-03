@@ -22,6 +22,8 @@ import hashlib
 import edge_tts
 from mutagen.mp3 import MP3
 
+from sprechtext import sprechtext
+
 ROOT = Path(__file__).resolve().parent.parent
 EPISODES = ROOT / "episodes"
 DOCS = ROOT / "docs"
@@ -29,7 +31,7 @@ AUDIO = DOCS / "audio"
 
 BASE_URL = os.environ.get("BASE_URL", "https://kristianradulovic.github.io/tages-podcast")
 VOICE = os.environ.get("VOICE", "de-AT-IngridNeural")
-RATE = os.environ.get("RATE", "+5%")  # Tempo; Stimmen-Liste: edge-tts --list-voices
+RATE = os.environ.get("RATE", "+0%")  # Tempo; Stimmen-Liste: edge-tts --list-voices
 TITLE = "Kris' Tages-Podcast"
 DESCRIPTION = "Jeden Tag ein paar Minuten zu deinen Lieblingsthemen, erstellt mit Claude."
 AUTHOR = "Kris"
@@ -65,11 +67,12 @@ def main():
         title, notes, text = parse(path)
         mp3 = AUDIO / f"{path.stem}.mp3"
         # Nur neu vertonen, wenn sich Text, Stimme oder Tempo geändert haben
-        fingerprint = hashlib.sha256(f"{VOICE}|{RATE}|{text}".encode()).hexdigest()
+        spoken = sprechtext(text)
+        fingerprint = hashlib.sha256(f"{VOICE}|{RATE}|{spoken}".encode()).hexdigest()
         stamp = AUDIO / f"{path.stem}.hash"
         if not mp3.exists() or not stamp.exists() or stamp.read_text().strip() != fingerprint:
             print(f"Erzeuge Audio für {path.name} ...")
-            asyncio.run(synthesize(text, mp3))
+            asyncio.run(synthesize(spoken, mp3))
             stamp.write_text(fingerprint)
         # Eigene Kennung pro Vertonung, damit Podcast-Apps eine neu vertonte Folge nicht mit der alten verwechseln
         version = stamp.read_text().strip()[:8]
