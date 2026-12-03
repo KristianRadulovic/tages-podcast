@@ -1,0 +1,97 @@
+"""Baut aus den Skripten in episodes/ die MP3-Dateien und den Podcast-Feed.
+
+Jede Folge ist eine Datei episodes/JJJJ-MM-TT.md:
+
+    # Titel der Folge
+    Shownotes: kurze Beschreibung, Quellen, Feedback-Link (optional, eine Zeile)
+
+    Gesprochener Text ...
+
+Läuft in GitHub Actions (siehe .github/workflows/build.yml).
+"""
+import asyncio
+import html
+import os
+import re
+from datetime import datetime, timezone
+from email.utils import format_datetime
+from pathlib import Path
+
+import edge_tts
+from mutagen.mp3 import MP3
+
+ROOT = Path(__file__).resolve().parent.parent
+EPISODES = ROOT / "episodes"
+DOCS = ROOT / "docs"
+AUDIO = DOCS / "audio"
+
+BASE_URL = os.environ.get("BASE_URL", "https://kristianradulovic.github.io/tages-podcast")
+VOICE = os.environ.get("VOICE", "de-DE-KatjaNeural")
+RATE = os.environ.get("RATE", "+5%")
+TITLE = "Kris' Tages-Podcast"
+DESCRIPTION = "Jeden Tag ein paar Minuten zu deinen Lieblingsthemen, erstellt mit Claude."
+AUTHOR = "Kris"
+
+
+def parse(path: Path):
+    lines = path.read_text(encoding="utf-8").strip().splitlines()
+    title = lines[0].lstrip("# ").strip() if lines and lines[0].startswith("#") else path.stem
+    body = lines[1:] if lines and lines[0].startswith("#") else lines
+    notes = ""
+    if body and body[0].lower().startswith("shownotes:"):
+        notes = body[0].split(":", 1)[1].strip()
+        body = body[1:]
+    text = "\n".join(body).strip()
+    return title, notes, text
+
+
+async def synthesize(text: str, target: Path):
+    await edge_tts.Communicate(text, VOICE, rate=RATE).save(str(target))
+
+
+def main():
+    AUDIO.mkdir(parents=True, exist_ok=True)
+    items = []
+    for path in sorted(EPISODES.glob("*.md"), reverse=True):
+        if not re.match(r"\d{4}-\d{2}-\d{2}", path.stem):
+            continue
+        title, notes, text = parse(path)
+        mp3 = AUDIO / f"{path.stem}.mp3"
+        if not mp3.exists() or mp3.stat().st_mtime < path.stat().st_mtime:
+            print(f"Erzeuge Audio für {path.name} ...")
+            asyncio.run(synthesize(text, mp3))
+        duration = int(MP3(mp3).info.length)
+        date = datetime.strptime(path.stem[:10], "%Y-%m-%d").replace(hour=5, tzinfo=timezone.utc)
+        items.append(f"""    <item>
+      <title>{html.escape(title)}</title>
+      <description>{html.escape(notes or title)}</description>
+      <pubDate>{format_datetime(date)}</pubDate>
+      <guid isPermaLink="false">{path.stem}</guid>
+      <enclosure url="{BASE_URL}/audio/{mp3.name}" length="{mp3.stat().st_size}" type="audio/mpeg"/>
+      <itunes:duration>{duration}</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>""")
+
+    feed = f"""<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+  <channel>
+    <title>{html.escape(TITLE)}</title>
+    <link>{BASE_URL}/</link>
+    <language>de</language>
+    <description>{html.escape(DESCRIPTION)}</description>
+    <itunes:author>{AUTHOR}</itunes:author>
+    <itunes:image href="{BASE_URL}/cover.png"/>
+    <itunes:category text="News"/>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:block>Yes</itunes:block>
+{chr(10).join(items)}
+  </channel>
+</rss>
+"""
+    (DOCS / "feed.xml").write_text(feed, encoding="utf-8")
+    (DOCS / ".nojekyll").touch()
+    print(f"Feed mit {len(items)} Folge(n) geschrieben.")
+
+
+if __name__ == "__main__":
+    main()
