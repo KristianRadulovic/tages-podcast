@@ -20,15 +20,16 @@ TEXT = (
 )
 
 VOICE = "de-AT-IngridNeural"
-RATES = ["+0%", "+5%", "+10%", "+15%"]
+RATE = "+5%"
+PITCHES = ["+0Hz", "+4Hz", "+8Hz", "+12Hz"]
 
 
 async def main():
     shutil.rmtree(OUT, ignore_errors=True)
     OUT.mkdir(parents=True)
-    for rate in RATES:
-        name = f"Ingrid {rate.replace('+', 'plus ').replace('%', ' Prozent')}.mp3"
-        await edge_tts.Communicate(TEXT, VOICE, rate=rate).save(str(OUT / name))
+    for pitch in PITCHES:
+        name = f"Ingrid Tonhoehe {pitch.replace('+', 'plus ').replace('Hz', ' Hz')}.mp3"
+        await edge_tts.Communicate(TEXT, VOICE, rate=RATE, pitch=pitch).save(str(OUT / name))
         print("ok", name)
 
 
