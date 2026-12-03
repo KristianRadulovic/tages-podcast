@@ -36,4 +36,5 @@ jobs:
           git add docs
           if [ -f stimmen.json ]; then git add stimmen.json; fi
           git diff --cached --quiet || git commit -m "Audio und Feed aktualisiert"
-          git push
+          # Falls zwischendurch jemand anderes gepusht hat: erst einbinden, dann hochladen (bis zu 3 Versuche)
+          for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done
