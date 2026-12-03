@@ -83,3 +83,7 @@ Nach jeder Folge aktualisieren:
 - **Anstehende Termine**: Spiele, Quartalszahlen, Produktvorstellungen, Wahlen – damit die Folge am Tag davor/danach darauf eingehen kann.
 - **Was Kris mag / nicht mag**: aus dem Feedback abgeleitet.
 - Kompakt halten (max. ~150 Zeilen); Altes zusammenfassen.
+
+## Stimme wechseln
+
+Neue kostenlose Stimmen werden beim Vertonen automatisch erkannt und einmalig mit Hörprobe am Anfang der Folge vorgestellt (`scripts/neue_stimmen.py`, bekannte Stimmen in `stimmen.json`). Wünscht Kris im Feedback eine andere Stimme, in `scripts/build.py` den Wert `VOICE` auf den Kurznamen (z. B. `de-DE-…Neural`) setzen.
