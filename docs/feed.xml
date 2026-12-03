@@ -15,8 +15,8 @@
       <description>Testfolge – in einer Minute erklärt, wie Koffein die Müdigkeit austrickst.</description>
       <pubDate>Thu, 03 Dec 2026 05:00:00 +0000</pubDate>
       <guid isPermaLink="false">2026-12-03</guid>
-      <enclosure url="https://kristianradulovic.github.io/tages-podcast/audio/2026-12-03.mp3" length="440928" type="audio/mpeg"/>
-      <itunes:duration>73</itunes:duration>
+      <enclosure url="https://kristianradulovic.github.io/tages-podcast/audio/2026-12-03.mp3" length="384480" type="audio/mpeg"/>
+      <itunes:duration>64</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
