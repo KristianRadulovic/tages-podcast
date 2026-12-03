@@ -44,6 +44,11 @@ def parse(path: Path):
         notes = body[0].split(":", 1)[1].strip()
         body = body[1:]
     text = "\n".join(body).strip()
+    # Alles ab "## Quellen" wird nicht vorgelesen, sondern an die Shownotes gehängt
+    if "## Quellen" in text:
+        text, sources = text.split("## Quellen", 1)
+        text = text.strip()
+        notes = (notes + "\n\nQuellen:\n" + sources.strip()).strip()
     return title, notes, text
 
 
