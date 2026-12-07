@@ -5,62 +5,68 @@ Wird nach jeder Folge vom täglichen Auftrag aktualisiert (siehe REDAKTION.md).
 ## Laufende Geschichten
 
 ### Börse & Wirtschaft
-- Zinsangst: Fed-Sitzung 8./9.12., Markt erwartet Zinserhöhung (teils Wetten auf großen Schritt); US-Zehnjahresrendite über 5 %, Dollar auf ~21-Monats-Hoch. Leitzins aktuell 3,75–4,00 % (03.12.)
-- EZB: Erhöhung auf 2,75 % am 17.12. erwartet; Euroraum-Inflation Nov. 3,7 % (03.12.)
-- Indizes 03.12.: Dow 51.157 (−0,2 %, Serie von 7 Plus-Tagen gerissen), S&P 500 ~unverändert, Nasdaq +0,3 %. DAX Schluss 25.813 (+0,04 %), Erholung stockt (04.12.)
-- Fed-Entscheidung 09.12.: Markt preist zu ~96 % Erhöhung um 25 Bp. ein. US-Arbeitsmarkt Nov. (04.12.): Konsens ~86.000 Stellen, Quote 4,1 % → in Folge 05.12. Ergebnis nennen (04.12.)
-- Verschlüsselungs-Schreck: NSA-Warnung, KI-Entdeckungen (Berichte über Anthropic-Kryptoanalyse) bedrohen RSA/elliptische Kurven; Big Tech (inkl. Anthropic) ruft zu Post-Quanten-Umstieg auf; Behörden: keine unmittelbare Gefahr. Cybersecurity-Aktien (Secunet +15 %) hoch, Finanzwerte runter (04.12.)
-- Warren Buffett am 01.12. mit 96 gestorben (in Folge 04.12. nachgeholt); CEO Greg Abel, Chairman Howard Buffett (04.12.)
-- Nvidia: Huang am 12.11. zurückgetreten (Affäre, China-Bezug), am 23.11. wieder eingesetzt; Senats-Anhörung 03.12.: räumt Schmuggel von Rechnern mit Nvidia-Chips ein, „aus den Medien erfahren“, „hätte vorsichtiger sein sollen“; Chefjurist Teter widersprach laut AP Teilen früherer Aussagen; Kongress-Untersuchung läuft weiter. Aktie 03.12. −0,8 % auf ~150,6 $ (04.12.)
-- Anthropic: börsennotiert seit 19.11. (Ausgabe 83 $); Amodei verschiebt Pretraining des nächsten Modells auf Januar (Sicherheit), Aktie 30.11. +15,9 % auf ~106 $, 03.12. Rekordhoch; Claude-App für Apple Watch (04.12.)
-- SpaceX (Ticker SPCX, ~140 $): Fusionsgespräche mit Tesla; Tesla-HV 03.12.: Denholm „noch keine Einigung, keine Garantie“, laut CNBC Ziel Einigung vor Weihnachten; Musk wiedergewählt; Cybercab-Verkauf im Dezember. Orbit-Rechenzentren mit Nvidia „Kyber Galaxy“ (04.12.)
-- Commerzbank/Unicredit: Unicredit bald ~46 %, will a.o. HV (evtl. Anfang Januar), Orcel als AR-Chef (03.12.)
-- Bitcoin 03.12. −11 % auf ~52.000 $ (tiefster Stand seit Aug. 2024, ~−40 % seit Jahresbeginn) (04.12.)
+- Fed: Entscheidung Mi 09.12. (Taschkent Do 00:00, PK Warsh 00:30); Markt ~95 % für +25 Bp. auf 4,00–4,25 %. US-Zehnjahresrendite ~5,02 % (07.12.)
+- US-Arbeitsmarkt Nov.: −6.000 Stellen (Konsens ~+86.000), Quote 4,0 %, Vormonate −78.000 revidiert (07.12.)
+- 04.12. (Fr): WSJ-Bericht OpenAI-Umsatz stagniert (~50 Mrd. $ annualisiert, ~20 % unter Q4-Ziel) → S&P 500 −1,5 % (7.297), Nasdaq −2,4 %, Dow −0,8 % (50.761); Woche ~flach. Oracle −9 %, MSFT −3,7 %, Alphabet −2,2 % (07.12.)
+- DAX 04.12.: 25.917 (+0,4 %), Woche ~+2 %, zweite Gewinnwoche; Rheinmetall Spitze (07.12.)
+- EZB: Erhöhung auf 2,75 % am 17.12. erwartet
+- Nvidia: Huang-Affäre/Exportverstöße, Board-Untersuchung seit 08.11.; Senats-Anhörung 03.12.; 04.12. 10-Q verspätet + wesentliche Schwächen in Finanzkontrollen, Aktie −7,8 % auf ~139 $ (nachbörslich weiter −2,7 %); Justizminister Blanche (06.12.): keine Hinweise auf Straftat; 10-Q bis 09.12.; Huang 10.12. vor Geheimdienstausschuss des Repräsentantenhauses (nicht öffentlich) (07.12.)
+- Verschlüsselung: Anthropic-Papiere 01.12., NSA-Warnung 02.12.; gemeinsame Erklärung Anthropic+OpenAI 05.12.: unveröffentlichte Modelle fanden Schwächen in verbreiteter Krypto, keine unmittelbare Gefahr, eigene Post-Quanten-Umstellung bis H1 2027; Reuters 06.12.: NSA erwägt Beschränkungen KI-Kryptoforschung (07.12.)
+- Anthropic (ANT): Börsengang 19.11. (83 $), Fr 04.12. +4 % auf ~126 $ (Rekord); Lock-up-Ende 15.12.; Aufnahme Nasdaq-100 21.12. (07.12.)
+- Bitcoin: Tief ~40.900 $ am 05.12. (tiefster Stand seit Jan. 2024), Erholung auf ~46.500 $ (06.12.); Woche ~−23 % (07.12.)
+- SpaceX (SPCX): Fr ~−5 %; Lock-up-Ende Di 08.12.; Tesla-Fusion: keine Einigung, Ziel vor Weihnachten (07.12.)
+- Commerzbank/Unicredit: Abwicklung 07.12., Unicredit knapp 50 %; a.o. HV 04.02.2027, Orcel will AR-Vorsitz (statt Weidmann); Orlopp: „Lasst euch nicht entmutigen“ (07.12.)
+- Warren Buffett am 01.12. mit 96 gestorben (04.12.)
 
 ### Politik
-- Ukraine: deutsche Botschaft in Kiew beschädigt (02.12.), arbeitet weiter; Nato-Debatte über polnischen Vorschlag, Raketen/Drohnen schon über der Ukraine abzuschießen – Rubio offen, Deutschland zurückhaltend, Rutte: kein Konsens (04.12.)
-- Iran-Krieg seit 28.02.2026; US-Seeblockade; Iran bietet Öffnung der Straße von Hormus binnen 2 Tagen gegen Aufhebung von Blockade und Ölsanktionen; Inflation ~86 %; Brent ~90–95 $ (04.12.)
-- Klima: Erwärmung im November erstmals über 2 Grad (AFP-Auswertung, Monatswert) (04.12.)
-- Deutschland: Spritpreisdeckel ab Januar 2027 beschlossen (02.12.); Innenministerkonferenz Hamburg bis 04.12. (Drohnenabwehr-Strategie, hybride Bedrohungen, Häfen, Böller) – Ergebnisse PK 04.12. mittags → in Folge 05.12. nennen; Dobrindt erwartet kein generelles Böllerverbot, Umfrage 69 % dafür; Schweiz Feuerwerksverbot per Volksabstimmung 29.11.
-- Solingen: SEK-Festnahme Kurfürstenstraße (03.12.); Streit um „Gläserne Werkstatt“, evtl. Entscheidung im Dezember; Klinikum: vertrauliche Spurensicherung (04.12.)
+- Sachsen-Anhalt: MP-Wahl Di 08.12., 9:30 (Taschkent 13:30); Siegmund (AfD) könnte erster AfD-MP werden; AfD 39, CDU+SPD+Grüne+Linke 39, BSW 5 (enthält sich); CDU bleibt 1. Wahlgang fern; Grüne klagen auf Nein-Option (Urteil 07.12.) → Ergebnis in Folge 09.12. (07.12.)
+- Deutschlandtrend: AfD 27, Union 20, Grüne 16, SPD 13; Grünen-Parteitag: Banaszak/Brantner bestätigt, Vermögensteuer ab 100 Mio. (07.12.)
+- IMK-Ergebnisse: Drohnenabwehr-Strategie einstimmig, keine neuen Bunker (U-Bahnhöfe/Tiefgaragen), kein Böllerverbot (vertagt aufs Frühjahr), kein AfD-Verbotsverfahren-Beschluss (07.12.)
+- Iran-Krieg seit 28.02.2026; Irans Hormus-Angebot ohne US-Antwort; US-Regierung gespalten; F-16 vor Oman abgestürzt (evtl. Eigenbeschuss); Tankerangriffe vor Fudschaira; Brent 91,6 $ (07.12.)
+- Gaza: Israel tötet Hamas-Militärchef Nafez Sabih (06.12.)
+- USA: Haushaltsfrist Fr 11.12. (Shutdown-Gefahr, Streit um Iran-Kriegsgeld); Waltz wird Pressesprecher (07.12.)
+- Ukraine: nichts Außergewöhnliches; deutsche Botschaft Kiew beschädigt (02.12.)
+- Solingen: OLG Düsseldorf lehnt Wiederaufnahme im Brandanschlag-Fall 1993 ab (04.12., Beschwerde zum BGH möglich); zwei Großbrände 06.12.; „Gläserne Werkstatt“-Streit offen (07.12.)
 
 ### Fußball
-- Barça: 2:1 gegen Atlético (02.12., vorgezogener 23. Spieltag); Tabellenführer 42 Pkt. (15 Sp.), Real 36, Atlético 34. Yamal: laut mehreren Berichten (Vereinsmitteilung 03.12.) leichte Verletzung hinterer rechter Oberschenkel, Rückkehr ins Training erst nach Weihnachtspause → fehlt vs. Celta, City, Málaga u. a. Koundé laut Medien Fehlalarm, trainierte normal (nicht offiziell). Christensen fraglich, de Jong (Wade), Bardghji (Kreuzband) fehlen. Celta 15. (13 Pkt.), 4 Niederlagen in Folge. CL: Barça 4. (12 Pkt.), City 8. (10) (04.12.)
-- Bundesliga: Nach 11 Spieltagen Dortmund 24, Bayern 23, Freiburg 23; Gladbach Letzter (5 Pkt., 1 Sieg), Köln 10. Bayern ohne Davies, Gnabry. Schalke noch ohne Heimtor; Revierderby erstmals seit ~3,5 Jahren. DFB-Pokal-Achtelfinale: nur Bayern weiter (BVB, Leverkusen, Gladbach, Köln raus) (03.12.)
-- Man City: in 114 von 115 Punkten schuldig (Ende Sept.), Berufung läuft, Anhörung evtl. Mitte Dezember (unbestätigt), Strafe Anfang 2027 erwartet (03.12.)
-- Man United: Platz 19, Trainer Pochettino, Sportdirektor Wilcox weg (01.12.)
-- Man City 2:0 Leeds (Fernández, Haaland), erster Ligasieg seit Mitte Oktober; PL: Arsenal 30, City 26, Liverpool 25 (04.12.)
+- Barça: 4:1 vs Celta (05.12.; Gavi erstes Saisontor, Gordon, Raphinha 2×); 8 Siege in Folge; Tabelle: Barça 45 (16 Sp.), Real 37, Atlético 34, Betis 30. Real 1:1 Bilbao (Tchouaméni Rot), Atlético 5:6 Betis. Verletzt: Pedri (Adduktor, ~2 Wochen, Rückkehr evtl. 19.12. vs Real Sociedad), Yamal (bis nach Weihnachten), Christensen, de Jong, Bardghji; Cancelo fraglich; Koundé fit (07.12.)
+- CL: Barça 4. (12 Pkt.), City 8. (10, nur Tordifferenz); City in PL 1:1 Brentford (07.12.)
+- Bundesliga nach 12 Sp.: BVB 27 (0:1-Derbysieg auf Schalke, Guirassy), Bayern 26 (1:0 Paderborn), Leverkusen 25 (3:1 vs Gladbach, Schick-Hattrick), Freiburg 24; Gladbach Letzter (5); Köln 0:2 in Augsburg (zwei Eigentore); Schalke weiter ohne Heimtor (07.12.)
+- PL: Arsenal 31, City 27, Liverpool 25; Spurs 1:1 Arsenal, Chelsea 3:0 Liverpool; Man United 3:1 Coventry nach Fanprotest (Busblockade), erster Sieg unter Pochettino (07.12.)
+- Man City: 114 von 115 Punkten schuldig, Berufungsanhörung evtl. Mitte Dezember, Urteil 2027
 
 ### Tennis & Sport
-- Zverev beendet 2026 als Nr. 1 (erster Deutscher), erster Grand-Slam-Titel French Open 2026; Interview: Jagd nach dem Titel war mentale Last (04.12.); Alcaraz ATP-Finals-Sieger; Italien Davis-Cup-Sieger (03.12.)
-- Sinner nach Knie-OP (24.11.) raus für Australian Open 2027 (03.12.)
-- Handball-EM Frauen 03.–20.12., Deutschland (Vize-Weltmeister, Trainer Gaugisch) in Gruppe F (Bratislava); vs. Schweden 04.12. – Ergebnis in Folge 05.12.; die letzten 3 Pflichtspiele gegen Schweden verloren
-- F1: Antonelli bereits Weltmeister
+- Zverev Jahres-Nr. 1 (2026: nur zwei Titel, beide Grand Slams – French Open und US Open, Open-Era-Premiere) (07.12.)
+- Sinner nach Knie-OP auf Krücken, Australian Open 2027 ohne ihn, Ausfalldauer unklar; neuer Coach Magnus Norman (07.12.)
+- Handball-EM Frauen: Deutschland 29:23 Schweden, 33:13 Serbien → Gruppensieger, Hauptrunde ab 11.12. in Kattowitz (07.12.)
+- F1: Finale Abu Dhabi – Verstappen Sieger, Piastri, Antonelli; Antonelli Weltmeister (jüngster), Mercedes Konstrukteurs-WM (07.12.)
 
 ### Technik & KI
-- OpenAI schlägt „Superintelligenz-Obergrenzen“ vor (30.11.); Sanders nennt KI „nationalen Notstand“ (02.12.); EU-Kennzeichnungspflicht für KI-Inhalte seit 02.12.
-- Google Gemini 4 Live (02.12.), Google-Brille ab 10.12.; Cursor heißt jetzt „Grok Build“ (SpaceX)
-- Jeff Dean: Discovery Loop sammelt 1,2 Mrd. $ ein (sich selbst verbessernde KI); OpenAI GPT-6.2 Cyber nur für ausgewählte Kunden (04.12.)
+- OpenAI-Umsatzdelle (WSJ), Finanzierungsrunde angeblich auf 20 Mrd. $ gekürzt, IPO 2027 geplant (07.12.)
+- Google-Brille (Samsung, Gemini) ab 10.12., nur USA/Südkorea (07.12.)
+- Gemini 4 seit Ende Nov.; EU-Kennzeichnungspflicht für KI-Inhalte seit 02.12.
+
+### Popkultur
+- Spotify Wrapped: weltweit Bad Bunny (5. Mal), DE Linkin Park, Top-Song DE „Mr. Brightside“ (07.12.)
+- Ralph Siegel mit 81 gestorben (07.12.)
 
 ## Anstehende Termine (Taschkenter Zeit = MEZ + 4 h)
-- 04.12., 18:30: US-Arbeitsmarktbericht November → 05.12. nennen
-- 04.12., 22:00: Handball-EM, Deutschland – Schweden; 06.12., 22:00 vs. Serbien, 08.12., 22:00 vs. Slowakei
-- 04.12., ~16:30: PK Abschluss Innenministerkonferenz → 05.12. nennen
-- 05.12. (Fr→Sa) 00:30: Bayern – Paderborn
-- 05.12., 19:30: Leverkusen – Gladbach, Augsburg – Köln; 22:30 Frankfurt – Bremen
-- 06.12. (Sa→So) 01:00: Barça – Celta Vigo
-- 06.12., 18:00: F1-Finale Abu Dhabi
-- 06.12., 19:30: Schalke – Dortmund; 20:15: Athletic – Real Madrid
-- 08./09.12.: Fed-Sitzung
-- 08.12. (Di→Mi) 01:00: Barça – Manchester City (CL); Bayern – Slavia Prag
-- 09.12. (Mi→Do) 01:00: BVB – Inter, Arsenal – Real Madrid (CL)
-- 10.12.: Google-Brille
-- 11.12.: Darts-WM-Start (bis 03.01.)
-- 12.12., 22:30: Málaga – Barça
+- 08.12., 13:30: MP-Wahl Sachsen-Anhalt
+- 08.12., 22:00: Handball-EM Deutschland – Slowakei
+- 08.12. (Di→Mi) 01:00: Barça – Manchester City (CL, ohne Pedri/Yamal); Bayern – Slavia Prag
+- 09.12.: Nvidia-10-Q-Frist; Broadcom & Adobe Zahlen (nachbörslich)
+- 09.12. (Mi→Do) 00:00: Fed-Entscheidung, 00:30 PK; 01:00: BVB – Inter, Arsenal – Real (CL)
+- 10.12.: Google-Brille; Huang vor House-Geheimdienstausschuss; 18:30 US-Inflation (CPI); Game Awards (Nacht 10./11.); TIME Person of the Year (voraussichtlich); Leverkusen – Beşiktaş (EL)
+- 11.12.: GfdS Wort des Jahres (10 Uhr MEZ); Darts-WM-Start (bis 03.01.); US-Haushaltsfrist; Handball-Hauptrunde
+- 12.12., 22:30: Málaga – Barça; 19:30 BVB – Augsburg, Köln – Leipzig; 22:30 Gladbach – Frankfurt
+- 13.12., 21:30: Hoffenheim – Bayern; 23:30 Bremen – Leverkusen; (Mo) 01:00 Real – Osasuna
+- 15.12.: Anthropic-Lock-up-Ende; Copa del Rey Zaragoza – Barça
 - 17.12.: EZB-Zinsentscheid
-- 27.–30.12.: Six Kings Slam Riad (Alcaraz, Djokovic, Zverev)
+- 19.12.: Barça – Real Sociedad
+- 21.12.: Anthropic im Nasdaq-100
+- 27./28./30.12., 21:30: Six Kings Slam Riad (Alcaraz, Djokovic, Zverev)
 - 31.12.–10.01.: United Cup; Australian Open ab 17.01.2027
-- Offen: GfdS-Wort des Jahres 2026 (Vorjahr am 05.12. bekanntgegeben)
+- 04.02.2027: a.o. HV Commerzbank
 
 ## Was Kris mag / nicht mag
 - Mag: Hintergründe zu Börsenbewegungen, nicht nur Zahlen.
@@ -69,5 +75,7 @@ Wird nach jeder Folge vom täglichen Auftrag aktualisiert (siehe REDAKTION.md).
 - Feedback zur ersten Folge (03.12.): Aufbau, Struktur und Themen sehr gut, Barça-Stil gut. ABER: zu viel Fakt auf Fakt, schwer zu folgen → erzählen statt aufzählen, weniger Zahlen und Daten, darf dafür länger sein. Sätze nicht abgehackt, gern auch mal länger und fließend. Bundesliga-Vereine nur aus Interesse, kein Fan. Auf Aussprache fremder Namen achten.
 
 ## Bisherige Folgen
-- 03.12.2026 – Erste Tagesausgabe „Huang vor dem Senat, Barças Sieg gegen Atlético und Zinsangst an den Märkten“ (ersetzt die Testfolge „Warum Kaffee wach macht“ unter demselben Datum).
-- 04.12.2026 – „Huang unter Druck, Bitcoin im Verschlüsselungsschreck und Sorgen um Lamine Yamal“ (Buffett-Tod nachgeholt). Recherche lief wegen erreichtem Wochenlimit über kleinere Hilfsmodelle.
+- 03.12.2026 – Erste Tagesausgabe „Huang vor dem Senat, Barças Sieg gegen Atlético und Zinsangst an den Märkten“.
+- 04.12.2026 – „Huang unter Druck, Bitcoin im Verschlüsselungsschreck und Sorgen um Lamine Yamal“ (Buffett-Tod nachgeholt).
+- 05./06.12.2026 – keine Folgen erschienen (Wochenende ausgefallen).
+- 07.12.2026 – „OpenAI-Dämpfer, Barças Vier zu eins und eine Woche voller Entscheidungen“ (holt das Wochenende nach, ~24 Min.).
