@@ -101,8 +101,32 @@ def abkuerzungen(text: str) -> str:
     return text
 
 
+# Serbische, bosnische und kroatische Namen (Vučić, Džeko, Đoković ...): Die deutsche Stimme kennt
+# die Sonderzeichen nicht. Wörter mit č, ć, š, ž, đ werden deshalb nach deutschen Lautregeln
+# umgeschrieben (c -> z, v -> w, h -> ch, č/ć -> tsch, dž/đ -> dsch, š -> sch, ž -> sch).
+# Einträge in aussprache.json haben Vorrang, weil sie vorher angewendet werden.
+SUEDSLAWISCH = re.compile(r"\b\w*[čćšžđČĆŠŽĐ]\w*\b")
+
+
+def _suedslawisch_wort(w: str) -> str:
+    regeln = [("dž", "dsch"), ("Dž", "Dsch"), ("đ", "dsch"), ("Đ", "Dsch"), ("lj", "lj"),
+              ("č", "tsch"), ("ć", "tsch"), ("Č", "Tsch"), ("Ć", "Tsch"), ("š", "sch"), ("Š", "Sch"),
+              ("ž", "sch"), ("Ž", "Sch")]
+    # erst die Buchstaben ohne Häkchen, dann die Häkchen-Buchstaben
+    w = re.sub(r"(?<!s)c(?!h)", "z", w).replace("C", "Z")
+    w = w.replace("v", "w").replace("V", "W")
+    w = re.sub(r"(?<![csCSz])h", "ch", w)
+    for a, b in regeln:
+        w = w.replace(a, b)
+    return w
+
+
+def suedslawisch(text: str) -> str:
+    return SUEDSLAWISCH.sub(lambda m: _suedslawisch_wort(m.group(0)), text)
+
+
 def sprechtext(text: str) -> str:
-    return zahlen(abkuerzungen(aussprache(text)))
+    return zahlen(abkuerzungen(suedslawisch(aussprache(text))))
 
 
 if __name__ == "__main__":

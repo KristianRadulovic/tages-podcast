@@ -1,0 +1,45 @@
+name: Aussprache-Test
+
+on:
+  push:
+    branches: [main]
+    paths: ["pruefung/kandidaten.json", "scripts/aussprache_test.py", ".github/workflows/aussprache.yml"]
+  workflow_dispatch:
+    inputs:
+      nur:
+        description: "Nur diese Namen prüfen (mit ; getrennt, leer = alle)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: aussprache
+  cancel-in-progress: true
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Pakete installieren
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install torch --index-url https://download.pytorch.org/whl/cpu
+          pip install openai-whisper edge-tts num2words
+      - name: Aussprache prüfen
+        env:
+          NUR: ${{ github.event.inputs.nur }}
+        run: python scripts/aussprache_test.py
+      - name: Bericht speichern
+        run: |
+          git config user.name "podcast-bot"
+          git config user.email "podcast-bot@users.noreply.github.com"
+          git add pruefung/bericht.md pruefung/ergebnis.json
+          git diff --cached --quiet || git commit -m "Aussprache-Bericht"
+          for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done

@@ -8,3 +8,5 @@ Persönlicher täglicher Audio-Podcast, erstellt mit Claude.
 - Feed: https://kristianradulovic.github.io/tages-podcast/feed.xml
 
 Stimme ändern: in `scripts/build.py` den Wert `VOICE` anpassen, verfügbare Stimmen mit `edge-tts --list-voices` (nicht angebotene Stimmen ersetzt der Dienst stillschweigend).
+
+Aussprache prüfen: Workflow „Aussprache-Test“ (`scripts/aussprache_test.py`, Kandidaten in `pruefung/kandidaten.json`, Bericht in `pruefung/bericht.md`).

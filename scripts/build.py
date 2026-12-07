@@ -3,7 +3,7 @@
 Jede Folge ist eine Datei episodes/JJJJ-MM-TT.md:
 
     # Titel der Folge
-    Shownotes: kurze Beschreibung, Quellen, Feedback-Link (optional, eine Zeile)
+    Shownotes: kurze Beschreibung (optional, eine Zeile)
 
     Gesprochener Text ...
 
@@ -71,11 +71,16 @@ def main():
     for path in episoden:
         title, notes, text = parse(path)
         mp3 = AUDIO / f"{path.stem}.mp3"
-        # Nur neu vertonen, wenn sich Text, Stimme oder Tempo geändert haben
+        # Nur neu vertonen, wenn die Folge fehlt oder ihr Skript (bzw. Stimme/Tempo) geändert wurde.
+        # Änderungen an aussprache.json oder sprechtext.py vertonen alte Folgen bewusst NICHT neu,
+        # sonst tauchen sie in Podcast-Apps als neue Folgen auf.
         spoken = sprechtext(text)
-        fingerprint = hashlib.sha256(f"{VOICE}|{RATE}|{spoken}".encode()).hexdigest()
+        fingerprint = "v2-" + hashlib.sha256(f"{VOICE}|{RATE}|{title}|{text}".encode()).hexdigest()
         stamp = AUDIO / f"{path.stem}.hash"
-        if not mp3.exists() or not stamp.exists() or stamp.read_text().strip() != fingerprint:
+        alter_stempel = stamp.exists() and not stamp.read_text().strip().startswith("v2-")
+        if mp3.exists() and alter_stempel:
+            pass  # Folge aus der Zeit vor dieser Regel: so lassen, wie sie ist
+        elif not mp3.exists() or not stamp.exists() or stamp.read_text().strip() != fingerprint:
             print(f"Erzeuge Audio für {path.name} ...")
             fertig = False
             # Neue Stimme(n)? Dann liest sie den Anfang der neuesten Folge, danach geht es normal weiter
@@ -95,7 +100,7 @@ def main():
         if stimmen_info.exists():
             notes = f"Die ersten Minuten liest eine neue Stimme: {stimmen_info.read_text().strip()}\n\n" + notes
         # Eigene Kennung pro Vertonung, damit Podcast-Apps eine neu vertonte Folge nicht mit der alten verwechseln
-        version = stamp.read_text().strip()[:8]
+        version = stamp.read_text().strip().removeprefix("v2-")[:8]
         duration = int(MP3(mp3).info.length)
         date = datetime.strptime(path.stem[:10], "%Y-%m-%d").replace(hour=5, tzinfo=timezone.utc)
         items.append(f"""    <item>

@@ -68,10 +68,21 @@ Wird nach jeder Folge vom täglichen Auftrag aktualisiert (siehe REDAKTION.md).
 - 31.12.–10.01.: United Cup; Australian Open ab 17.01.2027
 - 04.02.2027: a.o. HV Commerzbank
 
+## Feedback – noch in einer Folge zu erwähnen
+- 07.12.: Feedback künftig direkt im Chat statt in Notion (Notion-Seite abgeschafft).
+- 07.12.: Aussprache noch nicht optimal → strengere Prüfung, automatische Umschrift serbischer/bosnischer Namen, Aussprache-Test per Spracherkennung, viele Wörterbuch-Einträge ergänzt/korrigiert.
+- 07.12.: Mehr Serbien und Bosnien (Kris' Wurzeln): Politik, Fußball, Sport – wenn es etwas Interessantes gibt.
+- 07.12.: Ein, zwei Solingen-Meldungen mehr.
+
+## Feedback – umgesetzt
+- 03.12.: Tempo normal statt +5 %; Zahlen/Daten ausgeschrieben; erzählen statt aufzählen (darf länger sein); fließendere Sätze; Bundesliga neutral, nur Barça als Lieblingsverein; Aussprache-Wörterbuch; keine Vorschau am Anfang, Zusammenfassung am Ende; Dauerkonflikte nur bei Außergewöhnlichem.
+
 ## Was Kris mag / nicht mag
 - Mag: Hintergründe zu Börsenbewegungen, nicht nur Zahlen.
 - Mag: Anstoßzeiten und Spielankündigungen, damit er schauen kann.
+- Wurzeln in Serbien und Bosnien → Nachrichten von dort interessant (07.12.).
 - Stimme: Ingrid, normales Tempo (am 03.12. von +5 % auf normal geändert).
+- Folge 07.12. fand Kris „gut soweit“.
 - Feedback zur ersten Folge (03.12.): Aufbau, Struktur und Themen sehr gut, Barça-Stil gut. ABER: zu viel Fakt auf Fakt, schwer zu folgen → erzählen statt aufzählen, weniger Zahlen und Daten, darf dafür länger sein. Sätze nicht abgehackt, gern auch mal länger und fließend. Bundesliga-Vereine nur aus Interesse, kein Fan. Auf Aussprache fremder Namen achten.
 
 ## Bisherige Folgen
