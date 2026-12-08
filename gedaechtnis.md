@@ -5,30 +5,36 @@ Wird nach jeder Folge vom täglichen Auftrag aktualisiert (siehe REDAKTION.md).
 ## Laufende Geschichten
 
 ### Börse & Wirtschaft
-- Fed: Entscheidung Mi 09.12. (Taschkent Do 00:00, PK Warsh 00:30); Markt ~95 % für +25 Bp. auf 4,00–4,25 %. US-Zehnjahresrendite ~5,02 % (07.12.)
+- 07.12. (Mo): S&P 500 −1,0 % (7.223), Nasdaq −1,5 %, Dow −0,7 % (50.421); DAX −0,45 % (25.799, scheiterte Fr an 26.000), Infineon −3,5 %; Meta +4 % (KI-App Muse in Europa) (08.12.)
+- Fed: Entscheidung Mi 09.12. (Taschkent Do 00:00, PK Warsh 00:30); Markt >90 % für +25 Bp. auf 4,00–4,25 %. US-Zehnjahresrendite ~5,02 % (07.12.)
 - US-Arbeitsmarkt Nov.: −6.000 Stellen (Konsens ~+86.000), Quote 4,0 %, Vormonate −78.000 revidiert (07.12.)
 - 04.12. (Fr): WSJ-Bericht OpenAI-Umsatz stagniert (~50 Mrd. $ annualisiert, ~20 % unter Q4-Ziel) → S&P 500 −1,5 % (7.297), Nasdaq −2,4 %, Dow −0,8 % (50.761); Woche ~flach. Oracle −9 %, MSFT −3,7 %, Alphabet −2,2 % (07.12.)
 - DAX 04.12.: 25.917 (+0,4 %), Woche ~+2 %, zweite Gewinnwoche; Rheinmetall Spitze (07.12.)
 - EZB: Erhöhung auf 2,75 % am 17.12. erwartet
-- Nvidia: Huang-Affäre/Exportverstöße, Board-Untersuchung seit 08.11.; Senats-Anhörung 03.12.; 04.12. 10-Q verspätet + wesentliche Schwächen in Finanzkontrollen, Aktie −7,8 % auf ~139 $ (nachbörslich weiter −2,7 %); Justizminister Blanche (06.12.): keine Hinweise auf Straftat; 10-Q bis 09.12.; Huang 10.12. vor Geheimdienstausschuss des Repräsentantenhauses (nicht öffentlich) (07.12.)
+- Nvidia: Huang-Affäre/Exportverstöße, Board-Untersuchung seit 08.11.; Senats-Anhörung 03.12.; 04.12. 10-Q verspätet + wesentliche Schwächen in Finanzkontrollen, Aktie −7,8 % auf ~139 $ (nachbörslich weiter −2,7 %); Justizminister Blanche (06.12.): keine Hinweise auf Straftat; 10-Q bis 09.12.; Huang 10.12. vor Geheimdienstausschuss des Repräsentantenhauses (nicht öffentlich); Mo 07.12. weitere −5,7 % auf ~131 $ (08.12.)
 - Verschlüsselung: Anthropic-Papiere 01.12., NSA-Warnung 02.12.; gemeinsame Erklärung Anthropic+OpenAI 05.12.: unveröffentlichte Modelle fanden Schwächen in verbreiteter Krypto, keine unmittelbare Gefahr, eigene Post-Quanten-Umstellung bis H1 2027; Reuters 06.12.: NSA erwägt Beschränkungen KI-Kryptoforschung (07.12.)
-- Anthropic (ANT): Börsengang 19.11. (83 $), Fr 04.12. +4 % auf ~126 $ (Rekord); Lock-up-Ende 15.12.; Aufnahme Nasdaq-100 21.12. (07.12.)
+- Anthropic (ANT): Börsengang 19.11. (83 $), Fr 04.12. Rekord ~126 $; Mo 07.12. −8 % auf ~116 $ (laut Fool wegen Amodeis Bremsforderungen; Trainingsverschiebung war am 30.11., Folge 03.12.); Lock-up-Ende 15.12.; Nasdaq-100 21.12. (08.12.)
 - Bitcoin: Tief ~40.900 $ am 05.12. (tiefster Stand seit Jan. 2024), Erholung auf ~46.500 $ (06.12.); Woche ~−23 % (07.12.)
-- SpaceX (SPCX): Fr ~−5 %; Lock-up-Ende Di 08.12.; Tesla-Fusion: keine Einigung, Ziel vor Weihnachten (07.12.)
+- Tesla–SpaceX-Fusion GEPLATZT (07.12., Bewertungsstreit, Tesla-Sonderausschuss aufgelöst); Tesla −10,4 %, SpaceX −2,9 % (~128 $); SpaceX-Lock-up-Ende Di 08.12. (08.12.)
 - Commerzbank/Unicredit: Abwicklung 07.12., Unicredit knapp 50 %; a.o. HV 04.02.2027, Orcel will AR-Vorsitz (statt Weidmann); Orlopp: „Lasst euch nicht entmutigen“ (07.12.)
 - Warren Buffett am 01.12. mit 96 gestorben (04.12.)
 
 ### Politik
-- Sachsen-Anhalt: MP-Wahl Di 08.12., 9:30 (Taschkent 13:30); Siegmund (AfD) könnte erster AfD-MP werden; AfD 39, CDU+SPD+Grüne+Linke 39, BSW 5 (enthält sich); CDU bleibt 1. Wahlgang fern; Grüne klagen auf Nein-Option (Urteil 07.12.) → Ergebnis in Folge 09.12. (07.12.)
+- Sachsen-Anhalt: MP-Wahl Di 08.12., 9:30 (Taschkent 13:30); Siegmund (AfD, 39 Sitze) vs. Zieschang (CDU, jetzt unterstützt von SPD+Grünen, Grimm-Benne zurückgezogen) vs. von Angern (Linke); BSW 5 enthält sich; 42 Stimmen in WG 1–2, im 3. WG einfache Mehrheit, LVerfG: Nein-Option nötig, offen ob Ja>Nein nötig; Proteste in Magdeburg → Ergebnis in Folge 09.12. (08.12.)
+- Rentenpaket: Kabinettsbeschluss auf 2027 verschoben (Streit um abschlagsfreie Rente nach 45 Jahren); Kapitalrente Start 01.01.2028 bleibt (08.12.)
 - Deutschlandtrend: AfD 27, Union 20, Grüne 16, SPD 13; Grünen-Parteitag: Banaszak/Brantner bestätigt, Vermögensteuer ab 100 Mio. (07.12.)
 - IMK-Ergebnisse: Drohnenabwehr-Strategie einstimmig, keine neuen Bunker (U-Bahnhöfe/Tiefgaragen), kein Böllerverbot (vertagt aufs Frühjahr), kein AfD-Verbotsverfahren-Beschluss (07.12.)
-- Iran-Krieg seit 28.02.2026; Irans Hormus-Angebot ohne US-Antwort; US-Regierung gespalten; F-16 vor Oman abgestürzt (evtl. Eigenbeschuss); Tankerangriffe vor Fudschaira; Brent 91,6 $ (07.12.)
+- Iran-Krieg seit 28.02.2026; Iran: mehrere Tanker in Hormus auf Minen gelaufen (unbestätigt), Öl +1 $; US bestätigt F-16 von eigenem Flugzeug getroffen; Demokraten wollen Kriegsgeld im Haushalt begrenzen (08.12.)
+- Israel: Eisenkot verkündet Regierungsbildung (06.12.), Knesset-Abstimmung binnen 7 Tagen; Netanjahu noch im Amt, Neuwahl im Januar möglich (08.12.)
 - Gaza: Israel tötet Hamas-Militärchef Nafez Sabih (06.12.)
 - USA: Haushaltsfrist Fr 11.12. (Shutdown-Gefahr, Streit um Iran-Kriegsgeld); Waltz wird Pressesprecher (07.12.)
 - Ukraine: nichts Außergewöhnliches; deutsche Botschaft Kiew beschädigt (02.12.)
+- Solingen 07.12.: Reizgas in Mensa der Friedrich-Albert-Lange-Schule (Wald), ~70 Betroffene, ~11 im Krankenhaus, Ursache offen; Kellerbrand Hauptstraße: Mordkommission, ein Mann festgenommen (U-Haft beantragt); Klingenhalle 14.12. geschlossen (08.12.)
+- Serbien: Vučić im Sept. als Präsident zurückgetreten; Studentenliste gewann Parlamentswahl 25.10. (140/250); Präsidentenwahl 27.12.: Kandidat Radomir Saičić (65, Chemieprof., SANU), SNS boykottiert; neue Regierung noch nicht gebildet (08.12.)
 - Solingen: OLG Düsseldorf lehnt Wiederaufnahme im Brandanschlag-Fall 1993 ab (04.12., Beschwerde zum BGH möglich); zwei Großbrände 06.12.; „Gläserne Werkstatt“-Streit offen (07.12.)
 
 ### Fußball
+- Barça vs City (CL, Di→Mi 01:00): fehlen Yamal, de Jong, wohl Pedri, Christensen, Cancelo; Fermín López zurück; Raphinha 100. Barça-Tor; City (Maresca) 1 Sieg aus 6; Haaland erstmals vs Barça (08.12.)
 - Barça: 4:1 vs Celta (05.12.; Gavi erstes Saisontor, Gordon, Raphinha 2×); 8 Siege in Folge; Tabelle: Barça 45 (16 Sp.), Real 37, Atlético 34, Betis 30. Real 1:1 Bilbao (Tchouaméni Rot), Atlético 5:6 Betis. Verletzt: Pedri (Adduktor, ~2 Wochen, Rückkehr evtl. 19.12. vs Real Sociedad), Yamal (bis nach Weihnachten), Christensen, de Jong, Bardghji; Cancelo fraglich; Koundé fit (07.12.)
 - CL: Barça 4. (12 Pkt.), City 8. (10, nur Tordifferenz); City in PL 1:1 Brentford (07.12.)
 - Bundesliga nach 12 Sp.: BVB 27 (0:1-Derbysieg auf Schalke, Guirassy), Bayern 26 (1:0 Paderborn), Leverkusen 25 (3:1 vs Gladbach, Schick-Hattrick), Freiburg 24; Gladbach Letzter (5); Köln 0:2 in Augsburg (zwei Eigentore); Schalke weiter ohne Heimtor (07.12.)
@@ -42,16 +48,18 @@ Wird nach jeder Folge vom täglichen Auftrag aktualisiert (siehe REDAKTION.md).
 - F1: Finale Abu Dhabi – Verstappen Sieger, Piastri, Antonelli; Antonelli Weltmeister (jüngster), Mercedes Konstrukteurs-WM (07.12.)
 
 ### Technik & KI
+- OpenAI: Modell soll glatte 4D-Poincaré-Vermutung widerlegt haben (unabhängige Prüfung offen); YouTube: keine Abo-Ausschüttung für reine KI-Musik; Apple erwägt Laden für KI-Agenten (Bloomberg) (08.12.)
 - OpenAI-Umsatzdelle (WSJ), Finanzierungsrunde angeblich auf 20 Mrd. $ gekürzt, IPO 2027 geplant (07.12.)
 - Google-Brille (Samsung, Gemini) ab 10.12., nur USA/Südkorea (07.12.)
 - Gemini 4 seit Ende Nov.; EU-Kennzeichnungspflicht für KI-Inhalte seit 02.12.
 
 ### Popkultur
+- Golden Globes Nominierungen 07.12.: „The Odyssey“ (Nolan) 9, „The Invite“ 7; Serie „Beef“ S2 5; Verleihung 10.01.2027, Host Nikki Glaser (08.12.)
 - Spotify Wrapped: weltweit Bad Bunny (5. Mal), DE Linkin Park, Top-Song DE „Mr. Brightside“ (07.12.)
 - Ralph Siegel mit 81 gestorben (07.12.)
 
 ## Anstehende Termine (Taschkenter Zeit = MEZ + 4 h)
-- 08.12., 13:30: MP-Wahl Sachsen-Anhalt
+- 08.12., 13:30: MP-Wahl Sachsen-Anhalt; SpaceX-Lock-up-Ende
 - 08.12., 22:00: Handball-EM Deutschland – Slowakei
 - 08.12. (Di→Mi) 01:00: Barça – Manchester City (CL, ohne Pedri/Yamal); Bayern – Slavia Prag
 - 09.12.: Nvidia-10-Q-Frist; Broadcom & Adobe Zahlen (nachbörslich)
@@ -61,20 +69,20 @@ Wird nach jeder Folge vom täglichen Auftrag aktualisiert (siehe REDAKTION.md).
 - 12.12., 22:30: Málaga – Barça; 19:30 BVB – Augsburg, Köln – Leipzig; 22:30 Gladbach – Frankfurt
 - 13.12., 21:30: Hoffenheim – Bayern; 23:30 Bremen – Leverkusen; (Mo) 01:00 Real – Osasuna
 - 15.12.: Anthropic-Lock-up-Ende; Copa del Rey Zaragoza – Barça
+- 13.12.: SNS-Parteitag Serbien
 - 17.12.: EZB-Zinsentscheid
 - 19.12.: Barça – Real Sociedad
 - 21.12.: Anthropic im Nasdaq-100
+- 27.12.: Präsidentenwahl Serbien
 - 27./28./30.12., 21:30: Six Kings Slam Riad (Alcaraz, Djokovic, Zverev)
 - 31.12.–10.01.: United Cup; Australian Open ab 17.01.2027
 - 04.02.2027: a.o. HV Commerzbank
 
 ## Feedback – noch in einer Folge zu erwähnen
-- 07.12.: Feedback künftig direkt im Chat statt in Notion (Notion-Seite abgeschafft).
-- 07.12.: Aussprache noch nicht optimal → strengere Prüfung, automatische Umschrift serbischer/bosnischer Namen, Aussprache-Test per Spracherkennung, viele Wörterbuch-Einträge ergänzt/korrigiert.
-- 07.12.: Mehr Serbien und Bosnien (Kris' Wurzeln): Politik, Fußball, Sport – wenn es etwas Interessantes gibt.
-- 07.12.: Ein, zwei Solingen-Meldungen mehr.
+(nichts offen)
 
 ## Feedback – umgesetzt
+- 07.12. (erwähnt in Folge 08.12.): Feedback per Chat statt Notion; Aussprache (strengere Prüfung, Spracherkennungs-Test, serbische Umschrift); mehr Serbien/Bosnien; mehr Solingen.
 - 03.12.: Tempo normal statt +5 %; Zahlen/Daten ausgeschrieben; erzählen statt aufzählen (darf länger sein); fließendere Sätze; Bundesliga neutral, nur Barça als Lieblingsverein; Aussprache-Wörterbuch; keine Vorschau am Anfang, Zusammenfassung am Ende; Dauerkonflikte nur bei Außergewöhnlichem.
 
 ## Was Kris mag / nicht mag
@@ -89,4 +97,5 @@ Wird nach jeder Folge vom täglichen Auftrag aktualisiert (siehe REDAKTION.md).
 - 03.12.2026 – Erste Tagesausgabe „Huang vor dem Senat, Barças Sieg gegen Atlético und Zinsangst an den Märkten“.
 - 04.12.2026 – „Huang unter Druck, Bitcoin im Verschlüsselungsschreck und Sorgen um Lamine Yamal“ (Buffett-Tod nachgeholt).
 - 05./06.12.2026 – keine Folgen erschienen (Wochenende ausgefallen).
+- 08.12.2026 – „Tesla und SpaceX gehen getrennte Wege, Wahltag in Magdeburg und Barça gegen City“ (~19 Min., erster Abschnitt „Aus Serbien“).
 - 07.12.2026 – „OpenAI-Dämpfer, Barças Vier zu eins und eine Woche voller Entscheidungen“ (holt das Wochenende nach, ~24 Min.).
