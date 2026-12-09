@@ -51,11 +51,18 @@ async def hoerprobe(proben, ziel: Path):
     print("ok", ziel)
 
 
+# Kris' Vorschlag (09.12.): "Oull street"
+PROBEN_OULL = [
+    ("An der {} ging es gestern aufwärts.", ["Oull street", "Oull Street", "Oullstriet", "Oull Striet", "Uollstriet"]),
+]
+
+
 async def main():
     shutil.rmtree(OUT, ignore_errors=True)
     OUT.mkdir(parents=True)
     await hoerprobe(PROBEN, OUT / "aussprache-st-sp.mp3")
     await hoerprobe(PROBEN_W, OUT / "aussprache-w.mp3")
+    await hoerprobe(PROBEN_OULL, OUT / "aussprache-oull-street.mp3")
 
 
 asyncio.run(main())
