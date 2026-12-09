@@ -5,7 +5,12 @@ Jede Folge ist eine Datei episodes/JJJJ-MM-TT.md:
     # Titel der Folge
     Shownotes: kurze Beschreibung (optional, eine Zeile)
 
+    ### Kapitelname (optional, wird nicht vorgelesen)
     Gesprochener Text ...
+
+Zeilen mit "### " markieren Kapitel. Daraus entstehen Zeitmarken in der Beschreibung
+(z. B. "03:12 Börse", in vielen Podcast-Apps anklickbar), Kapitel in der MP3 (ID3) und
+eine Kapitel-Datei nach dem Podcasting-2.0-Standard.
 
 Läuft in GitHub Actions (siehe .github/workflows/build.yml).
 """
@@ -18,8 +23,11 @@ from email.utils import format_datetime
 from pathlib import Path
 
 import hashlib
+import json
+import tempfile
 
 import edge_tts
+from mutagen.id3 import CHAP, CTOC, ID3, TIT2, CTOCFlags, ID3NoHeaderError
 from mutagen.mp3 import MP3
 
 from neue_stimmen import finde_neue, folge_mit_hoerprobe, merke
@@ -59,6 +67,83 @@ async def synthesize(text: str, target: Path):
     await edge_tts.Communicate(text, VOICE, rate=RATE).save(str(target))
 
 
+KAPITEL = re.compile(r"^###[ \t]*(.*?)[ \t]*\n+", re.M)
+
+
+def ohne_kapitel(text: str) -> str:
+    """Text ohne Kapitelzeilen. Bleibt für alte Skripte unverändert, damit nachträglich
+    eingefügte Kapitel keine Neuvertonung auslösen."""
+    return KAPITEL.sub("", text).strip()
+
+
+def kapitel_teile(text: str) -> list[tuple[str, str]]:
+    """[(Kapitelname, Text), ...]; Text vor dem ersten Kapitel gehört zu einem Kapitel 'Begrüßung'."""
+    teile, pos, name = [], 0, "Begrüßung"
+    for m in KAPITEL.finditer(text):
+        vorher = text[pos:m.start()].strip()
+        if vorher:
+            teile.append((name, vorher))
+        name, pos = m.group(1), m.end()
+    rest = text[pos:].strip()
+    if rest:
+        teile.append((name, rest))
+    return teile
+
+
+def zeit(sek: float) -> str:
+    sek = int(sek)
+    h, m, s = sek // 3600, sek % 3600 // 60, sek % 60
+    return f"{h}:{m:02d}:{s:02d}" if h else f"{m:02d}:{s:02d}"
+
+
+async def vertone_kapitel(teile: list[tuple[str, str]], target: Path) -> list[dict]:
+    """Vertont Kapitel für Kapitel, hängt die Teile aneinander und liefert die Startzeiten."""
+    marken, start = [], 0.0
+    with tempfile.TemporaryDirectory() as tmp, open(target, "wb") as out:
+        for i, (name, t) in enumerate(teile):
+            teil = Path(tmp) / f"{i}.mp3"
+            await synthesize(sprechtext(t), teil)
+            marken.append({"startTime": round(start, 1), "title": name})
+            start += MP3(teil).info.length
+            out.write(teil.read_bytes())
+    return marken
+
+
+async def miss_kapitel(teile: list[tuple[str, str]], gesamt: float) -> list[dict]:
+    """Für schon vertonte Folgen: Kapitellängen einzeln messen und auf die echte Länge skalieren."""
+    laengen = []
+    with tempfile.TemporaryDirectory() as tmp:
+        for i, (_, t) in enumerate(teile):
+            teil = Path(tmp) / f"{i}.mp3"
+            await synthesize(sprechtext(t), teil)
+            laengen.append(MP3(teil).info.length)
+    faktor = gesamt / sum(laengen) if sum(laengen) else 1
+    marken, start = [], 0.0
+    for (name, _), laenge in zip(teile, laengen):
+        marken.append({"startTime": round(start, 1), "title": name})
+        start += laenge * faktor
+    return marken
+
+
+def kapitel_in_mp3(mp3: Path, marken: list[dict]):
+    """Schreibt die Kapitel als ID3-Kapitel (CHAP/CTOC) in die MP3, z. B. für Apple Podcasts und Overcast."""
+    try:
+        tags = ID3(mp3)
+    except ID3NoHeaderError:
+        tags = ID3()
+    tags.delall("CHAP")
+    tags.delall("CTOC")
+    ende = int(MP3(mp3).info.length * 1000)
+    ids = [f"ch{i}" for i in range(len(marken))]
+    tags.add(CTOC(element_id="toc", flags=CTOCFlags.TOP_LEVEL | CTOCFlags.ORDERED, child_element_ids=ids,
+                  sub_frames=[TIT2(text=["Kapitel"])]))
+    for i, k in enumerate(marken):
+        bis = int(marken[i + 1]["startTime"] * 1000) if i + 1 < len(marken) else ende
+        tags.add(CHAP(element_id=ids[i], start_time=int(k["startTime"] * 1000), end_time=bis,
+                      sub_frames=[TIT2(text=[k["title"]])]))
+    tags.save(mp3, v2_version=3)
+
+
 def main():
     AUDIO.mkdir(parents=True, exist_ok=True)
     items = []
@@ -74,8 +159,12 @@ def main():
         # Nur neu vertonen, wenn die Folge fehlt oder ihr Skript (bzw. Stimme/Tempo) geändert wurde.
         # Änderungen an aussprache.json oder sprechtext.py vertonen alte Folgen bewusst NICHT neu,
         # sonst tauchen sie in Podcast-Apps als neue Folgen auf.
+        teile = kapitel_teile(text)
+        text = ohne_kapitel(text)
         spoken = sprechtext(text)
         fingerprint = "v2-" + hashlib.sha256(f"{VOICE}|{RATE}|{title}|{text}".encode()).hexdigest()
+        kapitel_datei = AUDIO / f"{path.stem}.chapters.json"
+        marken = None
         stamp = AUDIO / f"{path.stem}.hash"
         alter_stempel = stamp.exists() and not stamp.read_text().strip().startswith("v2-")
         if mp3.exists() and alter_stempel:
@@ -93,28 +182,69 @@ def main():
                     print("Folge mit Hörprobe neuer Stimme(n):", [v["ShortName"] for v in neue])
                 except Exception as e:
                     print("Hörprobe fehlgeschlagen, Folge ohne Hörprobe:", e)
+            if not fertig and len(teile) > 1:
+                try:
+                    marken = asyncio.run(vertone_kapitel(teile, mp3))
+                    fertig = True
+                except Exception as e:
+                    print("Vertonung nach Kapiteln fehlgeschlagen, vertone am Stück:", e)
             if not fertig:
                 asyncio.run(synthesize(spoken, mp3))
             stamp.write_text(fingerprint)
+            if kapitel_datei.exists():
+                kapitel_datei.unlink()
+        # Kapitel: bei neuer Vertonung exakt, sonst (alte Folge, nachträglich eingefügte Kapitel) gemessen
+        if len(teile) > 1:
+            gespeichert = json.loads(kapitel_datei.read_text(encoding="utf-8")) if kapitel_datei.exists() else {}
+            schluessel = hashlib.sha256(json.dumps(teile, ensure_ascii=False).encode()).hexdigest()[:12]
+            if marken is None and gespeichert.get("schluessel") == schluessel:
+                marken = gespeichert["chapters"]
+            elif marken is None and not (AUDIO / f"{path.stem}.stimmen").exists():
+                try:
+                    print(f"Miss Kapitel für {path.name} ...")
+                    marken = asyncio.run(miss_kapitel(teile, MP3(mp3).info.length))
+                except Exception as e:
+                    print("Kapitel konnten nicht gemessen werden:", e)
+            if marken and gespeichert.get("schluessel") != schluessel:
+                try:
+                    kapitel_in_mp3(mp3, marken)
+                except Exception as e:
+                    print("ID3-Kapitel fehlgeschlagen:", e)
+                kapitel_datei.write_text(json.dumps({"version": "1.2.0", "schluessel": schluessel, "chapters": marken},
+                                                    ensure_ascii=False, indent=2), encoding="utf-8")
+        elif kapitel_datei.exists():
+            kapitel_datei.unlink()
         stimmen_info = AUDIO / f"{path.stem}.stimmen"
         if stimmen_info.exists():
             notes = f"Die ersten Minuten liest eine neue Stimme: {stimmen_info.read_text().strip()}\n\n" + notes
         # Eigene Kennung pro Vertonung, damit Podcast-Apps eine neu vertonte Folge nicht mit der alten verwechseln
         version = stamp.read_text().strip().removeprefix("v2-")[:8]
+        kapitel_text = ""
+        if marken:
+            kapitel_text = "Kapitel:\n" + "\n".join(f"{zeit(k['startTime'])} {k['title']}" for k in marken)
+            if "\n\nQuellen:\n" in notes:
+                kopf, quellen = notes.split("\n\nQuellen:\n", 1)
+                notes = f"{kopf}\n\n{kapitel_text}\n\nQuellen:\n{quellen}"
+            else:
+                notes = f"{notes}\n\n{kapitel_text}".strip()
+        html_notes = "".join(f"<p>{html.escape(absatz).replace(chr(10), '<br>')}</p>" for absatz in (notes or title).split("\n\n"))
+        kapitel_tag = (f'\n      <podcast:chapters url="{BASE_URL}/audio/{kapitel_datei.name}?v={version}" type="application/json+chapters"/>'
+                       if marken else "")
         duration = int(MP3(mp3).info.length)
         date = datetime.strptime(path.stem[:10], "%Y-%m-%d").replace(hour=5, tzinfo=timezone.utc)
         items.append(f"""    <item>
       <title>{html.escape(title)}</title>
       <description>{html.escape(notes or title)}</description>
+      <content:encoded><![CDATA[{html_notes}]]></content:encoded>
       <pubDate>{format_datetime(date)}</pubDate>
       <guid isPermaLink="false">{path.stem}-{version}</guid>
       <enclosure url="{BASE_URL}/audio/{mp3.name}?v={version}" length="{mp3.stat().st_size}" type="audio/mpeg"/>
       <itunes:duration>{duration}</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>false</itunes:explicit>{kapitel_tag}
     </item>""")
 
     feed = f"""<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:podcast="https://podcastindex.org/namespace/1.0">
   <channel>
     <title>{html.escape(TITLE)}</title>
     <link>{BASE_URL}/</link>

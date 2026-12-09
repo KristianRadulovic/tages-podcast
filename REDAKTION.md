@@ -19,6 +19,12 @@ Notion wird nicht mehr genutzt (seit 07.12.). Kris gibt Feedback direkt als Antw
 # <Titel: die 2–3 wichtigsten Themen, z. B. „Nvidia-Rekord, Barça-Sieg und ein KI-Gesetz“>
 Shownotes: <ein Satz zum Inhalt>
 
+### <Kapitel 1, z. B. „Begrüßung und Börse“>
+
+<gesprochener Text>
+
+### <Kapitel 2, z. B. „Solingen“>
+
 <gesprochener Text>
 
 ## Quellen
@@ -26,6 +32,11 @@ Shownotes: <ein Satz zum Inhalt>
 ```
 
 Alles ab `## Quellen` wird nicht vorgelesen, sondern landet in den Shownotes.
+
+**Kapitel mit Zeitmarken (Wunsch von Kris, 09.12.):** Vor jedem Themenblock eine Zeile `### Kapitelname` (eigene Zeile, danach eine Leerzeile). Diese Zeilen werden nicht vorgelesen. `scripts/build.py` vertont dann Kapitel für Kapitel und schreibt die Startzeiten in die Beschreibung (z. B. „10:38 Barça schlägt Manchester City“, in vielen Podcast-Apps anklickbar), als Kapitel in die MP3 und als Kapitel-Datei in den Feed. So kann Kris Themen überspringen, über die er sich schon informiert hat.
+- Die erste Kapitelzeile steht direkt vor „Guten Morgen“; Begrüßung und erstes Thema bilden ein Kapitel (z. B. „Begrüßung und Börse“).
+- Kapitelnamen kurz und aussagekräftig, mit dem Kern der Geschichte statt nur der Rubrik, wo es passt („Barça schlägt Manchester City“ statt „Fußball“). Etwa acht bis zwölf Kapitel pro Folge: Begrüßung und erstes Thema, Börse, Politik/Welt, Deutschland, Solingen, Aus Serbien und Bosnien, Barça, übriger Fußball, Tennis/anderer Sport, Technik und KI, Worüber alle reden, Zusammenfassung und Spruch.
+- Ein Kapitel beginnt dort, wo der Übergangssatz zum neuen Thema steht („Und damit zum Fußball.“), damit der Sprung sauber klingt.
 
 ## Länge
 
