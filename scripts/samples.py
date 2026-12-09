@@ -16,6 +16,15 @@ VOICE = "de-AT-IngridNeural"
 ZAHLEN = ["eins", "zwei", "drei", "vier", "fünf", "sechs"]
 WORTE = ["Erstes", "Zweites", "Drittes", "Viertes", "Fünftes", "Sechstes", "Siebtes"]
 
+# Englisches w: Die deutsche Stimme liest "W" wie in "Wasser" (also wie ein v). Fürs englische w
+# braucht es ein "U" davor (Feedback 09.12.: "Wall" klang wie das deutsche "Wall").
+PROBEN_W = [
+    ("An der {} ging es gestern aufwärts.", ["Wall Street", "Uollstriet", "Uohlstriet", "Uahlstriet"]),
+    ("Das hat schon {} gesagt.", ["Warren Buffett", "Uorren Baffett", "Uarren Baffett"]),
+    ("Notenbankchef {} erklärt die Entscheidung.", ["Kevin Warsh", "Kewin Uorsch", "Kewin Uahrsch"]),
+    ("Die neue {} kommt im Herbst.", ["Apple Watch", "Äppel Uotsch", "Äppel Uatsch"]),
+]
+
 # (Satz mit {}, [Varianten]) – Reihenfolge = Nummer der Variante
 PROBEN = [
     ("An der {} ging es gestern aufwärts.", ["Wall Street", "Woll Striet", "Wollstriet", "Woll Sstriet"]),
@@ -27,15 +36,12 @@ PROBEN = [
 ]
 
 
-async def main():
-    shutil.rmtree(OUT, ignore_errors=True)
-    OUT.mkdir(parents=True)
+async def hoerprobe(proben, ziel: Path):
     teile = []
-    for i, (satz, varianten) in enumerate(PROBEN):
+    for i, (satz, varianten) in enumerate(proben):
         teile.append(f"{WORTE[i]} Wort.")
         for j, v in enumerate(varianten):
             teile.append(f"Variante {ZAHLEN[j]}: {satz.format(v)}")
-    ziel = OUT / "aussprache-st-sp.mp3"
     with open(ziel, "wb") as f:
         for k, t in enumerate(teile):
             tmp = OUT / f"tmp{k}.mp3"
@@ -43,6 +49,13 @@ async def main():
             f.write(tmp.read_bytes())
             tmp.unlink()
     print("ok", ziel)
+
+
+async def main():
+    shutil.rmtree(OUT, ignore_errors=True)
+    OUT.mkdir(parents=True)
+    await hoerprobe(PROBEN, OUT / "aussprache-st-sp.mp3")
+    await hoerprobe(PROBEN_W, OUT / "aussprache-w.mp3")
 
 
 asyncio.run(main())

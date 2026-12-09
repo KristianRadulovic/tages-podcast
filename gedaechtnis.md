@@ -86,6 +86,8 @@ Wird nach jeder Folge vom täglichen Auftrag aktualisiert (siehe REDAKTION.md).
 ## Feedback – noch in einer Folge zu erwähnen
 - 09.12.: Kapitel mit anklickbaren Zeitmarken in der Beschreibung, um Themen überspringen zu können (umgesetzt in build.py und REDAKTION.md; Folge 09.12. nachträglich mit Kapiteln versehen, ohne Neuvertonung).
 - 09.12.: „Wall Street“ klang wie „Wall Schtreet“ → Wörterbuch auf „Wollstriet“, Regel zu St/Sp am Wortanfang in REDAKTION.md; Hörprobe docs/samples/aussprache-st-sp.mp3 für SpaceX, Spotify, Stories, Stars, App Store (Kris' Auswahl abwarten).
+- 09.12.: Kris hört mit Apple Podcasts; Zeitmarken waren nicht anklickbar → Format HH:MM:SS, Kapitel ≥ 2 Min., Titel ≤ 4 Wörter (Apple-Vorgaben); Kapitel stecken auch in der MP3 (ID3), Apple zeigt sie als Kapitelliste im Player.
+- 09.12.: „Wall“ klang wie das deutsche Wall (W = v) → englisches w als „u“ umschreiben (Uollstriet, Uorren Baffett, Kewin Uorsch, Äppel Uotsch); Hörprobe docs/samples/aussprache-w.mp3.
 
 ## Feedback – umgesetzt
 - 07.12. (erwähnt in Folge 08.12.): Feedback per Chat statt Notion; Aussprache (strengere Prüfung, Spracherkennungs-Test, serbische Umschrift); mehr Serbien/Bosnien; mehr Solingen.
@@ -94,7 +96,7 @@ Wird nach jeder Folge vom täglichen Auftrag aktualisiert (siehe REDAKTION.md).
 ## Was Kris mag / nicht mag
 - Mag: Hintergründe zu Börsenbewegungen, nicht nur Zahlen.
 - Mag: Anstoßzeiten und Spielankündigungen, damit er schauen kann.
-- Will Themen überspringen können, über die er sich am Vortag schon informiert hat → Kapitel/Zeitmarken in jeder Folge (09.12.).
+- Will Themen überspringen können, über die er sich am Vortag schon informiert hat → Kapitel/Zeitmarken in jeder Folge (09.12.). Hört mit Apple Podcasts.
 - Wurzeln in Serbien und Bosnien → Nachrichten von dort interessant (07.12.).
 - Stimme: Ingrid, normales Tempo (am 03.12. von +5 % auf normal geändert).
 - Folge 07.12. fand Kris „gut soweit“.

@@ -91,9 +91,41 @@ def kapitel_teile(text: str) -> list[tuple[str, str]]:
 
 
 def zeit(sek: float) -> str:
+    """Immer HH:MM:SS, so verlangt es Apple Podcasts für Kapitel in der Beschreibung."""
     sek = int(sek)
-    h, m, s = sek // 3600, sek % 3600 // 60, sek % 60
-    return f"{h}:{m:02d}:{s:02d}" if h else f"{m:02d}:{s:02d}"
+    return f"{sek // 3600:02d}:{sek % 3600 // 60:02d}:{sek % 60:02d}"
+
+
+MIN_KAPITEL = 120  # Apple Podcasts: kein Kapitel kürzer als zwei Minuten
+MAX_TITEL = 45     # Apple Podcasts: Titel unter 45 Zeichen, weniger als fünf Wörter
+
+
+def zusammenfassen(marken: list[dict], gesamt: float) -> list[dict]:
+    """Hängt zu kurze Kapitel an das vorherige an (das erste an das nächste), damit Apple die
+    Kapitel annimmt. Titel werden verbunden, solange sie kurz genug bleiben."""
+    def laenge(ms, i):
+        return (ms[i + 1]["startTime"] if i + 1 < len(ms) else gesamt) - ms[i]["startTime"]
+
+    def verbinde(a, b):
+        t = f"{a}, {b}" if "und" in a or "," in a else f"{a} und {b}"
+        return t if len(t) < MAX_TITEL and len(t.split()) < 5 else a
+
+    ms = [dict(m) for m in marken]
+    while len(ms) > 1:
+        kurz = [i for i in range(len(ms)) if laenge(ms, i) < MIN_KAPITEL]
+        if not kurz:
+            break
+        i = kurz[0]
+        if i == 0:
+            ms[1] = {"startTime": 0.0, "title": verbinde(ms[0]["title"], ms[1]["title"])}
+            del ms[0]
+        else:
+            ms[i - 1]["title"] = verbinde(ms[i - 1]["title"], ms[i]["title"])
+            del ms[i]
+    for m in ms:
+        if len(m["title"]) >= MAX_TITEL:
+            m["title"] = m["title"][:MAX_TITEL - 2].rsplit(" ", 1)[0]
+    return ms
 
 
 async def vertone_kapitel(teile: list[tuple[str, str]], target: Path) -> list[dict]:
@@ -196,7 +228,7 @@ def main():
         # Kapitel: bei neuer Vertonung exakt, sonst (alte Folge, nachträglich eingefügte Kapitel) gemessen
         if len(teile) > 1:
             gespeichert = json.loads(kapitel_datei.read_text(encoding="utf-8")) if kapitel_datei.exists() else {}
-            schluessel = hashlib.sha256(json.dumps(teile, ensure_ascii=False).encode()).hexdigest()[:12]
+            schluessel = "k2-" + hashlib.sha256(json.dumps(teile, ensure_ascii=False).encode()).hexdigest()[:12]
             if marken is None and gespeichert.get("schluessel") == schluessel:
                 marken = gespeichert["chapters"]
             elif marken is None and not (AUDIO / f"{path.stem}.stimmen").exists():
@@ -206,6 +238,7 @@ def main():
                 except Exception as e:
                     print("Kapitel konnten nicht gemessen werden:", e)
             if marken and gespeichert.get("schluessel") != schluessel:
+                marken = zusammenfassen(marken, MP3(mp3).info.length)
                 try:
                     kapitel_in_mp3(mp3, marken)
                 except Exception as e:
