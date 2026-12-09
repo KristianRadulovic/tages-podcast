@@ -63,6 +63,13 @@ async def main():
     await hoerprobe(PROBEN, OUT / "aussprache-st-sp.mp3")
     await hoerprobe(PROBEN_W, OUT / "aussprache-w.mp3")
     await hoerprobe(PROBEN_OULL, OUT / "aussprache-oull-street.mp3")
+    # Kris' Wunsch (09.12.): nur "Uoll Street", einzeln und im Satz
+    with open(OUT / "aussprache-uoll-street.mp3", "wb") as f:
+        for k, t in enumerate(["Uoll Street.", "An der Uoll Street ging es gestern aufwärts."]):
+            tmp = OUT / f"tmp{k}.mp3"
+            await edge_tts.Communicate(t, VOICE).save(str(tmp))
+            f.write(tmp.read_bytes())
+            tmp.unlink()
 
 
 asyncio.run(main())
