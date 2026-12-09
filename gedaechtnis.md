@@ -85,6 +85,7 @@ Wird nach jeder Folge vom täglichen Auftrag aktualisiert (siehe REDAKTION.md).
 
 ## Feedback – noch in einer Folge zu erwähnen
 - 09.12.: Kapitel mit anklickbaren Zeitmarken in der Beschreibung, um Themen überspringen zu können (umgesetzt in build.py und REDAKTION.md; Folge 09.12. nachträglich mit Kapiteln versehen, ohne Neuvertonung).
+- 09.12.: „Wall Street“ klang wie „Wall Schtreet“ → Wörterbuch auf „Wollstriet“, Regel zu St/Sp am Wortanfang in REDAKTION.md; Hörprobe docs/samples/aussprache-st-sp.mp3 für SpaceX, Spotify, Stories, Stars, App Store (Kris' Auswahl abwarten).
 
 ## Feedback – umgesetzt
 - 07.12. (erwähnt in Folge 08.12.): Feedback per Chat statt Notion; Aussprache (strengere Prüfung, Spracherkennungs-Test, serbische Umschrift); mehr Serbien/Bosnien; mehr Solingen.
