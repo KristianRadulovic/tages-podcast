@@ -1,46 +1,30 @@
 {
   "version": "1.2.0",
-  "schluessel": "1133ae61fb02",
+  "schluessel": "k2-c84e66d5d33c",
   "chapters": [
     {
       "startTime": 0.0,
-      "title": "Begrüßung und Sachsen-Anhalt: erster AfD-Ministerpräsident"
+      "title": "Sachsen-Anhalt"
     },
     {
       "startTime": 212.8,
-      "title": "Solingen"
+      "title": "Solingen und Serbien"
     },
     {
-      "startTime": 317.7,
-      "title": "Aus Serbien"
+      "startTime": 384.6,
+      "title": "Börse"
     },
     {
-      "startTime": 384.5,
-      "title": "Börse und Unternehmen"
+      "startTime": 656.0,
+      "title": "Barça gegen City"
     },
     {
-      "startTime": 655.8,
-      "title": "Barça schlägt Manchester City"
+      "startTime": 823.8,
+      "title": "Bayern und Handball"
     },
     {
-      "startTime": 823.6,
-      "title": "Bayern, Dortmund und die Champions League"
-    },
-    {
-      "startTime": 899.7,
-      "title": "Handball-EM der Frauen"
-    },
-    {
-      "startTime": 945.2,
-      "title": "Technik und KI"
-    },
-    {
-      "startTime": 998.4,
-      "title": "Worüber alle reden"
-    },
-    {
-      "startTime": 1028.0,
-      "title": "Zusammenfassung und Spruch des Tages"
+      "startTime": 945.4,
+      "title": "Technik, Popkultur, Fazit"
     }
   ]
 }
