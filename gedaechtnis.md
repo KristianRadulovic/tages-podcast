@@ -5,16 +5,18 @@ Wird nach jeder Folge vom täglichen Auftrag aktualisiert (siehe REDAKTION.md).
 ## Laufende Geschichten
 
 ### Börse & Wirtschaft
+- 09.12. (Mi): Fed +25 Bp. auf 4,00–4,25 % (12:0), Dot Plot: 17/18 sehen ≥2 Erhöhungen 2027 (Median Ende 2027 4,6 %); Kern-PCE 3,3 % (3-J.-Hoch); Warsh: Inflation nicht schlimmer geworden; Trump: „keine Inflation“. S&P 500 ~flach (7.258, intraday −1,4 %), Nasdaq +0,2 %, Dow flach (50.735); MSFT −4 %, Micron +11 % (Rückkaufsperre CHIPS Act ausgelaufen), NVDA +2,4 % (~133 $), ANT +1,4 % (~118 $), Tesla −4 %, SpaceX +2 % (~138 $); Bitcoin wieder >50.000 $. DAX +0,84 % (25.975, kurz über 26.000), Tui +9 %, Singulus +28 % (SpaceX-Auftrag). Broadcom Q4: Umsatz 35,4 Mrd. $ (+97 %), KI-Chips 22,3 Mrd., Q1-Prognose 38,7 Mrd., nachbörslich ~+3 %; Adobe nachbörslich ~−6 % (10.12.)
 - 08.12. (Di): Erholung – S&P 500 +0,5 % (7.257), Nasdaq +0,8 %, Dow +0,6 % (50.739, Ende von 3 Verlusttagen); MSFT +4 %, Cybersecurity-Rally (Palo Alto, Crowdstrike ~+5 %); Nvidia −0,5 %; SpaceX +5,4 % trotz Lock-up-Ende; Tesla weiter leicht schwächer; ANT +1 % (~117 $). DAX −0,16 % (25.759), Thyssenkrupp −11 %, Industrieproduktion Okt. −2,8 %; AfD-Wahl ohne Börseneffekt (09.12.)
 - Microsoft (Brad Smith) fordert vom Kongress KI-Sicherheitsgesetze bis H1 2027, Prüfung von Frontier-Modellen vor Release; Amodei: keine einseitige Pause, nur mit China (Bericht); 5 US-Bundesstaaten-Politiker bitten Indexanbieter, Anthropic-Aufnahme zu verschieben (Reuters) (09.12.)
 - Megaspeed (Singapur, Nvidia-Kunde): DOJ/Commerce bestätigen Strafermittlungen wegen Chip-Weiterleitung nach China (09.12.)
 - 07.12. (Mo): S&P 500 −1,0 % (7.223), Nasdaq −1,5 %, Dow −0,7 % (50.421); DAX −0,45 % (25.799, scheiterte Fr an 26.000), Infineon −3,5 %; Meta +4 % (KI-App Muse in Europa) (08.12.)
-- Fed: Entscheidung Mi 09.12. (Taschkent Do 00:00, PK Warsh 00:30); Markt ~95 % für +25 Bp. auf 4,00–4,25 %, Fokus auf Dot Plot 2027; US-Zehnjahresrendite ~5,0 %; US-CPI Do erwartet 3,7 % → Ergebnis in Folge 10.12. (09.12.)
+- US-CPI Nov. am 10.12. 18:30 Taschkent (Konsens ~3,7 %) → Ergebnis in Folge 11.12.; US-Zehnjahresrendite ~4,95 % (10.12.)
 - US-Arbeitsmarkt Nov.: −6.000 Stellen (Konsens ~+86.000), Quote 4,0 %, Vormonate −78.000 revidiert (07.12.)
 - 04.12. (Fr): WSJ-Bericht OpenAI-Umsatz stagniert (~50 Mrd. $ annualisiert, ~20 % unter Q4-Ziel) → S&P 500 −1,5 % (7.297), Nasdaq −2,4 %, Dow −0,8 % (50.761); Woche ~flach. Oracle −9 %, MSFT −3,7 %, Alphabet −2,2 % (07.12.)
 - DAX 04.12.: 25.917 (+0,4 %), Woche ~+2 %, zweite Gewinnwoche; Rheinmetall Spitze (07.12.)
 - EZB: Erhöhung auf 2,75 % am 17.12. erwartet
-- Nvidia: Huang-Affäre/Exportverstöße, Board-Untersuchung seit 08.11.; Senats-Anhörung 03.12.; 04.12. 10-Q verspätet + wesentliche Schwächen in Finanzkontrollen, Aktie −7,8 % auf ~139 $ (nachbörslich weiter −2,7 %); Justizminister Blanche (06.12.): keine Hinweise auf Straftat; 10-Q bis 09.12.; Huang 10.12. vor Geheimdienstausschuss des Repräsentantenhauses (nicht öffentlich); Mo 07.12. weitere −5,7 % auf ~131 $ (08.12.)
+- Nvidia: Huang-Affäre
+- Nvidia 10-Q am 09.12. fristgerecht eingereicht (22:41 MEZ): wesentliche Schwächen interne Kontrollen („tone at the top“), Whistleblower-Hinweise nicht eskaliert, keine Bilanzkorrektur; Ermittlungen SEC, DOJ, Commerce, Bundesstaaten; 8 Aktionärsklagen; Huang-Gehalt 1 $ bis Ende GJ 2028, verzichtet auf ~189 Mio. $ nicht fällige Aktien; nachbörslich +2,6 %. Huang 10.12. vor House-Geheimdienstausschuss (10.12.)/Exportverstöße, Board-Untersuchung seit 08.11.; Senats-Anhörung 03.12.; 04.12. 10-Q verspätet + wesentliche Schwächen in Finanzkontrollen, Aktie −7,8 % auf ~139 $ (nachbörslich weiter −2,7 %); Justizminister Blanche (06.12.): keine Hinweise auf Straftat; 10-Q bis 09.12.; Huang 10.12. vor Geheimdienstausschuss des Repräsentantenhauses (nicht öffentlich); Mo 07.12. weitere −5,7 % auf ~131 $ (08.12.)
 - Verschlüsselung: Anthropic-Papiere 01.12., NSA-Warnung 02.12.; gemeinsame Erklärung Anthropic+OpenAI 05.12.: unveröffentlichte Modelle fanden Schwächen in verbreiteter Krypto, keine unmittelbare Gefahr, eigene Post-Quanten-Umstellung bis H1 2027; Reuters 06.12.: NSA erwägt Beschränkungen KI-Kryptoforschung (07.12.)
 - Anthropic (ANT): Börsengang 19.11. (83 $), Fr 04.12. Rekord ~126 $; Mo 07.12. −8 % auf ~116 $ (laut Fool wegen Amodeis Bremsforderungen; Trainingsverschiebung war am 30.11., Folge 03.12.); Lock-up-Ende 15.12.; Nasdaq-100 21.12. (08.12.)
 - Bitcoin: Tief ~40.900 $ am 05.12. (tiefster Stand seit Jan. 2024), Erholung auf ~46.500 $ (06.12.); Woche ~−23 % (07.12.)
@@ -23,6 +25,10 @@ Wird nach jeder Folge vom täglichen Auftrag aktualisiert (siehe REDAKTION.md).
 - Warren Buffett am 01.12. mit 96 gestorben (04.12.)
 
 ### Politik
+- Sachsen-Anhalt: Kabinett Siegmund u. a. Peter Kurth (Ex-CDU-Finanzsenator Berlin) Finanzen/Wirtschaft; CDU-Bundesvorstand einstimmig für Ausschlussverfahren Mohring (Mohring: „Ich habe mit der CDU nicht gebrochen. Aber sie mit mir.“) (10.12.)
+- Israel: Vertrauensabstimmung Knesset über Regierung Eisenkot Do 10.12., 17:30 Israel (20:30 Taschkent), ~59 Stimmen erwartet; Leitlinien: kein Regimewechsel-Ziel Iran, härter gegen gewaltbereite Siedler → Ergebnis in Folge 11.12. (10.12.)
+- Solingen 09.12.: Einstellungsstopp bis 31.03.2027 verlängert, bis 2032 ~300 Stellen weniger (keine betriebsbedingten Kündigungen); Streit Gewerbegebiet Fürkeltrath II (Rat: 50.000 € Planung); Aufzüge Bürgerbüro/Stadtbibliothek/Klingenmuseum wieder in Betrieb; Robin-Hood-Dreh Schloss Burg bis 11.12.; GS Klauberg gewinnt Mathe-Teamwettbewerb; AfD-Gedig „historischer Tag“, Grüne „schwarzer Tag“ (10.12.)
+- Serbien 09.12.: Kandidaten Saičić, Mihajlović, Dačić, Karić; Nestorović muss Unterschriften nachreichen; Vučić fordert Mihajlović zum Rückzug auf (Tanjug), sie entscheidet „in den nächsten Tagen“; Čupić (Parlamentspräsident, kommissarisch Präsident) zur FT: Regierung lange vor Frist; Plenen wollen Jugoslav Gašić (Arzt, 49) als Premier; Priorität Reform Dienste/Polizei/Justiz; keine Kosovo-Anerkennung; Dačić kritisiert Plenen (10.12.)
 - SACHSEN-ANHALT: Ulrich Siegmund (AfD) am 08.12. im 2. Wahlgang mit 44 Stimmen gewählt – erster AfD-Ministerpräsident (1. WG: 41, Zieschang 26, von Angern 10). Zusatzstimmen geheim; Merz verweist auf BSW (AfD 39 + BSW 5 = 44), bestreitet CDU-Stimmen; Merz: „Zäsur, aber es bringt unsere Demokratie nicht um“, Gratulationsbrief. Siegmund ohne Mehrheit, braucht Partner für Haushalt; erstes Thema Migration; laut Berichten vereidigt + Kabinett (nur Männer). Mike Mohring (Ex-CDU Thüringen) soll Finanz-Staatssekretär werden, CDU will ihn ausschließen. Länder wollen im Bundesrat (Fr 18.12., „Freitag kommender Woche“) Arbeitsgruppe zu AfD-Verbotsverfahren; Merz skeptisch. Proteste „Licht an, Hass aus“ ~250 Orte, ≥50.000 (Campact); Solingen ~150 (Omas gegen Rechts) (09.12.)
 - Rentenpaket: Kabinettsbeschluss auf 2027 verschoben (Streit um abschlagsfreie Rente nach 45 Jahren); Kapitalrente Start 01.01.2028 bleibt (08.12.)
 - Deutschlandtrend: AfD 27, Union 20, Grüne 16, SPD 13; Grünen-Parteitag: Banaszak/Brantner bestätigt, Vermögensteuer ab 100 Mio. (07.12.)
@@ -39,6 +45,8 @@ Wird nach jeder Folge vom täglichen Auftrag aktualisiert (siehe REDAKTION.md).
 - Solingen: OLG Düsseldorf lehnt Wiederaufnahme im Brandanschlag-Fall 1993 ab (04.12., Beschwerde zum BGH möglich); zwei Großbrände 06.12.; „Gläserne Werkstatt“-Streit offen (07.12.)
 
 ### Fußball
+- CL 6. Spieltag: Real 4:2 bei Arsenal (Mbappé 2', 19', Diomande 4', Bellingham 45+3; Ødegaard, Gyökeres) → Real 1. (18), Barça 2. (15), gleiche Tordifferenz; Mbappé 78 Europacup-Tore vor 28 (mehr als Messi). BVB 2:1 Inter (Dimarco; Guirassy Elfm., Beier in letzter Sekunde), BVB 6. (13); Liverpool 1:2 Porto (Wirtz); Stuttgart 0:1 Lille; Bayern 18. (8), City 11. (10). Letzte zwei CL-Spieltage im Januar (10.12.)
+- Leverkusen (EL 4., 12 Pkt.) – Beşiktaş Do 10.12., 01:00 Taschkent (Nacht auf Fr) → Ergebnis in Folge 11.12. (10.12.)
 - Barça 2:1 Man City (08.12.): Fermín López 34. (Kopfball), Haaland 73., Raphinha 78. (26. Saisontor in 21 Spielen, Spieler des Spiels); 9. Sieg in Folge; Flicks 50. CL-Spiel, 36 Siege (Tuchel 32). CL: Barça 1. mit 15 Pkt. (vor Real nur Tordifferenz, Real 1 Spiel weniger), City 11. (11) (09.12.)
 - Bayern 3:5 Slavia Prag (08.12.): Jurásek 2 Tore + 2 Vorlagen, Kubiak 2; Ito, Karl, Olise für Bayern; ohne Kane, Musiala, Neuer; Kompany: „in keinem Bereich gut genug“; Bayern 8 Pkt. aus 6, Top 8 in Gefahr (Jan.: bei Man United, vs Betis) (09.12.)
 - Man United 1:1 Leipzig (08.12.)
@@ -55,6 +63,7 @@ Wird nach jeder Folge vom täglichen Auftrag aktualisiert (siehe REDAKTION.md).
 - F1: Finale Abu Dhabi – Verstappen Sieger, Piastri, Antonelli; Antonelli Weltmeister (jüngster), Mercedes Konstrukteurs-WM (07.12.)
 
 ### Technik & KI
+- Claude half Doktorand (Uni Toronto) einen Zwergplaneten-Kandidaten (700–900 km) jenseits Neptun in öffentlichen Daten zu finden, MIT-Team unabhängig; Planet Nine nicht gefunden (10.12.)
 - Google Nano Banana 3 (Bildmodell, auch in der Suche); OpenAI/Microsoft/Nvidia/Notion: Absichtserklärung zu austauschbarem Kontext zwischen KI-Agenten (09.12.)
 - OpenAI: Modell soll glatte 4D-Poincaré-Vermutung widerlegt haben (unabhängige Prüfung offen); YouTube: keine Abo-Ausschüttung für reine KI-Musik; Apple erwägt Laden für KI-Agenten (Bloomberg) (08.12.)
 - OpenAI-Umsatzdelle (WSJ), Finanzierungsrunde angeblich auf 20 Mrd. $ gekürzt, IPO 2027 geplant (07.12.)
@@ -62,16 +71,15 @@ Wird nach jeder Folge vom täglichen Auftrag aktualisiert (siehe REDAKTION.md).
 - Gemini 4 seit Ende Nov.; EU-Kennzeichnungspflicht für KI-Inhalte seit 02.12.
 
 ### Popkultur
+- 10.12.: TIME Person of the Year (Favorit laut Kalshi: Zohran Mamdani); Game Awards Nacht 10./11. (GTA VI 8 Nominierungen); Google/Samsung-Brille ab 10.12. USA/Südkorea (Warby Parker ab 395 $, Gentle Monster; ohne Display) (10.12.)
 - Golden Globes Nominierungen 07.12.: „The Odyssey“ (Nolan) 9, „The Invite“ 7; Serie „Beef“ S2 5; Verleihung 10.01.2027, Host Nikki Glaser (08.12.)
 - Spotify Wrapped: weltweit Bad Bunny (5. Mal), DE Linkin Park, Top-Song DE „Mr. Brightside“ (07.12.)
 - Ralph Siegel mit 81 gestorben (07.12.)
 
 ## Anstehende Termine (Taschkenter Zeit = MEZ + 4 h)
-- 09.12.: Nvidia-10-Q-Frist; Broadcom & Adobe Zahlen (Do ~02:05/02:15 Taschkent)
-- 09.12. (Mi→Do) 00:00: Fed-Entscheidung, 00:30 PK; 01:00: BVB – Inter, Arsenal – Real (CL; Real 15/15, Mourinho, Mbappé fraglich, Arsenal ohne Saka/Zubimendi)
-- 10.12.: Google-Brille; Huang vor House-Geheimdienstausschuss; 18:30 US-Inflation (CPI); Game Awards (Nacht 10./11.); TIME Person of the Year (voraussichtlich); Leverkusen – Beşiktaş (EL)
-- 11.12.: GfdS Wort des Jahres (10 Uhr MEZ); Darts-WM-Start (bis 03.01.); US-Haushaltsfrist; Handball-Hauptrunde
-- 12.12., 22:30: Málaga – Barça; 19:30 BVB – Augsburg, Köln – Leipzig; 22:30 Gladbach – Frankfurt
+- 10.12.: Google-Brille; Huang vor House-Geheimdienstausschuss; 18:30 US-Inflation (CPI); 20:30 Knesset-Abstimmung Eisenkot; Game Awards (Nacht 10./11.); TIME Person of the Year; 01:00 (Nacht auf Fr) Leverkusen – Beşiktaş (EL)
+- 11.12.: GfdS Wort des Jahres (10 Uhr MEZ = 14 Uhr Taschkent); Darts-WM-Start (bis 03.01.); US-Haushaltsfrist (Shutdown-Gefahr, Streit Iran-Kriegsgeld); Handball-Hauptrunde (So 13.12. Frankreich)
+- 12.12., 22:30: Málaga (Letzter) – Barça, La Rosaleda; 19:30 BVB – Augsburg, Köln – Leipzig; 22:30 Gladbach – Frankfurt
 - 13.12., 21:30: Hoffenheim – Bayern; 23:30 Bremen – Leverkusen; (Mo) 01:00 Real – Osasuna
 - 15.12.: Anthropic-Lock-up-Ende; Copa del Rey Zaragoza – Barça
 - 13.12.: SNS-Parteitag Serbien
@@ -84,12 +92,9 @@ Wird nach jeder Folge vom täglichen Auftrag aktualisiert (siehe REDAKTION.md).
 - 04.02.2027: a.o. HV Commerzbank
 
 ## Feedback – noch in einer Folge zu erwähnen
-- 09.12.: Kapitel mit anklickbaren Zeitmarken in der Beschreibung, um Themen überspringen zu können (umgesetzt in build.py und REDAKTION.md; Folge 09.12. nachträglich mit Kapiteln versehen, ohne Neuvertonung).
-- 09.12.: „Wall Street“ klang wie „Wall Schtreet“ → Wörterbuch auf „Wollstriet“, Regel zu St/Sp am Wortanfang in REDAKTION.md; Hörprobe docs/samples/aussprache-st-sp.mp3 für SpaceX, Spotify, Stories, Stars, App Store (Kris' Auswahl abwarten).
-- 09.12.: Kris hört mit Apple Podcasts; Zeitmarken waren nicht anklickbar → Format HH:MM:SS, Kapitel ≥ 2 Min., Titel ≤ 4 Wörter (Apple-Vorgaben); Kapitel stecken auch in der MP3 (ID3), Apple zeigt sie als Kapitelliste im Player.
-- 09.12.: „Wall“ klang wie das deutsche Wall (W = v) → englisches w als „u“ umschreiben (Wall Street = „Uoll Street“, von Kris per Hörprobe bestätigt; Uorren Baffett, Kewin Uorsch, Äppel Uotsch); Hörprobe docs/samples/aussprache-w.mp3.
 
 ## Feedback – umgesetzt
+- 09.12. (erwähnt in Folge 10.12.): Kapitel mit Zeitmarken (Apple-Format HH:MM:SS, ≥2 Min., ≤4 Wörter, auch als MP3-Kapitel); „Wall Street“ → „Uoll Street“ (von Kris bestätigt), englisches w als „u“, Regel St/Sp am Wortanfang; Hörprobe St/Sp (docs/samples/aussprache-st-sp.mp3) – Kris' Auswahl steht noch aus.
 - 07.12. (erwähnt in Folge 08.12.): Feedback per Chat statt Notion; Aussprache (strengere Prüfung, Spracherkennungs-Test, serbische Umschrift); mehr Serbien/Bosnien; mehr Solingen.
 - 03.12.: Tempo normal statt +5 %; Zahlen/Daten ausgeschrieben; erzählen statt aufzählen (darf länger sein); fließendere Sätze; Bundesliga neutral, nur Barça als Lieblingsverein; Aussprache-Wörterbuch; keine Vorschau am Anfang, Zusammenfassung am Ende; Dauerkonflikte nur bei Außergewöhnlichem.
 
@@ -103,6 +108,7 @@ Wird nach jeder Folge vom täglichen Auftrag aktualisiert (siehe REDAKTION.md).
 - Feedback zur ersten Folge (03.12.): Aufbau, Struktur und Themen sehr gut, Barça-Stil gut. ABER: zu viel Fakt auf Fakt, schwer zu folgen → erzählen statt aufzählen, weniger Zahlen und Daten, darf dafür länger sein. Sätze nicht abgehackt, gern auch mal länger und fließend. Bundesliga-Vereine nur aus Interesse, kein Fan. Auf Aussprache fremder Namen achten.
 
 ## Bisherige Folgen
+- 10.12.2026 – „Zinserhöhung, Nvidias Geständnis und Real zieht an Barça vorbei“ (~20 Min.).
 - 03.12.2026 – Erste Tagesausgabe „Huang vor dem Senat, Barças Sieg gegen Atlético und Zinsangst an den Märkten“.
 - 04.12.2026 – „Huang unter Druck, Bitcoin im Verschlüsselungsschreck und Sorgen um Lamine Yamal“ (Buffett-Tod nachgeholt).
 - 05./06.12.2026 – keine Folgen erschienen (Wochenende ausgefallen).
