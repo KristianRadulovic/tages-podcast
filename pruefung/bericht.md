@@ -6,56 +6,49 @@ Stimme de-AT-IngridNeural, Whisper-Modell small. Punkte: mittlere Log-Wahrschein
 
 | Variante | gesprochen als | Punkte | erkannt | Transkript |
 |---|---|---|---|---|
-| Wörterbuch ⭐ | Dschensen Huang | -0.90 | 87% | Heute geht es um Jensen Wang. |
-| wie geschrieben | Jensen Huang | -1.84 | 82% | Heute geht es um Jensen-Wang. |
+| Wörterbuch ⭐ | Dschensen Huang | -0.88 | 87% | Heute geht es um Jensen Wang. |
+| wie geschrieben | Jensen Huang | -1.99 | 82% | Heute geht es um Jensen-Wang. |
 
 ### Nvidia
 
 | Variante | gesprochen als | Punkte | erkannt | Transkript |
 |---|---|---|---|---|
-| Wörterbuch ⭐ | Envidia | -1.20 | 100% | Heute geht es um Nvidia. |
-| wie geschrieben | Nvidia | -3.47 | 53% | Heute geht es um ein Video. |
+| Wörterbuch ⭐ | Envidia | -1.08 | 100% | Heute geht es um Nvidia. |
+| wie geschrieben | Nvidia | -3.42 | 53% | Heute geht es um ein Video. |
 
 ### NVIDIA
 
 | Variante | gesprochen als | Punkte | erkannt | Transkript |
 |---|---|---|---|---|
-| Wörterbuch ⭐ | Envidia | -0.87 | 100% | Heute geht es um Nvidia. |
-| wie geschrieben | NVIDIA | -0.93 | 53% | Heute geht es um ein Video. |
+| Wörterbuch ⭐ | Envidia | -0.90 | 53% | Heute geht es um ein Video. |
+| wie geschrieben | NVIDIA | -1.56 | 53% | Heute geht es um ein Video. |
 
 ### OpenAI
 
 | Variante | gesprochen als | Punkte | erkannt | Transkript |
 |---|---|---|---|---|
-| Wörterbuch ⭐ | Open Ei Ei | -0.95 | 100% | Heute geht es um OpenAI. |
-| wie geschrieben | OpenAI | -1.97 | 55% | Heute geht es um Obnay. |
+| Wörterbuch ⭐ | Open Ei Ei | -0.98 | 100% | Heute geht es um OpenAI. |
+| wie geschrieben | OpenAI | -1.88 | 55% | Heute geht es um Obnay. |
 
 ### ChatGPT
 
 | Variante | gesprochen als | Punkte | erkannt | Transkript |
 |---|---|---|---|---|
-| wie geschrieben ⭐ | ChatGPT | -0.62 | 93% | Heute geht es um Chat GPT. |
-| Wörterbuch | Tschätt Dschi Pi Ti | -0.72 | 93% | Heute geht es um chat GPT. |
-
-### Anthropic
-
-| Variante | gesprochen als | Punkte | erkannt | Transkript |
-|---|---|---|---|---|
-| wie geschrieben ⭐ | Anthropic | -3.30 | 67% | Heute geht es um ein Topic. |
-| Wörterbuch | Änthropick | -4.90 | 63% | Heute geht es um ein Tropik. |
+| wie geschrieben ⭐ | ChatGPT | -0.60 | 93% | Heute geht es um Chat GPT. |
+| Wörterbuch | Tschätt Dschi Pi Ti | -0.73 | 93% | Heute geht es um chat GPT. |
 
 ### Claude
 
 | Variante | gesprochen als | Punkte | erkannt | Transkript |
 |---|---|---|---|---|
-| wie geschrieben ⭐ | Claude | -2.07 | 36% | Heute geht es um Klood. |
-| Wörterbuch | Klohd | -2.08 | 36% | Heute geht es um Klood. |
+| wie geschrieben ⭐ | Claude | -2.15 | 36% | Heute geht es um Klood. |
+| Wörterbuch | Klohd | -2.17 | 36% | Heute geht es um Klood. |
 
 ### iPhone
 
 | Variante | gesprochen als | Punkte | erkannt | Transkript |
 |---|---|---|---|---|
-| Wörterbuch ⭐ | Ei-Phone | -0.17 | 100% | Heute geht es um iPhone. |
+| Wörterbuch ⭐ | Ei-Phone | -0.18 | 100% | Heute geht es um iPhone. |
 | wie geschrieben | iPhone | -0.18 | 100% | Heute geht es um iPhone. |
 
 ### iPad
@@ -63,7 +56,7 @@ Stimme de-AT-IngridNeural, Whisper-Modell small. Punkte: mittlere Log-Wahrschein
 | Variante | gesprochen als | Punkte | erkannt | Transkript |
 |---|---|---|---|---|
 | wie geschrieben ⭐ | iPad | -0.10 | 100% | Heute geht es um iPad. |
-| Wörterbuch | Ei-Päd | -0.27 | 100% | Heute geht es um iPad. |
+| Wörterbuch | Ei-Päd | -0.23 | 100% | Heute geht es um iPad. |
 
 ### Apple
 
@@ -83,22 +76,22 @@ Stimme de-AT-IngridNeural, Whisper-Modell small. Punkte: mittlere Log-Wahrschein
 
 | Variante | gesprochen als | Punkte | erkannt | Transkript |
 |---|---|---|---|---|
-| Wörterbuch ⭐ | Satja Nadella | -0.47 | 100% | Heute geht es um Satya Nadella. |
-| wie geschrieben | Satya Nadella | -2.15 | 75% | Heute geht es um Satinadelle. |
+| Wörterbuch ⭐ | Satja Nadella | -0.46 | 100% | Heute geht es um Satya Nadella. |
+| wie geschrieben | Satya Nadella | -1.98 | 75% | Heute geht es um Satinadelle. |
 
 ### Sundar Pichai
 
 | Variante | gesprochen als | Punkte | erkannt | Transkript |
 |---|---|---|---|---|
-| wie geschrieben ⭐ | Sundar Pichai | -0.43 | 92% | Heute geht es um Sunder Pichai. |
+| wie geschrieben ⭐ | Sundar Pichai | -0.47 | 92% | Heute geht es um Sunder Pichai. |
 | Wörterbuch | Sundar Pitschai | -0.69 | 79% | Heute geht es um Sunder Pitschei. |
 
 ### Sam Altman
 
 | Variante | gesprochen als | Punkte | erkannt | Transkript |
 |---|---|---|---|---|
-| Wörterbuch ⭐ | Säm Altmen | -2.10 | 67% | Heute geht es ums Imm-Altmen. |
-| wie geschrieben | Sam Altman | -2.48 | 82% | Heute geht es ums im Altmann. |
+| Wörterbuch ⭐ | Säm Altmen | -2.35 | 70% | Heute geht es ums im Atmen. |
+| wie geschrieben | Sam Altman | -2.44 | 82% | Heute geht es ums im Altmann. |
 
 ### Elon Musk
 
@@ -112,77 +105,63 @@ Stimme de-AT-IngridNeural, Whisper-Modell small. Punkte: mittlere Log-Wahrschein
 | Variante | gesprochen als | Punkte | erkannt | Transkript |
 |---|---|---|---|---|
 | wie geschrieben ⭐ | Tim Cook | -0.17 | 100% | Heute geht es um Tim Cook. |
-| Wörterbuch | Tim Kuck | -0.17 | 100% | Heute geht es um Tim Cook. |
+| Wörterbuch | Tim Kuck | -0.19 | 100% | Heute geht es um Tim Cook. |
 
 ### Mark Zuckerberg
 
 | Variante | gesprochen als | Punkte | erkannt | Transkript |
 |---|---|---|---|---|
-| Wörterbuch ⭐ | Mark Sackerberg | -1.34 | 83% | Heute geht es um Marksackerberg. |
-| wie geschrieben | Mark Zuckerberg | -2.43 | 73% | Heute geht es um Marksacker Bürg. |
+| Wörterbuch ⭐ | Mark Sackerberg | -1.35 | 83% | Heute geht es um Marksackerberg. |
+| wie geschrieben | Mark Zuckerberg | -2.47 | 73% | Heute geht es um Marksacker Bürg. |
 
 ### Meta
 
 | Variante | gesprochen als | Punkte | erkannt | Transkript |
 |---|---|---|---|---|
-| Wörterbuch ⭐ | Meta | -2.65 | 60% | Heute geht es um Mieter. |
-| wie geschrieben | Meta | -2.75 | 60% | Heute geht es um Mieter. |
+| Wörterbuch ⭐ | Meta | -2.62 | 60% | Heute geht es um Mieter. |
+| wie geschrieben | Meta | -2.81 | 67% | Heute geht es um Meter. |
 
 ### Wall Street
 
 | Variante | gesprochen als | Punkte | erkannt | Transkript |
 |---|---|---|---|---|
-| Wörterbuch ⭐ | Uoll Street | -0.70 | 100% | Heute geht es um Wall Street. |
-| wie geschrieben | Wall Street | -1.03 | 86% | Heute geht es um Waldstreet. |
-
-### Nasdaq
-
-| Variante | gesprochen als | Punkte | erkannt | Transkript |
-|---|---|---|---|---|
-| wie geschrieben ⭐ | Nasdaq | -0.73 | 71% | Heute geht es um Nassdack. |
-| Wörterbuch | Näsdäck | -3.03 | 46% | Heute geht es um Nähsteg. |
-
-### Dow Jones
-
-| Variante | gesprochen als | Punkte | erkannt | Transkript |
-|---|---|---|---|---|
-| wie geschrieben ⭐ | Dow Jones | -0.85 | 50% | Heute geht es um Dautons. |
-| Wörterbuch | Dau Dschouns | -2.31 | 32% | Heute geht es um Dau-Tchauns. |
+| Wörterbuch ⭐ | Uoll Street | -0.41 | 100% | Heute geht es um Wall Street. |
+| wie geschrieben | Wall Street | -0.96 | 86% | Heute geht es um Waldstreet. |
 
 ### Fed
 
 | Variante | gesprochen als | Punkte | erkannt | Transkript |
 |---|---|---|---|---|
-| Wörterbuch ⭐ | Fedd | -4.70 | 57% | Heute geht es um Fett. |
-| wie geschrieben | Fed | -4.72 | 57% | Heute geht es um Fett. |
+| wie geschrieben ⭐ | Fed | -4.64 | 57% | Heute geht es um Fett. |
+| Wörterbuch | Fedd | -4.74 | 57% | Heute geht es um Fett. |
 
 ### Jerome Powell
 
 | Variante | gesprochen als | Punkte | erkannt | Transkript |
 |---|---|---|---|---|
-| wie geschrieben ⭐ | Jerome Powell | -1.69 | 75% | Heute geht es um Jerome Paul. |
-| Wörterbuch | Dscherome Pauell | -1.93 | 40% | Heute geht es um Gierung, Paul. |
+| wie geschrieben ⭐ | Jerome Powell | -1.64 | 75% | Heute geht es um Jerome Paul. |
+| Wörterbuch | Dscherome Pauell | -1.93 | 40% | Heute geht es um Gierung Paul. |
 
 ### Donald Trump
 
 | Variante | gesprochen als | Punkte | erkannt | Transkript |
 |---|---|---|---|---|
-| Wörterbuch ⭐ | Donald Trump | -0.01 | 100% | Heute geht es um Donald Trump. |
-| wie geschrieben | Donald Trump | -0.01 | 100% | Heute geht es um Donald Trump. |
+| wie geschrieben ⭐ | Donald Trump | -0.01 | 100% | Heute geht es um Donald Trump. |
+| Wörterbuch | Donald Trump | -0.01 | 100% | Heute geht es um Donald Trump. |
 
 ### Djokovic
 
 | Variante | gesprochen als | Punkte | erkannt | Transkript |
 |---|---|---|---|---|
-| wie geschrieben ⭐ | Djokovic | -1.76 | 67% | Heute geht es um Tukovic. |
-| Wörterbuch | Djokowitsch | -1.91 | 67% | Heute geht es um Tukovic. |
+| wie geschrieben ⭐ | Djokovic | -1.85 | 67% | Heute geht es um Tukovic. |
+| Wörterbuch | Djokowitsch | -1.98 | 67% | Heute geht es um Tukovic. |
 
 ### Đoković
 
 | Variante | gesprochen als | Punkte | erkannt | Transkript |
 |---|---|---|---|---|
-| Wörterbuch ⭐ | Djokowitsch | -3.59 | 77% | Heute geht es um Tukovic. |
-| wie geschrieben | Dschokowitsch | -3.60 | 77% | Heute geht es um Tukovic. |
+| Wörterbuch ⭐ | Djokowitsch | -3.50 | 77% | Heute geht es um Tukovic. |
+| wie geschrieben | Dschokowitsch | -3.50 | 77% | Heute geht es um Tukovic. |
 
 ### Manchester City
 
@@ -196,55 +175,55 @@ Stimme de-AT-IngridNeural, Whisper-Modell small. Punkte: mittlere Log-Wahrschein
 | Variante | gesprochen als | Punkte | erkannt | Transkript |
 |---|---|---|---|---|
 | wie geschrieben ⭐ | Manchester United | -0.01 | 100% | Heute geht es um Manchester United. |
-| Wörterbuch | Mäntschester Junaitid | -0.11 | 100% | Heute geht es um Manchester United. |
+| Wörterbuch | Mäntschester Junaitid | -0.10 | 100% | Heute geht es um Manchester United. |
 
 ### Premier League
 
 | Variante | gesprochen als | Punkte | erkannt | Transkript |
 |---|---|---|---|---|
-| wie geschrieben ⭐ | Premier League | -0.26 | 100% | Heute geht es um Premier League. |
-| Wörterbuch | Premmier Lieg | -0.28 | 100% | Heute geht es um Premier League. |
+| wie geschrieben ⭐ | Premier League | -0.24 | 100% | Heute geht es um Premier League. |
+| Wörterbuch | Premmier Lieg | -0.33 | 100% | Heute geht es um Premier League. |
 
 ### Champions League
 
 | Variante | gesprochen als | Punkte | erkannt | Transkript |
 |---|---|---|---|---|
-| wie geschrieben ⭐ | Champions League | -0.06 | 100% | Heute geht es um Champions League. |
-| Wörterbuch | Tschämpiens Lieg | -0.06 | 100% | Heute geht es um Champions League. |
+| wie geschrieben ⭐ | Champions League | -0.05 | 100% | Heute geht es um Champions League. |
+| Wörterbuch | Tschämpiens Lieg | -0.07 | 100% | Heute geht es um Champions League. |
 
 ### Europa League
 
 | Variante | gesprochen als | Punkte | erkannt | Transkript |
 |---|---|---|---|---|
 | wie geschrieben ⭐ | Europa League | -0.04 | 100% | Heute geht es um Europa League. |
-| Wörterbuch | Europa Lieg | -0.06 | 100% | Heute geht es um Europa League. |
+| Wörterbuch | Europa Lieg | -0.05 | 100% | Heute geht es um Europa League. |
 
 ### Barça
 
 | Variante | gesprochen als | Punkte | erkannt | Transkript |
 |---|---|---|---|---|
-| wie geschrieben ⭐ | Barça | -1.43 | 55% | Heute geht es um Barser. |
-| Wörterbuch | Barsa | -2.85 | 55% | Heute geht es um Barser. |
+| wie geschrieben ⭐ | Barça | -1.37 | 55% | Heute geht es um Barser. |
+| Wörterbuch | Barsa | -3.09 | 55% | Heute geht es um Barser. |
 
 ### LaLiga
 
 | Variante | gesprochen als | Punkte | erkannt | Transkript |
 |---|---|---|---|---|
-| Wörterbuch ⭐ | La Liga | -0.73 | 92% | Heute geht es um La Liga. |
-| wie geschrieben | LaLiga | -0.74 | 92% | Heute geht es um La Liga. |
+| Wörterbuch ⭐ | La Liga | -0.70 | 92% | Heute geht es um La Liga. |
+| wie geschrieben | LaLiga | -0.73 | 92% | Heute geht es um La Liga. |
 
 ### Spotify Wrapped
 
 | Variante | gesprochen als | Punkte | erkannt | Transkript |
 |---|---|---|---|---|
-| Wörterbuch ⭐ | Spotifai Räppt | -1.92 | 67% | Heute geht es um Spotify-Rabbt. |
-| wie geschrieben | Spotify Wrapped | -4.10 | 44% | Heute geht es ums Partyfall-Reppit. |
+| Wörterbuch ⭐ | Spotifai Räppt | -2.07 | 64% | Heute geht es um Spotify-Rabbit. |
+| wie geschrieben | Spotify Wrapped | -4.45 | 48% | Heute geht es ums Party for Reppit. |
 
 ### TikTok
 
 | Variante | gesprochen als | Punkte | erkannt | Transkript |
 |---|---|---|---|---|
-| Wörterbuch ⭐ | Tick Tock | -0.20 | 100% | Heute geht es um TikTok. |
+| Wörterbuch ⭐ | Tick Tock | -0.18 | 100% | Heute geht es um TikTok. |
 | wie geschrieben | TikTok | -0.55 | 100% | Heute geht es um TikTok. |
 
 ### YouTube
@@ -252,7 +231,7 @@ Stimme de-AT-IngridNeural, Whisper-Modell small. Punkte: mittlere Log-Wahrschein
 | Variante | gesprochen als | Punkte | erkannt | Transkript |
 |---|---|---|---|---|
 | wie geschrieben ⭐ | YouTube | -0.20 | 100% | Heute geht es um YouTube. |
-| Wörterbuch | Jutjub | -0.28 | 100% | Heute geht es um YouTube. |
+| Wörterbuch | Jutjub | -0.27 | 100% | Heute geht es um YouTube. |
 
 ### Instagram
 
@@ -265,50 +244,36 @@ Stimme de-AT-IngridNeural, Whisper-Modell small. Punkte: mittlere Log-Wahrschein
 
 | Variante | gesprochen als | Punkte | erkannt | Transkript |
 |---|---|---|---|---|
-| Wörterbuch ⭐ | Uorren Baffett | -1.48 | 64% | Heute geht es um Warnbarfett. |
-| wie geschrieben | Warren Buffett | -1.72 | 83% | Heute geht es um Warnbuffet. |
+| Wörterbuch ⭐ | Uorren Baffett | -1.38 | 64% | Heute geht es um Warnbarfett. |
+| wie geschrieben | Warren Buffett | -1.80 | 83% | Heute geht es um Warnbuffet. |
 
 ### Buffett
 
 | Variante | gesprochen als | Punkte | erkannt | Transkript |
 |---|---|---|---|---|
-| Wörterbuch ⭐ | Baffett | -0.26 | 100% | Heute geht es um Buffett. |
+| Wörterbuch ⭐ | Baffett | -0.27 | 100% | Heute geht es um Buffett. |
 | wie geschrieben | Buffett | -0.45 | 92% | Heute geht es um Buffet. |
 
 ### Berkshire Hathaway
 
 | Variante | gesprochen als | Punkte | erkannt | Transkript |
 |---|---|---|---|---|
-| Wörterbuch ⭐ | Börkschier Häsewei | -2.23 | 67% | Heute geht es um Berkshire Hessewei. |
-| wie geschrieben | Berkshire Hathaway | -3.67 | 54% | Heute geht es um Bergsheere-Haseweide. |
-
-### Omaha
-
-| Variante | gesprochen als | Punkte | erkannt | Transkript |
-|---|---|---|---|---|
-| wie geschrieben ⭐ | Omaha | -1.74 | 80% | Heute geht es um Umaha. |
-| Wörterbuch | Oumaha | -5.20 | 80% | Heute geht es um Umaha. |
+| Wörterbuch ⭐ | Börkschier Häsewei | -2.14 | 67% | Heute geht es um Berkshire Hessewei. |
+| wie geschrieben | Berkshire Hathaway | -3.66 | 57% | Heute geht es um Bergsheere-Hasewei. |
 
 ### Geico
 
 | Variante | gesprochen als | Punkte | erkannt | Transkript |
 |---|---|---|---|---|
-| Wörterbuch ⭐ | Geiko | -0.32 | 100% | Heute geht es um Geico. |
-| wie geschrieben | Geico | -0.33 | 100% | Heute geht es um Geico. |
-
-### Dairy Queen
-
-| Variante | gesprochen als | Punkte | erkannt | Transkript |
-|---|---|---|---|---|
-| wie geschrieben ⭐ | Dairy Queen | -0.69 | 76% | Heute geht es um Dere Queen. |
-| Wörterbuch | Därie Kwien | -3.73 | 70% | Heute geht es um Derrie Queen. |
+| Wörterbuch ⭐ | Geiko | -0.33 | 100% | Heute geht es um Geico. |
+| wie geschrieben | Geico | -0.34 | 100% | Heute geht es um Geico. |
 
 ### Cybercab
 
 | Variante | gesprochen als | Punkte | erkannt | Transkript |
 |---|---|---|---|---|
-| wie geschrieben ⭐ | Cybercab | -2.28 | 75% | Heute geht es um CyberCip. |
-| Wörterbuch | Saiberkäb | -2.31 | 82% | Heute geht es um Cybercape. |
+| wie geschrieben ⭐ | Cybercab | -2.24 | 75% | Heute geht es um CyberCip. |
+| Wörterbuch | Saiberkäb | -2.28 | 82% | Heute geht es um Cybercape. |
 
 ### Apple Watch
 
@@ -321,85 +286,71 @@ Stimme de-AT-IngridNeural, Whisper-Modell small. Punkte: mittlere Log-Wahrschein
 
 | Variante | gesprochen als | Punkte | erkannt | Transkript |
 |---|---|---|---|---|
-| Wörterbuch ⭐ | Kraudstraik | -1.65 | 55% | Heute geht es um Krautstreik. |
-| wie geschrieben | Crowdstrike | -4.02 | 52% | Heute geht es um Krautstrecke. |
+| Wörterbuch ⭐ | Kraudstraik | -1.80 | 55% | Heute geht es um Krautstreik. |
+| wie geschrieben | Crowdstrike | -3.45 | 52% | Heute geht es um Krautstrecke. |
 
 ### Palo Alto Networks
 
 | Variante | gesprochen als | Punkte | erkannt | Transkript |
 |---|---|---|---|---|
-| Wörterbuch ⭐ | Palo Alto Nettwörks | -0.08 | 100% | Heute geht es um Palo Alto Networks. |
-| wie geschrieben | Palo Alto Networks | -0.13 | 100% | Heute geht es um Palo Alto Networks. |
+| Wörterbuch ⭐ | Palo Alto Nettwörks | -0.07 | 100% | Heute geht es um Palo Alto Networks. |
+| wie geschrieben | Palo Alto Networks | -0.11 | 100% | Heute geht es um Palo Alto Networks. |
 
 ### Cloudflare
 
 | Variante | gesprochen als | Punkte | erkannt | Transkript |
 |---|---|---|---|---|
 | wie geschrieben ⭐ | Cloudflare | -0.08 | 100% | Heute geht es um Cloudflare. |
-| Wörterbuch | Klaudfläer | -0.20 | 100% | Heute geht es um Cloudflare. |
+| Wörterbuch | Klaudfläer | -0.18 | 100% | Heute geht es um Cloudflare. |
 
 ### Marvell
 
 | Variante | gesprochen als | Punkte | erkannt | Transkript |
 |---|---|---|---|---|
-| Wörterbuch ⭐ | Marwell | -1.18 | 92% | Heute geht es um Marvel. |
-| wie geschrieben | Marvell | -2.48 | 71% | Heute geht es um Marfeld. |
+| Wörterbuch ⭐ | Marwell | -0.99 | 92% | Heute geht es um Marvel. |
+| wie geschrieben | Marvell | -2.27 | 86% | Heute geht es um Marfell. |
 
 ### Jeff Dean
 
 | Variante | gesprochen als | Punkte | erkannt | Transkript |
 |---|---|---|---|---|
-| Wörterbuch ⭐ | Dschef Dien | -1.44 | 59% | Heute geht es um Chefdien. |
-| wie geschrieben | Jeff Dean | -1.48 | 59% | Heute geht es um Chefdien. |
+| wie geschrieben ⭐ | Jeff Dean | -1.42 | 59% | Heute geht es um Chefdien. |
+| Wörterbuch | Dschef Dien | -1.48 | 59% | Heute geht es um Chefdien. |
 
 ### Leeds
 
 | Variante | gesprochen als | Punkte | erkannt | Transkript |
 |---|---|---|---|---|
-| wie geschrieben ⭐ | Leeds | -1.97 | 80% | Heute geht es um Lieds. |
-| Wörterbuch | Lieds | -1.99 | 80% | Heute geht es um Lieds. |
+| Wörterbuch ⭐ | Lieds | -2.07 | 80% | Heute geht es um Lieds. |
+| wie geschrieben | Leeds | -2.10 | 80% | Heute geht es um Lieds. |
 
 ### Celta Vigo
 
 | Variante | gesprochen als | Punkte | erkannt | Transkript |
 |---|---|---|---|---|
 | wie geschrieben ⭐ | Celta Vigo | -0.55 | 90% | Heute geht es um Zelta Vigo. |
-| Wörterbuch | Selta Wigo | -1.03 | 90% | Heute geht es um Selta Vigo. |
-
-### Jules Koundé
-
-| Variante | gesprochen als | Punkte | erkannt | Transkript |
-|---|---|---|---|---|
-| wie geschrieben ⭐ | Jules Koundé | -2.66 | 67% | Heute geht es um Schuhe, Kunde. |
-| Wörterbuch | Dschül Kundé | -4.76 | 67% | Heute geht es um Tühlkunde. |
+| Wörterbuch | Selta Wigo | -0.97 | 90% | Heute geht es um Selta Vigo. |
 
 ### Andreas Christensen
 
 | Variante | gesprochen als | Punkte | erkannt | Transkript |
 |---|---|---|---|---|
-| wie geschrieben ⭐ | Andreas Christensen | -0.11 | 100% | Heute geht es um Andreas Christensen. |
-| Wörterbuch | Andreas Kristensen | -0.11 | 100% | Heute geht es um Andreas Christensen. |
+| Wörterbuch ⭐ | Andreas Kristensen | -0.08 | 100% | Heute geht es um Andreas Christensen. |
+| wie geschrieben | Andreas Christensen | -0.10 | 100% | Heute geht es um Andreas Christensen. |
 
 ### Celta
 
 | Variante | gesprochen als | Punkte | erkannt | Transkript |
 |---|---|---|---|---|
-| Wörterbuch ⭐ | Selta | -3.05 | 55% | Heute geht es um Selter. |
-| wie geschrieben | Celta | -4.03 | 60% | Heute geht es um Zelte. |
+| Wörterbuch ⭐ | Selta | -3.09 | 55% | Heute geht es um Selter. |
+| wie geschrieben | Celta | -3.27 | 60% | Heute geht es um Zelte. |
 
 ### New York Times
 
 | Variante | gesprochen als | Punkte | erkannt | Transkript |
 |---|---|---|---|---|
 | wie geschrieben ⭐ | New York Times | -0.04 | 100% | Heute geht es um New York Times. |
-| Wörterbuch | Nju Jork Taims | -0.29 | 100% | Heute geht es um New York Times. |
-
-### Oracle
-
-| Variante | gesprochen als | Punkte | erkannt | Transkript |
-|---|---|---|---|---|
-| wie geschrieben ⭐ | Oracle | -1.30 | 100% | Heute geht es um Oracle. |
-| Wörterbuch | Orrakel | -2.47 | 67% | Heute geht es um Orakel. |
+| Wörterbuch | Nju Jork Taims | -0.36 | 90% | Heute geht es um in New York Times. |
 
 ### Amazon
 
@@ -412,71 +363,57 @@ Stimme de-AT-IngridNeural, Whisper-Modell small. Punkte: mittlere Log-Wahrschein
 
 | Variante | gesprochen als | Punkte | erkannt | Transkript |
 |---|---|---|---|---|
-| wie geschrieben ⭐ | Broadcom | -1.13 | 40% | Heute geht es um Podcast. |
-| Wörterbuch | Brodkomm | -1.51 | 40% | Heute geht es um Podcast. |
+| Wörterbuch ⭐ | Brodkomm | -1.40 | 40% | Heute geht es um Podcast. |
+| wie geschrieben | Broadcom | -1.50 | 40% | Heute geht es um Podcast. |
 
 ### Adobe
 
 | Variante | gesprochen als | Punkte | erkannt | Transkript |
 |---|---|---|---|---|
-| Wörterbuch ⭐ | Ädobi | -0.10 | 100% | Heute geht es um Adobe. |
-| wie geschrieben | Adobe | -0.64 | 100% | Heute geht es um Adobe. |
-
-### Kevin Warsh
-
-| Variante | gesprochen als | Punkte | erkannt | Transkript |
-|---|---|---|---|---|
-| wie geschrieben ⭐ | Kevin Warsh | -0.22 | 100% | Heute geht es um Kevin Warsh. |
-| Wörterbuch | Kewin Uorsch | -2.09 | 78% | Heute geht es um Kevin Uhrsch. |
+| Wörterbuch ⭐ | Ädobi | -0.09 | 100% | Heute geht es um Adobe. |
+| wie geschrieben | Adobe | -0.79 | 100% | Heute geht es um Adobe. |
 
 ### Andrea Orcel
 
 | Variante | gesprochen als | Punkte | erkannt | Transkript |
 |---|---|---|---|---|
-| wie geschrieben ⭐ | Andrea Orcel | -1.98 | 92% | Heute geht es um Andrea Orsel. |
-| Wörterbuch | Andrea Ortschel | -2.11 | 86% | Heute geht es um Andrea Ortschell. |
+| wie geschrieben ⭐ | Andrea Orcel | -1.96 | 92% | Heute geht es um Andrea Orsel. |
+| Wörterbuch | Andrea Ortschel | -2.18 | 86% | Heute geht es um Andrea Ortschell. |
 
 ### Raphinha
 
 | Variante | gesprochen als | Punkte | erkannt | Transkript |
 |---|---|---|---|---|
-| Wörterbuch ⭐ | Rafinja | -1.53 | 47% | Heute geht es um Raffinier. |
-| wie geschrieben | Raphinha | -1.54 | 47% | Heute geht es um Raffinier. |
+| wie geschrieben ⭐ | Raphinha | -1.61 | 47% | Heute geht es um Raffinier. |
+| Wörterbuch | Rafinja | -1.68 | 47% | Heute geht es um Raffinier. |
 
 ### Gavi
 
 | Variante | gesprochen als | Punkte | erkannt | Transkript |
 |---|---|---|---|---|
-| wie geschrieben ⭐ | Gavi | -0.17 | 100% | Heute geht es um Gavi. |
-| Wörterbuch | Gawi | -0.17 | 100% | Heute geht es um Gavi. |
-
-### João Cancelo
-
-| Variante | gesprochen als | Punkte | erkannt | Transkript |
-|---|---|---|---|---|
-| wie geschrieben ⭐ | João Cancelo | -1.29 | 78% | Heute geht es um Joe Cancilo. |
-| Wörterbuch | Schuang Kanselo | -4.15 | 40% | Heute geht es um Schuhenkanzel. |
+| Wörterbuch ⭐ | Gawi | -0.18 | 100% | Heute geht es um Gavi. |
+| wie geschrieben | Gavi | -0.18 | 100% | Heute geht es um Gavi. |
 
 ### Aurélien Tchouaméni
 
 | Variante | gesprochen als | Punkte | erkannt | Transkript |
 |---|---|---|---|---|
-| Wörterbuch ⭐ | Orelijeng Tschuameni | -2.80 | 61% | Heute geht es um Uraliyang Turmini. |
-| wie geschrieben | Aurélien Tchouaméni | -3.12 | 80% | Heute geht es um Aurelien Schwammernig. |
+| Wörterbuch ⭐ | Orelijeng Tschuameni | -2.78 | 57% | Heute geht es um Orillian Turmini. |
+| wie geschrieben | Aurélien Tchouaméni | -3.22 | 81% | Heute geht es um Aurelien-Schwamenni. |
 
 ### Serhou Guirassy
 
 | Variante | gesprochen als | Punkte | erkannt | Transkript |
 |---|---|---|---|---|
-| Wörterbuch ⭐ | Serhu Girassi | -4.51 | 71% | Heute geht es um Serhuki Rassi. |
-| wie geschrieben | Serhou Guirassy | -6.05 | 62% | Heute geht es ums Rokirassi. |
+| Wörterbuch ⭐ | Serhu Girassi | -4.29 | 71% | Heute geht es um Serhuki Rassi. |
+| wie geschrieben | Serhou Guirassy | -5.90 | 59% | Heute geht es um Siruki Rassi. |
 
 ### Brentford
 
 | Variante | gesprochen als | Punkte | erkannt | Transkript |
 |---|---|---|---|---|
-| wie geschrieben ⭐ | Brentford | -0.63 | 100% | Heute geht es um Brentford. |
-| Wörterbuch | Bräntford | -0.77 | 100% | Heute geht es um Brentford. |
+| Wörterbuch ⭐ | Bräntford | -0.76 | 100% | Heute geht es um Brentford. |
+| wie geschrieben | Brentford | -1.08 | 100% | Heute geht es um Brentford. |
 
 ### Chelsea
 
@@ -489,564 +426,601 @@ Stimme de-AT-IngridNeural, Whisper-Modell small. Punkte: mittlere Log-Wahrschein
 
 | Variante | gesprochen als | Punkte | erkannt | Transkript |
 |---|---|---|---|---|
-| Wörterbuch ⭐ | Kowentri | -0.21 | 100% | Heute geht es um Coventry. |
-| wie geschrieben | Coventry | -0.52 | 100% | Heute geht es um Coventry. |
+| Wörterbuch ⭐ | Kowentri | -0.22 | 100% | Heute geht es um Coventry. |
+| wie geschrieben | Coventry | -0.56 | 100% | Heute geht es um Coventry. |
 
 ### Mauricio Pochettino
 
 | Variante | gesprochen als | Punkte | erkannt | Transkript |
 |---|---|---|---|---|
-| wie geschrieben ⭐ | Mauricio Pochettino | -0.85 | 95% | Heute geht es um Maurizio Pochettino. |
-| Wörterbuch | Mauricio Potschettino | -1.01 | 84% | Heute geht es um Maurizio Pocce Tino. |
+| wie geschrieben ⭐ | Mauricio Pochettino | -0.84 | 95% | Heute geht es um Maurizio Pochettino. |
+| Wörterbuch | Mauricio Potschettino | -1.02 | 84% | Heute geht es um Maurizio Pocce Tino. |
 
 ### Max Verstappen
 
 | Variante | gesprochen als | Punkte | erkannt | Transkript |
 |---|---|---|---|---|
-| wie geschrieben ⭐ | Max Verstappen | -0.04 | 100% | Heute geht es um Max Verstappen. |
-| Wörterbuch | Max Ferstappen | -0.42 | 79% | Heute geht es um Max-Fair-Stappen. |
+| wie geschrieben ⭐ | Max Verstappen | -0.05 | 100% | Heute geht es um Max Verstappen. |
+| Wörterbuch | Max Ferstappen | -0.39 | 79% | Heute geht es um Max-Fair-Stappen. |
 
 ### Oscar Piastri
 
 | Variante | gesprochen als | Punkte | erkannt | Transkript |
 |---|---|---|---|---|
-| Wörterbuch ⭐ | Oskar Piastri | -0.88 | 92% | Heute geht es um Oscar Piaz-Tri. |
-| wie geschrieben | Oscar Piastri | -0.90 | 89% | Heute geht es um Oscar Piaz Tri. |
+| Wörterbuch ⭐ | Oskar Piastri | -0.83 | 89% | Heute geht es um Oscar Piaz Tri. |
+| wie geschrieben | Oscar Piastri | -0.89 | 92% | Heute geht es um Oscar Piaz-Tri. |
 
 ### Carlos Alcaraz
 
 | Variante | gesprochen als | Punkte | erkannt | Transkript |
 |---|---|---|---|---|
-| wie geschrieben ⭐ | Carlos Alcaraz | -0.32 | 100% | Heute geht es um Carlos Alcaraz. |
-| Wörterbuch | Karlos Alkaras | -0.44 | 93% | Heute geht es um Carlos Alcaras. |
+| wie geschrieben ⭐ | Carlos Alcaraz | -0.33 | 100% | Heute geht es um Carlos Alcaraz. |
+| Wörterbuch | Karlos Alkaras | -0.43 | 93% | Heute geht es um Carlos Alcaras. |
 
 ### Novak Djokovic
 
 | Variante | gesprochen als | Punkte | erkannt | Transkript |
 |---|---|---|---|---|
-| Wörterbuch ⭐ | Nowak Djokowitsch | -0.68 | 69% | Heute geht es um Nowak Czokowicz. |
-| wie geschrieben | Novak Djokovic | -0.90 | 62% | Heute geht es um Nawak Czokowicz. |
+| Wörterbuch ⭐ | Nowak Djokowitsch | -0.67 | 69% | Heute geht es um Nowak Czokowicz. |
+| wie geschrieben | Novak Djokovic | -0.83 | 62% | Heute geht es um Nawak Czokowicz. |
 
 ### Six Kings Slam
 
 | Variante | gesprochen als | Punkte | erkannt | Transkript |
 |---|---|---|---|---|
-| wie geschrieben ⭐ | Six Kings Slam | -1.00 | 75% | Heute geht es um 6 Kingslam. |
-| Wörterbuch | Sicks Kings Slämm | -1.02 | 85% | Heute geht es um 6 Kings Slam. |
+| Wörterbuch ⭐ | Sicks Kings Slämm | -0.96 | 75% | Heute geht es um 6 Kingslam. |
+| wie geschrieben | Six Kings Slam | -0.97 | 75% | Heute geht es um 6 Kingslam. |
 
 ### Spotify
 
 | Variante | gesprochen als | Punkte | erkannt | Transkript |
 |---|---|---|---|---|
-| Wörterbuch ⭐ | Spottifai | -0.08 | 100% | Heute geht es um Spotify. |
-| wie geschrieben | Spotify | -0.43 | 100% | Heute geht es um Spotify. |
+| Wörterbuch ⭐ | Spottifai | -0.04 | 100% | Heute geht es um Spotify. |
+| wie geschrieben | Spotify | -0.35 | 100% | Heute geht es um Spotify. |
 
 ### Mr. Brightside
 
 | Variante | gesprochen als | Punkte | erkannt | Transkript |
 |---|---|---|---|---|
-| Wörterbuch ⭐ | Mister Braitsaid | -1.72 | 59% | Heute geht es um Mr. Breitzer-Eat. |
-| wie geschrieben | Mr. Brightside | -3.37 | 64% | Heute geht es um Mr. Brichzeit. |
+| Wörterbuch ⭐ | Mister Braitsaid | -1.64 | 59% | Heute geht es um Mr. Breitzer-Eat. |
+| wie geschrieben | Mr. Brightside | -3.44 | 64% | Heute geht es um Mr. Brichzeit. |
 
 ### The Killers
 
 | Variante | gesprochen als | Punkte | erkannt | Transkript |
 |---|---|---|---|---|
-| Wörterbuch ⭐ | De Killers | -2.08 | 73% | Heute geht es um der Kielers. |
-| wie geschrieben | The Killers | -3.06 | 80% | Heute geht es um Sekillers. |
+| Wörterbuch ⭐ | De Killers | -2.01 | 73% | Heute geht es um der Kielers. |
+| wie geschrieben | The Killers | -3.20 | 80% | Heute geht es um Sekillers. |
 
 ### Game Awards
 
 | Variante | gesprochen als | Punkte | erkannt | Transkript |
 |---|---|---|---|---|
-| Wörterbuch ⭐ | Gejm Awords | -2.03 | 60% | Heute geht es um GEMA-Worts. |
-| wie geschrieben | Game Awards | -3.99 | 60% | Heute geht es um Geme Wurz. |
+| Wörterbuch ⭐ | Gejm Awords | -2.14 | 60% | Heute geht es um GEMA-Worts. |
+| wie geschrieben | Game Awards | -3.83 | 60% | Heute geht es um Geme Wurz. |
 
 ### Gemini
 
 | Variante | gesprochen als | Punkte | erkannt | Transkript |
 |---|---|---|---|---|
-| wie geschrieben ⭐ | Gemini | -0.56 | 100% | Heute geht es um Gemini. |
-| Wörterbuch | Dschemini | -0.63 | 100% | Heute geht es um Gemini. |
+| wie geschrieben ⭐ | Gemini | -0.50 | 100% | Heute geht es um Gemini. |
+| Wörterbuch | Dschemini | -0.54 | 100% | Heute geht es um Gemini. |
 
 ### Monte-Carlo
 
 | Variante | gesprochen als | Punkte | erkannt | Transkript |
 |---|---|---|---|---|
-| wie geschrieben ⭐ | Monte-Carlo | -1.79 | 95% | Heute geht es um Monte Carlo. |
-| Wörterbuch | Monte Karlo | -1.92 | 95% | Heute geht es um Monte Carlo. |
+| wie geschrieben ⭐ | Monte-Carlo | -1.77 | 95% | Heute geht es um Monte Carlo. |
+| Wörterbuch | Monte Karlo | -1.89 | 95% | Heute geht es um Monte Carlo. |
 
 ### Stories
 
 | Variante | gesprochen als | Punkte | erkannt | Transkript |
 |---|---|---|---|---|
-| Wörterbuch ⭐ | Storis | -5.27 | 77% | Heute geht es um Sturis. |
-| wie geschrieben | Stories | -6.10 | 71% | Heute geht es ums Tares. |
+| Wörterbuch ⭐ | Storis | -5.50 | 77% | Heute geht es um Sturis. |
+| wie geschrieben | Stories | -5.83 | 53% | Heute geht es ums Taurus. |
 
 ### Cloud
 
 | Variante | gesprochen als | Punkte | erkannt | Transkript |
 |---|---|---|---|---|
-| wie geschrieben ⭐ | Cloud | -0.16 | 100% | Heute geht es um Cloud. |
-| Wörterbuch | Klaud | -0.23 | 100% | Heute geht es um Cloud. |
-
-### Nasdaq-100
-
-| Variante | gesprochen als | Punkte | erkannt | Transkript |
-|---|---|---|---|---|
-| wie geschrieben ⭐ | Nasdaq-100 | -1.06 | 76% | Heute geht es um Nassdack 100. |
-| Wörterbuch | Näsdäck hundert | -2.73 | 60% | Heute geht es um Nähsteg 100. |
+| wie geschrieben ⭐ | Cloud | -0.18 | 100% | Heute geht es um Cloud. |
+| Wörterbuch | Klaud | -0.24 | 100% | Heute geht es um Cloud. |
 
 ### Sarajevo
 
 | Variante | gesprochen als | Punkte | erkannt | Transkript |
 |---|---|---|---|---|
-| wie geschrieben ⭐ | Sarajevo | -0.78 | 84% | Heute geht es um Sarah Jeevo. |
-| Wörterbuch | Sarajewo | -0.78 | 84% | Heute geht es um Sarah Jeevo. |
+| wie geschrieben ⭐ | Sarajevo | -0.69 | 84% | Heute geht es um Sarah Jeevo. |
+| Wörterbuch | Sarajewo | -0.86 | 78% | Heute geht es um Sarah Jewo. |
 
 ### Kosovo
 
 | Variante | gesprochen als | Punkte | erkannt | Transkript |
 |---|---|---|---|---|
 | wie geschrieben ⭐ | Kosovo | -0.13 | 100% | Heute geht es um Kosovo. |
-| Wörterbuch | Kossowo | -0.15 | 100% | Heute geht es um Kosovo. |
+| Wörterbuch | Kossowo | -0.13 | 100% | Heute geht es um Kosovo. |
 
 ### Novi Sad
 
 | Variante | gesprochen als | Punkte | erkannt | Transkript |
 |---|---|---|---|---|
-| wie geschrieben ⭐ | Novi Sad | -2.70 | 50% | Heute geht es um Noviceet. |
-| Wörterbuch | Nowi Sad | -3.39 | 50% | Heute geht es um Noviceet. |
+| wie geschrieben ⭐ | Novi Sad | -2.63 | 50% | Heute geht es um Noviceet. |
+| Wörterbuch | Nowi Sad | -3.41 | 50% | Heute geht es um Noviceet. |
 
 ### Vojvodina
 
 | Variante | gesprochen als | Punkte | erkannt | Transkript |
 |---|---|---|---|---|
-| Wörterbuch ⭐ | Wojwodina | -1.67 | 70% | Heute geht es um Volvo-Diener. |
-| wie geschrieben | Vojvodina | -1.90 | 36% | Heute geht es um Wohlwurdiener. |
+| Wörterbuch ⭐ | Wojwodina | -1.66 | 70% | Heute geht es um Volvo-Diener. |
+| wie geschrieben | Vojvodina | -2.12 | 36% | Heute geht es um Wohlwurdiener. |
 
 ### Aleksandar Vučić
 
 | Variante | gesprochen als | Punkte | erkannt | Transkript |
 |---|---|---|---|---|
-| Wörterbuch ⭐ | Alexandar Wutschietsch | -0.95 | 65% | Heute geht es um Alexander Wutschitsch. |
-| wie geschrieben | Aleksandar Wutschitsch | -1.54 | 77% | Heute geht es um Alexander Wucic. |
+| Wörterbuch ⭐ | Alexandar Wutschietsch | -0.94 | 65% | Heute geht es um Alexander Wutschitsch. |
+| wie geschrieben | Aleksandar Wutschitsch | -1.57 | 65% | Heute geht es um Alexander Wutschitsch. |
 
 ### Edin Džeko
 
 | Variante | gesprochen als | Punkte | erkannt | Transkript |
 |---|---|---|---|---|
-| Wörterbuch ⭐ | Edinn Dschekko | -3.22 | 60% | Heute geht es um Eden Jacko. |
-| wie geschrieben | Edin Dscheko | -3.41 | 63% | Heute geht es um Eden Giko. |
+| Wörterbuch ⭐ | Edinn Dschekko | -3.25 | 60% | Heute geht es um Eden Jacko. |
+| wie geschrieben | Edin Dscheko | -3.46 | 63% | Heute geht es um Eden Giko. |
 
 ### Tuzla
 
 | Variante | gesprochen als | Punkte | erkannt | Transkript |
 |---|---|---|---|---|
-| Wörterbuch ⭐ | Tusla | -2.24 | 55% | Heute geht es um Tussle. |
-| wie geschrieben | Tuzla | -2.84 | 40% | Heute geht es um Tusse. |
+| Wörterbuch ⭐ | Tusla | -2.22 | 55% | Heute geht es um Tussle. |
+| wie geschrieben | Tuzla | -2.70 | 40% | Heute geht es um Tusse. |
 
 ### Dario Amodei
 
 | Variante | gesprochen als | Punkte | erkannt | Transkript |
 |---|---|---|---|---|
-| Wörterbuch ⭐ | Dario Ammodej | -0.43 | 100% | Heute geht es um Dario Amodei. |
-| wie geschrieben | Dario Amodei | -1.33 | 80% | Heute geht es um Dario am Udai. |
+| Wörterbuch ⭐ | Dario Ammodej | -0.44 | 100% | Heute geht es um Dario Amodei. |
+| wie geschrieben | Dario Amodei | -1.38 | 80% | Heute geht es um Dario am Udai. |
 
 ### Amodei
 
 | Variante | gesprochen als | Punkte | erkannt | Transkript |
 |---|---|---|---|---|
-| Wörterbuch ⭐ | Ammodej | -0.94 | 46% | Heute geht es um Amur-Day. |
-| wie geschrieben | Amodei | -1.79 | 71% | Heute geht es um Ammo Dai. |
+| Wörterbuch ⭐ | Ammodej | -0.89 | 62% | Heute geht es um Amur-Dai. |
+| wie geschrieben | Amodei | -1.71 | 71% | Heute geht es um Ammo Dai. |
 
 ### Muse
 
 | Variante | gesprochen als | Punkte | erkannt | Transkript |
 |---|---|---|---|---|
-| Wörterbuch ⭐ | Mjuhs | -0.64 | 100% | Heute geht es um Muse. |
-| wie geschrieben | Muse | -1.16 | 100% | Heute geht es um Muse. |
+| Wörterbuch ⭐ | Mjuhs | -0.69 | 100% | Heute geht es um Muse. |
+| wie geschrieben | Muse | -1.10 | 100% | Heute geht es um Muse. |
 
 ### Lamine Yamal
 
 | Variante | gesprochen als | Punkte | erkannt | Transkript |
 |---|---|---|---|---|
-| wie geschrieben ⭐ | Lamine Yamal | -1.49 | 88% | Heute geht es um Lamine ja mal. |
-| Wörterbuch | Lamine Jamal | -2.17 | 92% | Heute geht es um Lamine Jamal. |
+| wie geschrieben ⭐ | Lamine Yamal | -1.68 | 88% | Heute geht es um Lamine ja mal. |
+| Wörterbuch | Lamine Jamal | -2.18 | 92% | Heute geht es um Lamine Jamal. |
 
 ### Yamal
 
 | Variante | gesprochen als | Punkte | erkannt | Transkript |
 |---|---|---|---|---|
-| wie geschrieben ⭐ | Yamal | -1.06 | 50% | Heute geht es um ihr Mal. |
-| Wörterbuch | Jamal | -3.42 | 80% | Heute geht es um Jamal. |
+| wie geschrieben ⭐ | Yamal | -0.83 | 50% | Heute geht es um ihr Mal. |
+| Wörterbuch | Jamal | -3.38 | 73% | Heute geht es um Chamal. |
 
 ### Cancelo
 
 | Variante | gesprochen als | Punkte | erkannt | Transkript |
 |---|---|---|---|---|
-| wie geschrieben ⭐ | Cancelo | -1.02 | 80% | Heute geht es um Cancillo. |
-| Wörterbuch | Kanselo | -1.40 | 71% | Heute geht es um Kanzel-O. |
+| wie geschrieben ⭐ | Cancelo | -0.98 | 80% | Heute geht es um Cancillo. |
+| Wörterbuch | Kanselo | -1.35 | 71% | Heute geht es um Kanzel-O. |
 
 ### Fermín López
 
 | Variante | gesprochen als | Punkte | erkannt | Transkript |
 |---|---|---|---|---|
-| Wörterbuch ⭐ | Fermien Lohpes | -2.28 | 96% | Heute geht es um Fermin-Lopez. |
-| wie geschrieben | Fermín López | -2.55 | 64% | Heute geht es um Familienlopes. |
+| Wörterbuch ⭐ | Fermien Lohpes | -2.31 | 96% | Heute geht es um Fermin-Lopez. |
+| wie geschrieben | Fermín López | -2.58 | 64% | Heute geht es um Familienlopes. |
 
 ### López
 
 | Variante | gesprochen als | Punkte | erkannt | Transkript |
 |---|---|---|---|---|
-| wie geschrieben ⭐ | López | -1.27 | 100% | Heute geht es um Lopez. |
+| wie geschrieben ⭐ | López | -1.29 | 100% | Heute geht es um Lopez. |
 | Wörterbuch | Lohpes | -1.34 | 100% | Heute geht es um Lopez. |
 
 ### Beşiktaş
 
 | Variante | gesprochen als | Punkte | erkannt | Transkript |
 |---|---|---|---|---|
-| Wörterbuch ⭐ | Beschiktasch | -2.34 | 76% | Heute geht es um Beschicktasch. |
-| wie geschrieben | Beşiktaş | -3.75 | 70% | Heute geht es um Beschickters. |
+| Wörterbuch ⭐ | Beschiktasch | -2.39 | 76% | Heute geht es um Beschicktasch. |
+| wie geschrieben | Beşiktaş | -3.73 | 70% | Heute geht es um Beschickters. |
 
 ### Poincaré
 
 | Variante | gesprochen als | Punkte | erkannt | Transkript |
 |---|---|---|---|---|
-| wie geschrieben ⭐ | Poincaré | -0.75 | 94% | Heute geht es um Point-Care. |
-| Wörterbuch | Puankare | -0.77 | 100% | Heute geht es um Poincaré. |
+| Wörterbuch ⭐ | Puankare | -0.76 | 100% | Heute geht es um Poincaré. |
+| wie geschrieben | Poincaré | -0.77 | 94% | Heute geht es um Point-Care. |
 
 ### App Store
 
 | Variante | gesprochen als | Punkte | erkannt | Transkript |
 |---|---|---|---|---|
-| Wörterbuch ⭐ | Äppstor | -0.28 | 100% | Heute geht es um App Store. |
-| wie geschrieben | App Store | -1.12 | 82% | Heute geht es um Appstour. |
+| Wörterbuch ⭐ | Äppstor | -0.36 | 100% | Heute geht es um App Store. |
+| wie geschrieben | App Store | -1.24 | 82% | Heute geht es um Appstour. |
 
 ### Golden Globes
 
 | Variante | gesprochen als | Punkte | erkannt | Transkript |
 |---|---|---|---|---|
-| Wörterbuch ⭐ | Golden Glohbs | -0.27 | 100% | Heute geht es um Golden Globes. |
-| wie geschrieben | Golden Globes | -0.60 | 100% | Heute geht es um Golden Globes. |
+| Wörterbuch ⭐ | Golden Glohbs | -0.32 | 100% | Heute geht es um Golden Globes. |
+| wie geschrieben | Golden Globes | -1.30 | 80% | Heute geht es um Geidenglobes. |
 
 ### Beef
 
 | Variante | gesprochen als | Punkte | erkannt | Transkript |
 |---|---|---|---|---|
-| wie geschrieben ⭐ | Beef | -0.61 | 100% | Heute geht es um Beef. |
-| Wörterbuch | Bief | -0.70 | 100% | Heute geht es um Beef. |
+| wie geschrieben ⭐ | Beef | -0.47 | 100% | Heute geht es um Beef. |
+| Wörterbuch | Bief | -0.62 | 100% | Heute geht es um Beef. |
 
 ### Ryan Gosling
 
 | Variante | gesprochen als | Punkte | erkannt | Transkript |
 |---|---|---|---|---|
-| Wörterbuch ⭐ | Raien Gosling | -0.46 | 75% | Heute geht es um Rhein-Gosling. |
-| wie geschrieben | Ryan Gosling | -0.49 | 75% | Heute geht es um Rhein-Gosling. |
+| Wörterbuch ⭐ | Raien Gosling | -0.47 | 75% | Heute geht es um Rhein-Gosling. |
+| wie geschrieben | Ryan Gosling | -0.51 | 75% | Heute geht es um Rhein-Gosling. |
 
 ### Václav Havel
 
 | Variante | gesprochen als | Punkte | erkannt | Transkript |
 |---|---|---|---|---|
-| Wörterbuch ⭐ | Waazlaw Hawel | -1.70 | 42% | Heute geht es um Warzlerfabel. |
-| wie geschrieben | Václav Havel | -1.92 | 64% | Heute geht es um Watzlarvhafel. |
+| Wörterbuch ⭐ | Waazlaw Hawel | -1.86 | 42% | Heute geht es um Warzlerfabel. |
+| wie geschrieben | Václav Havel | -1.94 | 64% | Heute geht es um Watzlarvhafel. |
 
 ### Project Hail Mary
 
 | Variante | gesprochen als | Punkte | erkannt | Transkript |
 |---|---|---|---|---|
-| Wörterbuch ⭐ | Prodschekt Hejl Mäiri | -1.23 | 100% | Heute geht es um Project Hail Mary. |
-| wie geschrieben | Project Hail Mary | -1.32 | 88% | Heute geht es um Project High Mary. |
+| wie geschrieben ⭐ | Project Hail Mary | -1.12 | 88% | Heute geht es um Project High Mary. |
+| Wörterbuch | Prodschekt Hejl Mäiri | -1.33 | 71% | Heute geht es um Projectile-Mere. |
 
 ### Nikki Glaser
 
 | Variante | gesprochen als | Punkte | erkannt | Transkript |
 |---|---|---|---|---|
-| wie geschrieben ⭐ | Nikki Glaser | -2.70 | 82% | Heute geht es um Nikkeglase. |
-| Wörterbuch | Nikki Glejser | -2.77 | 75% | Heute geht es um Nikky Gleese. |
+| wie geschrieben ⭐ | Nikki Glaser | -2.25 | 82% | Heute geht es um Nikkeglase. |
+| Wörterbuch | Nikki Glejser | -2.52 | 75% | Heute geht es um Nikky Gleese. |
 
 ### Camp Nou
 
 | Variante | gesprochen als | Punkte | erkannt | Transkript |
 |---|---|---|---|---|
-| wie geschrieben ⭐ | Camp Nou | -0.54 | 93% | Heute geht es um Camp No. |
-| Wörterbuch | Kamp Nou | -0.57 | 100% | Heute geht es um Camp Nou. |
+| wie geschrieben ⭐ | Camp Nou | -0.58 | 93% | Heute geht es um Camp No. |
+| Wörterbuch | Kamp Nou | -0.71 | 100% | Heute geht es um Camp Nou. |
 
 ### Brad Smith
 
 | Variante | gesprochen als | Punkte | erkannt | Transkript |
 |---|---|---|---|---|
-| Wörterbuch ⭐ | Bräd Smiss | -2.04 | 50% | Heute geht es um Breitsmiss. |
-| wie geschrieben | Brad Smith | -3.59 | 32% | Heute geht es um Prenzmiss. |
+| Wörterbuch ⭐ | Bräd Smiss | -2.14 | 50% | Heute geht es um Breitsmiss. |
+| wie geschrieben | Brad Smith | -3.69 | 32% | Heute geht es um Prenzmiss. |
 
 ### Megaspeed
 
 | Variante | gesprochen als | Punkte | erkannt | Transkript |
 |---|---|---|---|---|
-| wie geschrieben ⭐ | Megaspeed | -0.45 | 71% | Heute geht es um Megaspit. |
-| Wörterbuch | Megaspiehd | -1.02 | 71% | Heute geht es um Megaspät. |
-
-### SpaceX
-
-| Variante | gesprochen als | Punkte | erkannt | Transkript |
-|---|---|---|---|---|
-| wie geschrieben ⭐ | SpaceX | -0.21 | 100% | Heute geht es um SpaceX. |
-| Wörterbuch | Spejs Ex | -1.99 | 62% | Heute geht es um Spies X. |
+| wie geschrieben ⭐ | Megaspeed | -0.52 | 71% | Heute geht es um Megaspit. |
+| Wörterbuch | Megaspiehd | -1.02 | 78% | Heute geht es um Megaspäet. |
 
 ### Bitcoin
 
 | Variante | gesprochen als | Punkte | erkannt | Transkript |
 |---|---|---|---|---|
-| Wörterbuch ⭐ | Bittkoin | -0.08 | 100% | Heute geht es um Bitcoin. |
+| Wörterbuch ⭐ | Bittkoin | -0.07 | 100% | Heute geht es um Bitcoin. |
 | wie geschrieben | Bitcoin | -0.08 | 100% | Heute geht es um Bitcoin. |
 
 ### Gianluigi Donnarumma
 
 | Variante | gesprochen als | Punkte | erkannt | Transkript |
 |---|---|---|---|---|
-| Wörterbuch ⭐ | Dschan Luidschi Donarumma | -1.40 | 73% | Heute geht es um Jean-Louis G. Donnaroma. |
-| wie geschrieben | Gianluigi Donnarumma | -1.45 | 70% | Heute geht es um Chan-Louis Jit Donnaroma. |
+| Wörterbuch ⭐ | Dschan Luidschi Donarumma | -1.41 | 73% | Heute geht es um Jean-Louis G. Donnaroma. |
+| wie geschrieben | Gianluigi Donnarumma | -1.52 | 70% | Heute geht es um Chan-Louis Gid Donneroma. |
 
 ### Enzo Fernández
 
 | Variante | gesprochen als | Punkte | erkannt | Transkript |
 |---|---|---|---|---|
-| wie geschrieben ⭐ | Enzo Fernández | -0.88 | 100% | Heute geht es um Enzo Fernandez. |
-| Wörterbuch | Enzo Fernandess | -0.92 | 93% | Heute geht es um Enzo Fernandes. |
+| wie geschrieben ⭐ | Enzo Fernández | -0.90 | 100% | Heute geht es um Enzo Fernandez. |
+| Wörterbuch | Enzo Fernandess | -0.93 | 93% | Heute geht es um Enzo Fernandes. |
 
 ### Joan García
 
 | Variante | gesprochen als | Punkte | erkannt | Transkript |
 |---|---|---|---|---|
-| Wörterbuch ⭐ | Dschoan Garßia | -2.74 | 50% | Heute geht es um Tone Gas hier. |
-| wie geschrieben | Joan García | -3.79 | 50% | Heute geht es um Tongasier. |
+| Wörterbuch ⭐ | Dschoan Garßia | -2.11 | 82% | Heute geht es um Tone Garcia. |
+| wie geschrieben | Joan García | -3.87 | 50% | Heute geht es um Tongasier. |
 
 ### Kylian Mbappé
 
 | Variante | gesprochen als | Punkte | erkannt | Transkript |
 |---|---|---|---|---|
-| Wörterbuch ⭐ | Kilian Mbappeh | -1.10 | 83% | Heute geht es um Kilian Bapé. |
-| wie geschrieben | Kylian Mbappé | -1.10 | 80% | Heute geht es um Kylianen-Bapé. |
+| wie geschrieben ⭐ | Kylian Mbappé | -1.09 | 80% | Heute geht es um Kylianen-Bapé. |
+| Wörterbuch | Kilian Mbappeh | -1.12 | 83% | Heute geht es um Kilian Bapé. |
 
 ### Martín Zubimendi
 
 | Variante | gesprochen als | Punkte | erkannt | Transkript |
 |---|---|---|---|---|
-| wie geschrieben ⭐ | Martín Zubimendi | -0.73 | 100% | Heute geht es um Martin Zubimendi. |
-| Wörterbuch | Martin Subimendi | -1.12 | 94% | Heute geht es um Martin Subimendi. |
+| wie geschrieben ⭐ | Martín Zubimendi | -0.71 | 100% | Heute geht es um Martin Zubimendi. |
+| Wörterbuch | Martin Subimendi | -1.14 | 94% | Heute geht es um Martin Subimendi. |
 
 ### Harry Kane
 
 | Variante | gesprochen als | Punkte | erkannt | Transkript |
 |---|---|---|---|---|
-| wie geschrieben ⭐ | Harry Kane | -2.27 | 63% | Heute geht es um Harri-Keen. |
-| Wörterbuch | Härri Kehn | -2.47 | 56% | Heute geht es um Herriken. |
+| wie geschrieben ⭐ | Harry Kane | -2.26 | 67% | Heute geht es um Harriken. |
+| Wörterbuch | Härri Kehn | -2.53 | 56% | Heute geht es um Herriken. |
 
 ### Vincent Kompany
 
 | Variante | gesprochen als | Punkte | erkannt | Transkript |
 |---|---|---|---|---|
 | Wörterbuch ⭐ | Winsent Kompani | -1.08 | 69% | Heute geht es um Winsenscompany. |
-| wie geschrieben | Vincent Kompany | -1.33 | 69% | Heute geht es um Winzenscompany. |
+| wie geschrieben | Vincent Kompany | -1.24 | 69% | Heute geht es um Winzenscompany. |
 
 ### Pochettino
 
 | Variante | gesprochen als | Punkte | erkannt | Transkript |
 |---|---|---|---|---|
-| wie geschrieben ⭐ | Pochettino | -0.26 | 100% | Heute geht es um Pochettino. |
-| Wörterbuch | Potschettino | -0.46 | 100% | Heute geht es um Pochettino. |
-
-### Notion
-
-| Variante | gesprochen als | Punkte | erkannt | Transkript |
-|---|---|---|---|---|
-| wie geschrieben ⭐ | Notion | -0.09 | 100% | Heute geht es um Notion. |
-| Wörterbuch | Nouschen | -3.57 | 73% | Heute geht es um Noten. |
+| wie geschrieben ⭐ | Pochettino | -0.28 | 100% | Heute geht es um Pochettino. |
+| Wörterbuch | Potschettino | -0.43 | 100% | Heute geht es um Pochettino. |
 
 ### Mike Mohring
 
 | Variante | gesprochen als | Punkte | erkannt | Transkript |
 |---|---|---|---|---|
-| wie geschrieben ⭐ | Mike Mohring | -1.68 | 83% | Heute geht es um Mike Norring. |
-| Wörterbuch | Maik Mohring | -1.73 | 83% | Heute geht es um Mike Norring. |
-
-### Warsh
-
-| Variante | gesprochen als | Punkte | erkannt | Transkript |
-|---|---|---|---|---|
-| wie geschrieben ⭐ | Warsh | -1.85 | 91% | Heute geht es um Warsch. |
-| Wörterbuch | Uorsch | -6.46 | 60% | Heute geht es um Ursch. |
+| Wörterbuch ⭐ | Maik Mohring | -1.41 | 96% | Heute geht es um Mike Moring. |
+| wie geschrieben | Mike Mohring | -1.57 | 96% | Heute geht es um Mike Moring. |
 
 ### Yan Diomande
 
 | Variante | gesprochen als | Punkte | erkannt | Transkript |
 |---|---|---|---|---|
-| Kandidat 1 ⭐ | Jan Diomande | -1.08 | 92% | Heute geht es um Jan Diomande. |
+| wie geschrieben ⭐ | Yan Diomande | -1.09 | 92% | Heute geht es um Jan Diomande. |
 | Wörterbuch | Jan Diomande | -1.12 | 92% | Heute geht es um Jan Diomande. |
-| wie geschrieben | Yan Diomande | -1.13 | 92% | Heute geht es um Jan Diomande. |
-| Kandidat 2 | Jann Djomande | -3.93 | 75% | Heute geht es um Jan Czomande. |
 
 ### Martin Ødegaard
 
 | Variante | gesprochen als | Punkte | erkannt | Transkript |
 |---|---|---|---|---|
 | Wörterbuch ⭐ | Martin Ödegaard | -1.50 | 93% | Heute geht es um Martin Ödegard. |
-| wie geschrieben | Martin Ødegaard | -3.79 | 90% | Heute geht es um Martin de Garde. |
+| wie geschrieben | Martin Ødegaard | -3.83 | 90% | Heute geht es um Martin de Garde. |
 
 ### Ødegaard
 
 | Variante | gesprochen als | Punkte | erkannt | Transkript |
 |---|---|---|---|---|
-| Wörterbuch ⭐ | Ödegaard | -2.30 | 86% | Heute geht es um Ödegard. |
-| wie geschrieben | Ødegaard | -4.65 | 57% | Heute geht es um Diggart. |
+| Wörterbuch ⭐ | Ödegaard | -2.28 | 86% | Heute geht es um Ödegard. |
+| wie geschrieben | Ødegaard | -4.68 | 57% | Heute geht es um Diggart. |
 
 ### Viktor Gyökeres
 
 | Variante | gesprochen als | Punkte | erkannt | Transkript |
 |---|---|---|---|---|
-| Kandidat 3 ⭐ | Wiktor Gjökeres | -0.91 | 73% | Heute geht es um Victor Jürgeres. |
+| Wörterbuch ⭐ | Wiktor Gjökeres | -0.89 | 73% | Heute geht es um Victor Jürgeres. |
 | wie geschrieben | Viktor Gyökeres | -1.61 | 87% | Heute geht es um Viktor Gülkeres. |
-| Kandidat 2 | Wiktor Jökeresch | -1.73 | 69% | Heute geht es um Viktor Jürgerisch. |
-| Kandidat 1 | Wiktor Djökeresch | -2.72 | 83% | Heute geht es um Viktor Tükeres. |
-| Wörterbuch | Wiktor Djökeresch | -2.81 | 83% | Heute geht es um Viktor Tükeres. |
 
 ### Jude Bellingham
 
 | Variante | gesprochen als | Punkte | erkannt | Transkript |
 |---|---|---|---|---|
-| wie geschrieben ⭐ | Jude Bellingham | -0.11 | 100% | Heute geht es um Jude Bellingham. |
-| Kandidat 2 | Dschuhd Bellinghäm | -0.82 | 71% | Heute geht es um Tooth Bellingham. |
-| Kandidat 1 | Dschud Bellingem | -2.36 | 64% | Heute geht es um Tut Bellingen. |
-| Wörterbuch | Dschud Bellingem | -3.54 | 64% | Heute geht es um Tut Bellingen. |
+| wie geschrieben ⭐ | Jude Bellingham | -0.12 | 100% | Heute geht es um Jude Bellingham. |
+| Wörterbuch | Dschuhd Bellinghäm | -0.65 | 83% | Heute geht es um Tut Bellingham. |
 
 ### Mbappé
 
 | Variante | gesprochen als | Punkte | erkannt | Transkript |
 |---|---|---|---|---|
-| Wörterbuch ⭐ | Mbappeh | -1.76 | 91% | Heute geht es um Bappé. |
-| wie geschrieben | Mbappé | -1.81 | 91% | Heute geht es um Bappé. |
+| Wörterbuch ⭐ | Mbappeh | -1.74 | 91% | Heute geht es um Bappé. |
+| wie geschrieben | Mbappé | -1.81 | 60% | Heute geht es um BAPI. |
 
 ### Micron
 
 | Variante | gesprochen als | Punkte | erkannt | Transkript |
 |---|---|---|---|---|
-| Wörterbuch ⭐ | Maikron | -0.96 | 73% | Heute geht es um MyCon. |
-| wie geschrieben | Micron | -1.66 | 83% | Heute geht es um Mikron. |
-
-### Warby Parker
-
-| Variante | gesprochen als | Punkte | erkannt | Transkript |
-|---|---|---|---|---|
-| wie geschrieben ⭐ | Warby Parker | -0.91 | 91% | Heute geht es um Warby Park. |
-| Kandidat 2 | Worbi Parker | -2.25 | 82% | Heute geht es um Warbeparke. |
-| Wörterbuch | Uorbi Parker | -3.56 | 67% | Heute geht es um Orbi-Parke. |
-| Kandidat 1 | Uorbi Parker | -3.77 | 67% | Heute geht es um Orbi-Parke. |
+| Wörterbuch ⭐ | Maikron | -1.06 | 73% | Heute geht es um MyCon. |
+| wie geschrieben | Micron | -1.63 | 83% | Heute geht es um Mikron. |
 
 ### Gentle Monster
 
 | Variante | gesprochen als | Punkte | erkannt | Transkript |
 |---|---|---|---|---|
 | Wörterbuch ⭐ | Dschentel Monster | -0.28 | 100% | Heute geht es um Gentle Monster. |
-| wie geschrieben | Gentle Monster | -4.23 | 89% | Heute geht es um Gendle-Monster. |
+| wie geschrieben | Gentle Monster | -4.58 | 89% | Heute geht es um Gendle-Monster. |
 
 ### Time-Magazin
 
 | Variante | gesprochen als | Punkte | erkannt | Transkript |
 |---|---|---|---|---|
-| Wörterbuch ⭐ | Taim-Magazin | -0.83 | 82% | Heute geht es um Thai-Magazin. |
-| wie geschrieben | Time-Magazin | -0.98 | 82% | Heute geht es um Teilmagazin. |
-
-### Robin Hood
-
-| Variante | gesprochen als | Punkte | erkannt | Transkript |
-|---|---|---|---|---|
-| wie geschrieben ⭐ | Robin Hood | -0.07 | 100% | Heute geht es um Robin Hood. |
-| Wörterbuch | Robin Hud | -2.54 | 78% | Heute geht es um RobinHUD. |
+| wie geschrieben ⭐ | Time-Magazin | -0.80 | 82% | Heute geht es um Thai-Magazin. |
+| Wörterbuch | Taim-Magazin | -0.92 | 86% | Heute geht es um Teimagazin. |
 
 ### Lille
 
 | Variante | gesprochen als | Punkte | erkannt | Transkript |
 |---|---|---|---|---|
-| Wörterbuch ⭐ | Lihl | -2.56 | 50% | Heute geht es um Lih. |
-| wie geschrieben | Lille | -2.72 | 50% | Heute geht es um Lih. |
+| Wörterbuch ⭐ | Lihl | -2.54 | 50% | Heute geht es um Lih. |
+| wie geschrieben | Lille | -2.68 | 50% | Heute geht es um Lih. |
 
 ### Times of Israel
 
 | Variante | gesprochen als | Punkte | erkannt | Transkript |
 |---|---|---|---|---|
-| Wörterbuch ⭐ | Taims of Israel | -0.27 | 100% | Heute geht es um Times of Israel. |
-| wie geschrieben | Times of Israel | -0.29 | 100% | Heute geht es um Times of Israel. |
+| Wörterbuch ⭐ | Taims of Israel | -0.26 | 100% | Heute geht es um Times of Israel. |
+| wie geschrieben | Times of Israel | -0.30 | 100% | Heute geht es um Times of Israel. |
 
 ### Financial Times
 
 | Variante | gesprochen als | Punkte | erkannt | Transkript |
 |---|---|---|---|---|
-| wie geschrieben ⭐ | Financial Times | -0.10 | 100% | Heute geht es um Financial Times. |
-| Wörterbuch | Fainänschel Taims | -0.23 | 100% | Heute geht es um Financial Times. |
-
-### Zohran Mamdani
-
-| Variante | gesprochen als | Punkte | erkannt | Transkript |
-|---|---|---|---|---|
-| wie geschrieben ⭐ | Zohran Mamdani | -1.56 | 92% | Heute geht es um Zoranmamdani. |
-| Kandidat 1 | Sohran Mamdani | -2.37 | 89% | Heute geht es um Soran Mamdani. |
-| Wörterbuch | Sohran Mamdani | -2.39 | 89% | Heute geht es um Soran Mamdani. |
-| Kandidat 2 | Soran Mamdani | -2.52 | 89% | Heute geht es um Soran Mamdani. |
+| wie geschrieben ⭐ | Financial Times | -0.12 | 100% | Heute geht es um Financial Times. |
+| Wörterbuch | Fainänschel Taims | -0.20 | 100% | Heute geht es um Financial Times. |
 
 ### Whistleblowern
 
 | Variante | gesprochen als | Punkte | erkannt | Transkript |
 |---|---|---|---|---|
-| Kandidat 2 ⭐ | Wisselblouern | -2.33 | 64% | Heute geht es um Wisseblauen. |
+| Wörterbuch ⭐ | Wisselblouern | -2.35 | 64% | Heute geht es um Wisseblauen. |
 | wie geschrieben | Whistleblowern | -2.45 | 71% | Heute geht es um Wistli Bluvern. |
-| Wörterbuch | Uisselblouern | -2.75 | 56% | Heute geht es um Ui-Selbluren. |
-| Kandidat 1 | Uisselblouern | -2.98 | 38% | Heute geht es um Uiizu Bluren. |
 
 ### Happy End
 
 | Variante | gesprochen als | Punkte | erkannt | Transkript |
 |---|---|---|---|---|
-| Wörterbuch ⭐ | Häppi End | -0.54 | 100% | Heute geht es um Happy End. |
-| wie geschrieben | Happy End | -0.58 | 100% | Heute geht es um Happy End. |
-
-### Liverpool
-
-| Variante | gesprochen als | Punkte | erkannt | Transkript |
-|---|---|---|---|---|
-| wie geschrieben ⭐ | Liverpool | -0.16 | 100% | Heute geht es um Liverpool. |
-| Wörterbuch | Liwerpuhl | -1.95 | 84% | Heute geht es um Lieferpool. |
+| Wörterbuch ⭐ | Häppi End | -0.52 | 100% | Heute geht es um Happy End. |
+| wie geschrieben | Happy End | -0.54 | 100% | Heute geht es um Happy End. |
 
 ### Los Angeles
 
 | Variante | gesprochen als | Punkte | erkannt | Transkript |
 |---|---|---|---|---|
-| wie geschrieben ⭐ | Los Angeles | -0.01 | 100% | Heute geht es um Los Angeles. |
+| wie geschrieben ⭐ | Los Angeles | -0.02 | 100% | Heute geht es um Los Angeles. |
 | Wörterbuch | Loss Ändschelis | -0.07 | 100% | Heute geht es um Los Angeles. |
 
 ### Seneca
 
 | Variante | gesprochen als | Punkte | erkannt | Transkript |
 |---|---|---|---|---|
-| wie geschrieben ⭐ | Seneca | -0.77 | 100% | Heute geht es um Seneca. |
-| Wörterbuch | Seneka | -0.82 | 100% | Heute geht es um Seneca. |
-
-### New York
-
-| Variante | gesprochen als | Punkte | erkannt | Transkript |
-|---|---|---|---|---|
-| wie geschrieben ⭐ | New York | -0.03 | 100% | Heute geht es um New York. |
-| Wörterbuch | Nju Jork | -1.69 | 84% | Heute geht es um in New York. |
-
-### Ivica
-
-| Variante | gesprochen als | Punkte | erkannt | Transkript |
-|---|---|---|---|---|
-| wie geschrieben ⭐ | Ivica | -1.15 | 80% | Heute geht es um Iwica. |
-| Wörterbuch | Iwiza | -2.56 | 60% | Heute geht es um Ibiza. |
+| wie geschrieben ⭐ | Seneca | -0.70 | 100% | Heute geht es um Seneca. |
+| Wörterbuch | Seneka | -0.78 | 100% | Heute geht es um Seneca. |
 
 ### MIT
 
 | Variante | gesprochen als | Punkte | erkannt | Transkript |
 |---|---|---|---|---|
 | Wörterbuch ⭐ | Em Ei Ti | -0.08 | 100% | Heute geht es um MIT. |
-| wie geschrieben | MIT | -5.64 | 100% | Heute geht es um mit. |
+| wie geschrieben | MIT | -5.71 | 100% | Heute geht es um mit. |
+
+### Nscale
+
+| Variante | gesprochen als | Punkte | erkannt | Transkript |
+|---|---|---|---|---|
+| wie geschrieben ⭐ | Nscale | -5.68 | 50% | Heute geht es um Enskil. |
+| Kandidat 1 | Enn-Skejl | -5.85 | 36% | Heute geht es um EnSky. |
+| Wörterbuch | Enn-Skejl | -5.90 | 36% | Heute geht es um EnSky. |
+| Kandidat 2 | Enskejl | -6.05 | 36% | Heute geht es um EnSky. |
+
+### West Virginia
+
+| Variante | gesprochen als | Punkte | erkannt | Transkript |
+|---|---|---|---|---|
+| wie geschrieben ⭐ | West Virginia | -0.12 | 100% | Heute geht es um West Virginia. |
+| Wörterbuch | Uest Wirdschinia | -1.55 | 78% | Heute geht es um US-Virginia. |
+| Kandidat 1 | Uest Wirdschinia | -2.00 | 78% | Heute geht es um US-Virginia. |
+| Kandidat 2 | Uestwirdschinja | -2.09 | 57% | Heute geht es um Oesthwirtchenia. |
+
+### Ciena
+
+| Variante | gesprochen als | Punkte | erkannt | Transkript |
+|---|---|---|---|---|
+| Kandidat 1 ⭐ | Siena | -1.33 | 73% | Heute geht es um Sienna. |
+| Wörterbuch | Siena | -1.34 | 73% | Heute geht es um Sienna. |
+| Kandidat 2 | Sie-Enna | -1.64 | 73% | Heute geht es um Sienna. |
+| wie geschrieben | Ciena | -4.47 | 20% | Heute geht es um Zähne. |
+
+### Avigdor Lieberman
+
+| Variante | gesprochen als | Punkte | erkannt | Transkript |
+|---|---|---|---|---|
+| Wörterbuch ⭐ | Awigdor Liberman | -1.05 | 83% | Heute geht es um Avichtor Liebermann. |
+| wie geschrieben | Avigdor Lieberman | -1.41 | 61% | Heute geht es um Erwichter-Liebermann. |
+
+### Yair Lapid
+
+| Variante | gesprochen als | Punkte | erkannt | Transkript |
+|---|---|---|---|---|
+| Wörterbuch ⭐ | Jair Lapid | -1.74 | 50% | Heute geht es um Jaela Piet. |
+| wie geschrieben | Yair Lapid | -2.21 | 60% | Heute geht es um Ja-je-La-pied. |
+
+### Yair Golan
+
+| Variante | gesprochen als | Punkte | erkannt | Transkript |
+|---|---|---|---|---|
+| Wörterbuch ⭐ | Jair Golan | -1.28 | 90% | Heute geht es um Jair Golan. |
+| wie geschrieben | Yair Golan | -2.96 | 58% | Heute geht es um Ja hier Kulahn. |
+
+### Ben-Gvir
+
+| Variante | gesprochen als | Punkte | erkannt | Transkript |
+|---|---|---|---|---|
+| wie geschrieben ⭐ | Ben-Gvir | -2.32 | 86% | Heute geht es um Bangvir. |
+| Wörterbuch | Ben-Gwir | -2.40 | 71% | Heute geht es um Bang-Wir. |
+
+### Jim Himes
+
+| Variante | gesprochen als | Punkte | erkannt | Transkript |
+|---|---|---|---|---|
+| Kandidat 2 ⭐ | Dschim Heims | -1.54 | 67% | Heute geht es um Jim Heinz. |
+| Kandidat 1 | Dschim Haims | -1.54 | 67% | Heute geht es um Jim Heinz. |
+| Wörterbuch | Dschim Haims | -1.81 | 67% | Heute geht es um Jim Heinz. |
+
+### Dan Crenshaw
+
+| Variante | gesprochen als | Punkte | erkannt | Transkript |
+|---|---|---|---|---|
+| Wörterbuch ⭐ | Dän Krenschoh | -4.28 | 92% | Heute geht es um den Crenshaw. |
+| wie geschrieben | Dan Crenshaw | -4.28 | 61% | Heute geht es um den Crencio. |
+| Kandidat 2 | Dän Krenscho | -4.35 | 92% | Heute geht es um den Crenshaw. |
+| Kandidat 1 | Dän Krenschoh | -4.47 | 92% | Heute geht es um den Crenshaw. |
+
+### John Thune
+
+| Variante | gesprochen als | Punkte | erkannt | Transkript |
+|---|---|---|---|---|
+| Wörterbuch ⭐ | Dschon Tjuhn | -0.51 | 100% | Heute geht es um John Thune. |
+| Kandidat 1 | Dschon Tjuhn | -0.60 | 95% | Heute geht es um John Tune. |
+| wie geschrieben | John Thune | -1.06 | 33% | Heute geht es um Chantone. |
+| Kandidat 2 | Dschon Thun | -1.67 | 62% | Heute geht es um Jantun. |
+
+### Jarell Quansah
+
+| Variante | gesprochen als | Punkte | erkannt | Transkript |
+|---|---|---|---|---|
+| wie geschrieben ⭐ | Jarell Quansah | -1.99 | 64% | Heute geht es um Jarell Kvanzer. |
+| Kandidat 2 | Dscharell Kwansa | -3.34 | 57% | Heute geht es um Terrell-Quanzer. |
+| Kandidat 1 | Dscharell Kuansa | -3.99 | 50% | Heute geht es um Terrell Kwanze. |
+| Wörterbuch | Dscharell Kuansa | -4.07 | 50% | Heute geht es um Terrell Kwanze. |
+
+### Real Sociedad
+
+| Variante | gesprochen als | Punkte | erkannt | Transkript |
+|---|---|---|---|---|
+| wie geschrieben ⭐ | Real Sociedad | -1.21 | 88% | Heute geht es um Realsociedat. |
+| Wörterbuch | Real Sosiedad | -1.70 | 64% | Heute geht es um real zu siedern. |
+
+### Resident Evil
+
+| Variante | gesprochen als | Punkte | erkannt | Transkript |
+|---|---|---|---|---|
+| wie geschrieben ⭐ | Resident Evil | -0.07 | 100% | Heute geht es um Resident Evil. |
+| Kandidat 2 | Resident Iwel | -0.07 | 100% | Heute geht es um Resident Evil. |
+| Wörterbuch | Resident Iewil | -0.20 | 100% | Heute geht es um Resident Evil. |
+| Kandidat 1 | Resident Iewil | -0.22 | 100% | Heute geht es um Resident Evil. |
+
+### Jeff Bezos
+
+| Variante | gesprochen als | Punkte | erkannt | Transkript |
+|---|---|---|---|---|
+| wie geschrieben ⭐ | Jeff Bezos | -0.22 | 100% | Heute geht es um Jeff Bezos. |
+| Wörterbuch | Dschef Besos | -0.31 | 100% | Heute geht es um Jeff Bezos. |
+
+### Adam Hložek
+
+| Variante | gesprochen als | Punkte | erkannt | Transkript |
+|---|---|---|---|---|
+| wie geschrieben ⭐ | Adam Hloschek | -3.45 | 78% | Heute geht es um Adam Loschek. |
+| Wörterbuch | Adam Hloschek | -3.48 | 78% | Heute geht es um Adam Loschek. |
