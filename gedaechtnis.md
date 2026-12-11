@@ -5,6 +5,9 @@ Wird nach jeder Folge vom täglichen Auftrag aktualisiert (siehe REDAKTION.md).
 ## Laufende Geschichten
 
 ### Börse & Wirtschaft
+- 10.12. (Do): AUSVERKAUF – S&P 500 −2,9 % (7.047, ~10 % unter Rekord, Woche −3,4 %), Dow −1.587 Pkt./−3,1 % (49.149, unter 50.000), Nasdaq −3,0 %; CPI Nov. im Rahmen (3,7 %, Kern 2,9 %), keine Zinsentlastung, Januar-Erhöhung ~80 % eingepreist. Nscale pausiert Monarch-Campus West Virginia für Anthropic (bis 45 Mrd. $), Finanzierung erhofft Q1 2027; Oracle-CDS teurer als Junk-Schnitt; Apple/Alphabet/Nvidia je >100 Mrd. $ Börsenwert weg; ANT ~−2 %; Ciena −12 % trotz guter Zahlen; Broadcom +2 %, Adobe −2 %; Bitcoin −5 % (~47.000 $), Gold −2 %. DAX −1,43 % (25.605), Rheinmetall +3,1 %, SAP −3,4 % (11.12.)
+- Dario Amodei TIME Person of the Year 2026 (10.12.); Anthropic-Lock-up-Ende Di 15.12. (~21 % des Streubesitzes) (11.12.)
+- Huang vor House-Geheimdienstausschuss (10.12.): Entschuldigung („poor judgment about security“, „I'm sorry“), Affäre/Privatgeräte „Fehler“, Chips nach China umgeleitet eingeräumt; Vorschlag: Nvidia behält Eigentum an Systemen für kleinere Cloud-Anbieter (Vera Rubin); Himes: „Katastrophe für Spionageabwehr“, Crenshaw weiter besorgt (11.12.)
 - 09.12. (Mi): Fed +25 Bp. auf 4,00–4,25 % (12:0), Dot Plot: 17/18 sehen ≥2 Erhöhungen 2027 (Median Ende 2027 4,6 %); Kern-PCE 3,3 % (3-J.-Hoch); Warsh: Inflation nicht schlimmer geworden; Trump: „keine Inflation“. S&P 500 ~flach (7.258, intraday −1,4 %), Nasdaq +0,2 %, Dow flach (50.735); MSFT −4 %, Micron +11 % (Rückkaufsperre CHIPS Act ausgelaufen), NVDA +2,4 % (~133 $), ANT +1,4 % (~118 $), Tesla −4 %, SpaceX +2 % (~138 $); Bitcoin wieder >50.000 $. DAX +0,84 % (25.975, kurz über 26.000), Tui +9 %, Singulus +28 % (SpaceX-Auftrag). Broadcom Q4: Umsatz 35,4 Mrd. $ (+97 %), KI-Chips 22,3 Mrd., Q1-Prognose 38,7 Mrd., nachbörslich ~+3 %; Adobe nachbörslich ~−6 % (10.12.)
 - 08.12. (Di): Erholung – S&P 500 +0,5 % (7.257), Nasdaq +0,8 %, Dow +0,6 % (50.739, Ende von 3 Verlusttagen); MSFT +4 %, Cybersecurity-Rally (Palo Alto, Crowdstrike ~+5 %); Nvidia −0,5 %; SpaceX +5,4 % trotz Lock-up-Ende; Tesla weiter leicht schwächer; ANT +1 % (~117 $). DAX −0,16 % (25.759), Thyssenkrupp −11 %, Industrieproduktion Okt. −2,8 %; AfD-Wahl ohne Börseneffekt (09.12.)
 - Microsoft (Brad Smith) fordert vom Kongress KI-Sicherheitsgesetze bis H1 2027, Prüfung von Frontier-Modellen vor Release; Amodei: keine einseitige Pause, nur mit China (Bericht); 5 US-Bundesstaaten-Politiker bitten Indexanbieter, Anthropic-Aufnahme zu verschieben (Reuters) (09.12.)
@@ -25,6 +28,10 @@ Wird nach jeder Folge vom täglichen Auftrag aktualisiert (siehe REDAKTION.md).
 - Warren Buffett am 01.12. mit 96 gestorben (04.12.)
 
 ### Politik
+- ISRAEL: Eisenkot am 10.12. Regierungschef (58:50, 11 Enthaltungen Joint List, Ra'am unterstützt); Netanjahu in Opposition, will zurück; Kabinett: Eisenkot auch Innen, Lieberman Verteidigung, Lapid Außen, Golan nat. Sicherheit (statt Ben-Gvir); 7.-Okt.-Kommission in erster Woche; keine Wiederaufnahme der Iran-Angriffe nötig; Trump: „excellent“ (11.12.)
+- USA-Shutdown: Haus beschloss Übergangshaushalt bis 19.03.2027 (344:74); Senat-Paket gescheitert (Iran-Kriegslimits); Thune lässt Fr 11.12. über Hausvorlage abstimmen, Frist Sa 12.12. 10 Uhr Taschkent; Shutdown unwahrscheinlich → Ergebnis Folge 12.12. (11.12.)
+- Solingen 10.12.: Haushaltsentwurf 2027 – Gesamtschule Vogelsang von 6 auf 4 Züge (15 Mio. € Einsparung), Linke kritisiert, Ratsliste fälschlich „einstimmig“; Brand Friedenstraße Aufderhöhe, Hund tot (2. in 4 Tagen); Stadtbibliothek IT-Störung behoben; Ex-OB Kurzbach Berater bei Kölner Firma (11.12.)
+- Serbien: 90-Tage-Frist Regierungsbildung ab 17.11. → bis Mitte Feb. 2027; Gašić von Studenten-Delegiertenrat (inoffiziell) als Mandatar; SNS-Parteitag So 13.12. (11.12.)
 - Sachsen-Anhalt: Kabinett Siegmund u. a. Peter Kurth (Ex-CDU-Finanzsenator Berlin) Finanzen/Wirtschaft; CDU-Bundesvorstand einstimmig für Ausschlussverfahren Mohring (Mohring: „Ich habe mit der CDU nicht gebrochen. Aber sie mit mir.“) (10.12.)
 - Israel: Vertrauensabstimmung Knesset über Regierung Eisenkot Do 10.12., 17:30 Israel (20:30 Taschkent), ~59 Stimmen erwartet; Leitlinien: kein Regimewechsel-Ziel Iran, härter gegen gewaltbereite Siedler → Ergebnis in Folge 11.12. (10.12.)
 - Solingen 09.12.: Einstellungsstopp bis 31.03.2027 verlängert, bis 2032 ~300 Stellen weniger (keine betriebsbedingten Kündigungen); Streit Gewerbegebiet Fürkeltrath II (Rat: 50.000 € Planung); Aufzüge Bürgerbüro/Stadtbibliothek/Klingenmuseum wieder in Betrieb; Robin-Hood-Dreh Schloss Burg bis 11.12.; GS Klauberg gewinnt Mathe-Teamwettbewerb; AfD-Gedig „historischer Tag“, Grüne „schwarzer Tag“ (10.12.)
@@ -45,6 +52,7 @@ Wird nach jeder Folge vom täglichen Auftrag aktualisiert (siehe REDAKTION.md).
 - Solingen: OLG Düsseldorf lehnt Wiederaufnahme im Brandanschlag-Fall 1993 ab (04.12., Beschwerde zum BGH möglich); zwei Großbrände 06.12.; „Gläserne Werkstatt“-Streit offen (07.12.)
 
 ### Fußball
+- EL 10.12.: Leverkusen 4:0 Beşiktaş (Afonso Moreira, Kofané, Quansah 2), EL 2.; Hoffenheim 4:1 Anderlecht (Hložek 3). Barça vor Málaga: Pedri fehlt (evtl. zurück 19.12.), Yamal + de Jong bis nach Weihnachten, Christensen offen, Marc Bernal evtl. zurück (11.12.)
 - CL 6. Spieltag: Real 4:2 bei Arsenal (Mbappé 2', 19', Diomande 4', Bellingham 45+3; Ødegaard, Gyökeres) → Real 1. (18), Barça 2. (15), gleiche Tordifferenz; Mbappé 78 Europacup-Tore vor 28 (mehr als Messi). BVB 2:1 Inter (Dimarco; Guirassy Elfm., Beier in letzter Sekunde), BVB 6. (13); Liverpool 1:2 Porto (Wirtz); Stuttgart 0:1 Lille; Bayern 18. (8), City 11. (10). Letzte zwei CL-Spieltage im Januar (10.12.)
 - Leverkusen (EL 4., 12 Pkt.) – Beşiktaş Do 10.12., 01:00 Taschkent (Nacht auf Fr) → Ergebnis in Folge 11.12. (10.12.)
 - Barça 2:1 Man City (08.12.): Fermín López 34. (Kopfball), Haaland 73., Raphinha 78. (26. Saisontor in 21 Spielen, Spieler des Spiels); 9. Sieg in Folge; Flicks 50. CL-Spiel, 36 Siege (Tuchel 32). CL: Barça 1. mit 15 Pkt. (vor Real nur Tordifferenz, Real 1 Spiel weniger), City 11. (11) (09.12.)
@@ -71,14 +79,14 @@ Wird nach jeder Folge vom täglichen Auftrag aktualisiert (siehe REDAKTION.md).
 - Gemini 4 seit Ende Nov.; EU-Kennzeichnungspflicht für KI-Inhalte seit 02.12.
 
 ### Popkultur
+- Game Awards Nacht 10./11.: GOTY-Sieger bei Redaktionsschluss unbekannt (Nominierte u. a. GTA VI, 007 First Light, Resident Evil Requiem) → in Folge 12.12. nachreichen; Wort des Jahres 11.12. 14 Uhr Taschkent → Folge 12.12. (11.12.)
 - 10.12.: TIME Person of the Year (Favorit laut Kalshi: Zohran Mamdani); Game Awards Nacht 10./11. (GTA VI 8 Nominierungen); Google/Samsung-Brille ab 10.12. USA/Südkorea (Warby Parker ab 395 $, Gentle Monster; ohne Display) (10.12.)
 - Golden Globes Nominierungen 07.12.: „The Odyssey“ (Nolan) 9, „The Invite“ 7; Serie „Beef“ S2 5; Verleihung 10.01.2027, Host Nikki Glaser (08.12.)
 - Spotify Wrapped: weltweit Bad Bunny (5. Mal), DE Linkin Park, Top-Song DE „Mr. Brightside“ (07.12.)
 - Ralph Siegel mit 81 gestorben (07.12.)
 
 ## Anstehende Termine (Taschkenter Zeit = MEZ + 4 h)
-- 10.12.: Google-Brille; Huang vor House-Geheimdienstausschuss; 18:30 US-Inflation (CPI); 20:30 Knesset-Abstimmung Eisenkot; Game Awards (Nacht 10./11.); TIME Person of the Year; 01:00 (Nacht auf Fr) Leverkusen – Beşiktaş (EL)
-- 11.12.: GfdS Wort des Jahres (10 Uhr MEZ = 14 Uhr Taschkent); Darts-WM-Start (bis 03.01.); US-Haushaltsfrist (Shutdown-Gefahr, Streit Iran-Kriegsgeld); Handball-Hauptrunde (So 13.12. Frankreich)
+- 11.12.: Senat-Abstimmung Übergangshaushalt; GfdS Wort des Jahres (10 Uhr MEZ = 14 Uhr Taschkent); Darts-WM-Start (bis 03.01.); US-Haushaltsfrist (Shutdown-Gefahr, Streit Iran-Kriegsgeld); Handball-Hauptrunde (So 13.12. Frankreich)
 - 12.12., 22:30: Málaga (Letzter) – Barça, La Rosaleda; 19:30 BVB – Augsburg, Köln – Leipzig; 22:30 Gladbach – Frankfurt
 - 13.12., 21:30: Hoffenheim – Bayern; 23:30 Bremen – Leverkusen; (Mo) 01:00 Real – Osasuna
 - 15.12.: Anthropic-Lock-up-Ende; Copa del Rey Zaragoza – Barça
@@ -108,6 +116,7 @@ Wird nach jeder Folge vom täglichen Auftrag aktualisiert (siehe REDAKTION.md).
 - Feedback zur ersten Folge (03.12.): Aufbau, Struktur und Themen sehr gut, Barça-Stil gut. ABER: zu viel Fakt auf Fakt, schwer zu folgen → erzählen statt aufzählen, weniger Zahlen und Daten, darf dafür länger sein. Sätze nicht abgehackt, gern auch mal länger und fließend. Bundesliga-Vereine nur aus Interesse, kein Fan. Auf Aussprache fremder Namen achten.
 
 ## Bisherige Folgen
+- 11.12.2026 – „Kurssturz an der Wall Street, Amodei ist Person des Jahres und Israel hat einen neuen Regierungschef“ (~19 Min.).
 - 10.12.2026 – „Zinserhöhung, Nvidias Geständnis und Real zieht an Barça vorbei“ (~20 Min.).
 - 03.12.2026 – Erste Tagesausgabe „Huang vor dem Senat, Barças Sieg gegen Atlético und Zinsangst an den Märkten“.
 - 04.12.2026 – „Huang unter Druck, Bitcoin im Verschlüsselungsschreck und Sorgen um Lamine Yamal“ (Buffett-Tod nachgeholt).
