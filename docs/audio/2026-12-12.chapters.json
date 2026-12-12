@@ -1,0 +1,30 @@
+{
+  "version": "1.2.0",
+  "schluessel": "k2-b12a03ec50e2",
+  "chapters": [
+    {
+      "startTime": 0.0,
+      "title": "Begrüßung und Börsenwoche"
+    },
+    {
+      "startTime": 232.5,
+      "title": "Anthropic und die neue Woche"
+    },
+    {
+      "startTime": 441.9,
+      "title": "Politik der Woche"
+    },
+    {
+      "startTime": 598.5,
+      "title": "Solingen"
+    },
+    {
+      "startTime": 888.4,
+      "title": "Barça in Málaga"
+    },
+    {
+      "startTime": 1027.3,
+      "title": "Bundesliga und Handball, Fazit"
+    }
+  ]
+}
