@@ -30,7 +30,9 @@ Wird nach jeder Folge vom täglichen Auftrag aktualisiert (siehe REDAKTION.md).
 - Warren Buffett am 01.12. mit 96 gestorben (04.12.)
 
 ### Politik
-- USA-Shutdown: Senat 85:14 Verfahrensschritt (11.12.), Rick Scott (Sommerzeit-Gesetz) gab Blockade laut CNBC auf; Schlussabstimmung bei Redaktionsschluss offen, Shutdown sehr unwahrscheinlich → Ergebnis in Folge 13.12. nachreichen. House: Resolution gegen Iran-Krieg knapp angenommen (10.12., Senat offen); Farm Bill im House 376:43 (12.12.)
+- SERBIEN – Explosion Rüstungsfabrik Prva iskra in Barič (Obrenovac) 12.12. ~3:30 Uhr: mind. 11 Tote (u. a. Feuerwehrmann), 1.772 suchten medizinische Hilfe, 122 im Krankenhaus; Barič (~6.000 Ew.) evakuiert, Trinkwasser verunreinigt; Ursache offen (Fehler, Technik, Sabotage), Ermittlung Staatsanw. organisierte Kriminalität; Macut (geschäftsf. Premier) 3 Tage Staatstrauer; Čupić vor Ort; SNS-Wahlparteitag (Vučić als Parteichef) um einige Tage verschoben, stattdessen Hilfspaket (13.12.)
+- Solingen 12./13.12.: FDP (Collings) „Haushalt auf Kredit“, ~90 Mio. € neue Schulden, Gläserne Werkstatt „Millionengrab“; aggressiver Ohligser schwer psychisch krank, in Klinik, Ermittlungen abgeschlossen; Abfallkalender 2027 verteilt; Klingenhalle 14.12. zu; Verein „Hunde für Menschen“; BHC trennt sich von Yannick Fraatz, nächster Gegner Magdeburg (13.12.)
+- USA-Shutdown ABGEWENDET: Senat 82:14 (Nacht auf 12.12.), Trump unterschrieb 12.12. („no shutdown“), Finanzierung bis 19.03.2027; Thunes Megapaket (NDAA, Farm Bill, Militär-Zusatzgeld) gescheitert, Scotts Sommerzeit-Antrag gescheitert; ab 03.01. Demokraten Mehrheit in beiden Kammern (Al Jazeera); Thune: „neue Ära“ (13.12.) House: Resolution gegen Iran-Krieg knapp angenommen (10.12., Senat offen); Farm Bill im House 376:43 (12.12.)
 - Wort des Jahres 2026: „Anpassungskrise“ (Steinbrück bei Lanz, Merz aufgegriffen); 2. digitale Gewalt, 3. Brandmauer (12.12.)
 - Solingen 10./11.12.: Haushalt 2027 beschlossen (CDU, SPD, Grüne, BfS, SG Zukunft; gegen AfD, Linke), Grundsteuer B in drei Stufen hoch, Friedhofsgebühren hoch, Genehmigung Bezirksregierung offen; Reizgas FALS: männl. Jugendlicher verdächtigt, Einzeltäter; BIA baut 76 Stellen ab (<500, Transfergesellschaft); Feuerwehr-Funk bei Stromausfall (EU-Ausschreibung); Bürgersprechstunde Neumarkt Do 17.12. 15–17 Uhr; BHC nach Niederlage Göppingen auf Abstiegskurs (12.12.)
 - Serbien 11.12.: noch kein offizieller Premier-Kandidat (Gašić, Čupić, Stojiljković genannt), Treffen 09.12. ohne Einigung; Srdanović hofft auf Regierung bis Jahresende, Frist 15.02.; Haushalt 2027 bis 20.12. sonst vorläufige Finanzierung. Bosnien: Föderation zahlt ab Jan. Kämpfer-Zulage (1,50 KM pro Einsatzmonat, ~383.000 Berechtigte); EU-Rat 15.12. Erweiterung, BiH nicht auf Tagesordnung (12.12.)
@@ -57,6 +59,8 @@ Wird nach jeder Folge vom täglichen Auftrag aktualisiert (siehe REDAKTION.md).
 - Solingen: OLG Düsseldorf lehnt Wiederaufnahme im Brandanschlag-Fall 1993 ab (04.12., Beschwerde zum BGH möglich); zwei Großbrände 06.12.; „Gläserne Werkstatt“-Streit offen (07.12.)
 
 ### Fußball
+- Barça 6:0 in Málaga (12.12.): Fermín López 15'/33' (10. Ligator), Raphinha Elfm. 45+4 (Foul an Adeyemi), Gabriel Jesus 76'/80' (eingewechselt), Adeyemi 85'; ohne Lamine/Pedri; Flick: „Fermín schießt immer wichtige Tore“, Adeyemi „Schnelligkeit unglaublich“. Tabelle: Barça 48 (17 Sp.), Real 37 (16), Atlético 34, Betis 30; Málaga 6. Niederlage in Folge, sieglos (13.12.)
+- BL 13. Sp. Sa: BVB 4:2 Augsburg (4:0 zur Pause, alle nach Standards; ET, Fábio Silva, Nmecha, Guirassy), BVB 30; Köln 4:1 Leipzig (Mikey Moore 2); Gladbach 2:2 Frankfurt (Letzter, 6 Pkt., 7 sieglos, letztes Spiel vor Pause auf Schalke); Stuttgart 2:1 Union; Paderborn 1:4 Elversberg. Tabelle: BVB 30 (13), Bayern 26 (12), Leverkusen 25, Freiburg 24, Leipzig 22; unten Schalke 10, Union 7, Gladbach 6 (13.12.)
 - Barça vor Málaga (11.12.): Kader ohne Lamine (Rückkehr 02.01. Derby Espanyol), Pedri (evtl. 19.12.), de Jong, Christensen, Bardghji, Espart; Bernal zurück, Talente Àlex Campos + Orian Goren dabei. Flick: „brauche keinen langen Vertrag“, „nie gesagt, dass ich nicht weitermache“ (Laporta will bis 2031); 20 Siege aus 22. Málaga Letzter (15 Pkt.), Trainer nach 1:6 in Sevilla entlassen. Real ohne Tchouaméni (Sperre), Valverde fraglich (Achillessehne) (12.12.)
 - BL 13. Sp. Fr: HSV 1:3 Schalke (Karaman, Sylla, Hwang; erster Sieg nach 9 Spielen, Schalke 16.) (12.12.)
 - EL 10.12.: Leverkusen 4:0 Beşiktaş (Afonso Moreira, Kofané, Quansah 2), EL 2.; Hoffenheim 4:1 Anderlecht (Hložek 3). Barça vor Málaga: Pedri fehlt (evtl. zurück 19.12.), Yamal + de Jong bis nach Weihnachten, Christensen offen, Marc Bernal evtl. zurück (11.12.)
@@ -79,6 +83,7 @@ Wird nach jeder Folge vom täglichen Auftrag aktualisiert (siehe REDAKTION.md).
 - F1: Finale Abu Dhabi – Verstappen Sieger, Piastri, Antonelli; Antonelli Weltmeister (jüngster), Mercedes Konstrukteurs-WM (07.12.)
 
 ### Technik & KI
+- OpenAI GPT-6.3 Astra (11.12., laut Tech-Digest): Audio/Video-Eingabe, Dauermodus bis 24 h, Cyber-Risiko „critical“ (13.12.)
 - Claude half Doktorand (Uni Toronto) einen Zwergplaneten-Kandidaten (700–900 km) jenseits Neptun in öffentlichen Daten zu finden, MIT-Team unabhängig; Planet Nine nicht gefunden (10.12.)
 - Google Nano Banana 3 (Bildmodell, auch in der Suche); OpenAI/Microsoft/Nvidia/Notion: Absichtserklärung zu austauschbarem Kontext zwischen KI-Agenten (09.12.)
 - OpenAI: Modell soll glatte 4D-Poincaré-Vermutung widerlegt haben (unabhängige Prüfung offen); YouTube: keine Abo-Ausschüttung für reine KI-Musik; Apple erwägt Laden für KI-Agenten (Bloomberg) (08.12.)
@@ -95,11 +100,10 @@ Wird nach jeder Folge vom täglichen Auftrag aktualisiert (siehe REDAKTION.md).
 
 ## Anstehende Termine (Taschkenter Zeit = MEZ + 4 h)
 - Darts-WM bis 03.01.
-- 12.12., 22:30: Málaga (Letzter) – Barça, La Rosaleda; 19:30 BVB – Augsburg, Köln – Leipzig; 22:30 Gladbach – Frankfurt
-- 13.12., 21:30: Hoffenheim – Bayern; 22:00 Handball-EM Deutschland – Frankreich; 23:30 Bremen – Leverkusen; (Mo) 01:00 Real – Osasuna
+- 13.12., 19:30 Mainz – Freiburg; 21:30 Hoffenheim – Bayern; 22:00 Handball-EM Deutschland – Frankreich; 23:30 Bremen – Leverkusen; (Mo) 01:00 Real – Osasuna → Ergebnisse in Folge 14.12.
 - 14.12.: Oracle-Zahlen
-- 15.12.: Anthropic-Lock-up-Ende; ZEW; EU-Rat Erweiterung; Copa del Rey Zaragoza – Barça
-- 13.12.: SNS-Parteitag Serbien
+- 15.12.: Anthropic-Lock-up-Ende; ZEW; EU-Rat Erweiterung; (Nacht auf Mi) 01:00 Copa del Rey Real Saragossa – Barça (Ibercaja Estadio)
+- SNS-Parteitag Serbien: verschoben um „einige Tage“ (ca. 4–5)
 - 17.12.: EZB-Zinsentscheid 18:15 Taschkent (erw. 2,75 %), BoE, Ifo; Micron + Nike; Bürgersprechstunde Neumarkt Solingen
 - 18.12.: BoJ; Bundesrat (AfD-Verbot-AG); Handball-EM-HF
 - 20.12.: Frist Haushalt Serbien
@@ -127,6 +131,7 @@ Wird nach jeder Folge vom täglichen Auftrag aktualisiert (siehe REDAKTION.md).
 - Feedback zur ersten Folge (03.12.): Aufbau, Struktur und Themen sehr gut, Barça-Stil gut. ABER: zu viel Fakt auf Fakt, schwer zu folgen → erzählen statt aufzählen, weniger Zahlen und Daten, darf dafür länger sein. Sätze nicht abgehackt, gern auch mal länger und fließend. Bundesliga-Vereine nur aus Interesse, kein Fan. Auf Aussprache fremder Namen achten.
 
 ## Bisherige Folgen
+- 13.12.2026 – „Barças Sechs zu null, kein Stillstand in Washington und eine Explosion bei Belgrad“ (Wochenend-Format, ~15 Min.).
 - 12.12.2026 – „Eine bittere Börsenwoche, Anthropics Risikobericht und Barça in Málaga“ (Wochenend-Format, ~24 Min.).
 - 11.12.2026 – „Kurssturz an der Wall Street, Amodei ist Person des Jahres und Israel hat einen neuen Regierungschef“ (~19 Min.).
 - 10.12.2026 – „Zinserhöhung, Nvidias Geständnis und Real zieht an Barça vorbei“ (~20 Min.).
