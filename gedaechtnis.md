@@ -5,6 +5,7 @@ Wird nach jeder Folge vom täglichen Auftrag aktualisiert (siehe REDAKTION.md).
 ## Laufende Geschichten
 
 ### Börse & Wirtschaft
+- 14.12. (Mo früh): Asien erholt (Nikkei ~+2 %, Tankan Großindustrie +27 = höchster seit 1991), Futures leicht positiv; Brent ~85 $, Bitcoin ~47.700 $. ANT Fr +4,7 % auf ~121,6 $ (~+47 % über IPO 83 $); heute erste Analystenstudien der IPO-Banken; Lock-up Di: ~303 Mio. Aktien (~25 % Streubesitz), weitere Tranchen 05.01., 19.01., 02.02.; Gründer bis Q3 2027 gesperrt; Nasdaq-100 21.12., Indexkäufe ~12,7 Mrd. $. OpenAI verfehlt Nov.-Umsatzziele (WSJ, ~50 Mrd. $ annualisiert, stagnierend). Oracle-Zahlen heute nach US-Schluss (Aktie YTD ~−50 %). Lutnick Do 17.12. vor Senats-Bankenausschuss (Chipexporte). Puma verfehlt Jahresziel (nachbörslich −3,6 %). Digitaler Euro: Einigung Rat/EP 10.12., Pilot H2 2027 (14.12.)
 - 11.12. (Fr): S&P 500 +0,3 % (7.066), Nasdaq +1,1 %, Dow −0,3 % (48.994); WOCHE: S&P −3,2 %, Dow −3,5 %, Nasdaq −2,5 % (schwächste seit Ende Nov.). Chips +4 %, Nvidia leicht im Plus, aber seit Okt.-Hoch fast halbiert (~126 $, wieder auf Stand vor Huang-Rückkehr 23.11.). Öl −6 % (Brent ~83–85 $, tiefster seit Aug.) wegen House-Votum gegen Iran-Krieg + Netanjahu-Ablösung; Airlines +8–15 %. Fed-Gouverneur Waller: Erhöhung „very hawkish signal“. DAX −1,13 % (25.316), Woche −2,3 % (Rekord Mitte Nov. ~27.000); BMW +2,8 %, Lufthansa +4,5 %, Deutsche Börse −2,8 % (12.12.)
 - Anthropic Risikobericht (10./11.12.): unveröffentlichtes „Model 7“ deutlich stärker; Misalignment-Risiko „sehr niedrig“→„niedrig“, automatisierte KI-Forschung „unsicher“; nächstes Training ≥6 Wochen verschoben, >100 Mitarbeiter zu Sicherheit; Verbot, Modelle zum Knacken von Verschlüsselung zu nutzen (12.12.)
 - Woche 14.–18.12.: Mo Oracle; Di Anthropic-Lock-up-Ende + ZEW; Mi US-Einzelhandel; Do EZB 18:15 Taschkent (erwartet 2,75 %), BoE, Ifo, abends Micron + Nike; Nacht auf Fr BoJ (evtl. 1,50 %), Fr Hexensabbat; Mo 21.12. ANT im Nasdaq-100 (12.12.)
@@ -18,18 +19,16 @@ Wird nach jeder Folge vom täglichen Auftrag aktualisiert (siehe REDAKTION.md).
 - 07.12. (Mo): S&P 500 −1,0 % (7.223), Nasdaq −1,5 %, Dow −0,7 % (50.421); DAX −0,45 % (25.799, scheiterte Fr an 26.000), Infineon −3,5 %; Meta +4 % (KI-App Muse in Europa) (08.12.)
 - US-Arbeitsmarkt Nov.: −6.000 Stellen (Konsens ~+86.000), Quote 4,0 %, Vormonate −78.000 revidiert (07.12.)
 - 04.12. (Fr): WSJ-Bericht OpenAI-Umsatz stagniert (~50 Mrd. $ annualisiert, ~20 % unter Q4-Ziel) → S&P 500 −1,5 % (7.297), Nasdaq −2,4 %, Dow −0,8 % (50.761); Woche ~flach. Oracle −9 %, MSFT −3,7 %, Alphabet −2,2 % (07.12.)
-- DAX 04.12.: 25.917 (+0,4 %), Woche ~+2 %, zweite Gewinnwoche; Rheinmetall Spitze (07.12.)
-- EZB: Erhöhung auf 2,75 % am 17.12. erwartet
-- Nvidia: Huang-Affäre
 - Nvidia 10-Q am 09.12. fristgerecht eingereicht (22:41 MEZ): wesentliche Schwächen interne Kontrollen („tone at the top“), Whistleblower-Hinweise nicht eskaliert, keine Bilanzkorrektur; Ermittlungen SEC, DOJ, Commerce, Bundesstaaten; 8 Aktionärsklagen; Huang-Gehalt 1 $ bis Ende GJ 2028, verzichtet auf ~189 Mio. $ nicht fällige Aktien; nachbörslich +2,6 %. Huang 10.12. vor House-Geheimdienstausschuss (10.12.)/Exportverstöße, Board-Untersuchung seit 08.11.; Senats-Anhörung 03.12.; 04.12. 10-Q verspätet + wesentliche Schwächen in Finanzkontrollen, Aktie −7,8 % auf ~139 $ (nachbörslich weiter −2,7 %); Justizminister Blanche (06.12.): keine Hinweise auf Straftat; 10-Q bis 09.12.; Huang 10.12. vor Geheimdienstausschuss des Repräsentantenhauses (nicht öffentlich); Mo 07.12. weitere −5,7 % auf ~131 $ (08.12.)
 - Verschlüsselung: Anthropic-Papiere 01.12., NSA-Warnung 02.12.; gemeinsame Erklärung Anthropic+OpenAI 05.12.: unveröffentlichte Modelle fanden Schwächen in verbreiteter Krypto, keine unmittelbare Gefahr, eigene Post-Quanten-Umstellung bis H1 2027; Reuters 06.12.: NSA erwägt Beschränkungen KI-Kryptoforschung (07.12.)
 - Anthropic (ANT): Börsengang 19.11. (83 $), Fr 04.12. Rekord ~126 $; Mo 07.12. −8 % auf ~116 $ (laut Fool wegen Amodeis Bremsforderungen; Trainingsverschiebung war am 30.11., Folge 03.12.); Lock-up-Ende 15.12.; Nasdaq-100 21.12. (08.12.)
-- Bitcoin: Tief ~40.900 $ am 05.12. (tiefster Stand seit Jan. 2024), Erholung auf ~46.500 $ (06.12.); Woche ~−23 % (07.12.)
 - Tesla–SpaceX-Fusion GEPLATZT (07.12., Bewertungsstreit, Tesla-Sonderausschuss aufgelöst); Tesla −10,4 %, SpaceX −2,9 % (~128 $); SpaceX-Lock-up-Ende Di 08.12. (08.12.)
 - Commerzbank/Unicredit: Abwicklung 07.12., Unicredit knapp 50 %; a.o. HV 04.02.2027, Orcel will AR-Vorsitz (statt Weidmann); Orlopp: „Lasst euch nicht entmutigen“ (07.12.)
-- Warren Buffett am 01.12. mit 96 gestorben (04.12.)
 
 ### Politik
+- 14.12.: G20 in Doral/Miami 14.–15.12. (Trump-Resort), Merz dabei, Putin per Video, Südafrika + Selenskyj nicht eingeladen; Trump–Xi-Dinner Di 15.12. (Handelsfrieden läuft im Jan. aus). UKRAINE: Putin stimmt Waffenruhen zu (31.12.–02.01. und 06.–08.01.), Trump-Vorschlag 24.–26.12. in Prüfung; Gefangenenaustausch je 1.702 (~15./16.12.); Busangriff Saporischschja ≥25 Tote. Hormus: IRGC behauptet 5 Tanker auf Minen, CENTCOM „FALSE“. Eisenkot soll noch im Dez. zu Trump nach Mar-a-Lago. DE: Demos gegen AfD-Regierung Sa 12.12. (Campact >130.000; Hamburg >20.000 Polizei); INSA 13.12.: AfD 29, Union 19, SPD 15, Grüne 14, Linke 10; Merz: keine AfD-Verbotsentscheidung vor Kölner Gerichtsurteil; Klingbeil tritt im Jan. nicht mehr als SPD-Chef an (Berichte; Schwesig Favoritin, Heil); EU-Gipfel auf einen Tag verkürzt, MFF-Sondergipfel Ende Jan. (14.12.)
+- SERBIEN 14.12.: Barič-Tote 14 (inkl. Feuerwehrmann, Polizist, Indonesier), 1.727 untersucht, >240 im KH; Brand So noch aktiv; Evakuierte auf Belgrader Messe, Wasserverbot Obrenovac; JTOK ermittelt (Art. 288), keine Festnahmen; Bratislav Gašić schließt Sabotage nicht aus, Čupić verlangt Erklärung; Werksleiter Biočanin: jahrelang zu wenig Lagerplatz gewarnt; Trauer bis 15.12. (RS, Montenegro auch); Sport abgesagt. SNS-Parteitag evtl. Do 17.12. Präsidentenwahl 27.12. nur noch 3 Kandidaten: Karić, Dačić, Saičić (Mihajlović am 11.12. zurückgezogen, Nestorović abgelehnt). BiH: RS-Regierung Igor Dodik Abstimmung Di 15.12. (14.12.)
+- Solingen 14.12.: BHC 26:34 Magdeburg (Hangstein 8, Fraatz verabschiedet, Abstiegsplatz droht); BHC-Frauen: Norma Goldmann Saisonaus; Weihnachtsmarkt mit Herz am Vogelsang (Spenden Botan. Garten + Hospiz); Stadtwerke: ~30 % Selbstablesung; Rollhaus (AWO-Skatehalle) Finanzierung unsicher; Di 15.12. Ordnungsamt-Stellen zu (14.12.)
 - SERBIEN – Explosion Rüstungsfabrik Prva iskra in Barič (Obrenovac) 12.12. ~3:30 Uhr: mind. 11 Tote (u. a. Feuerwehrmann), 1.772 suchten medizinische Hilfe, 122 im Krankenhaus; Barič (~6.000 Ew.) evakuiert, Trinkwasser verunreinigt; Ursache offen (Fehler, Technik, Sabotage), Ermittlung Staatsanw. organisierte Kriminalität; Macut (geschäftsf. Premier) 3 Tage Staatstrauer; Čupić vor Ort; SNS-Wahlparteitag (Vučić als Parteichef) um einige Tage verschoben, stattdessen Hilfspaket (13.12.)
 - Solingen 12./13.12.: FDP (Collings) „Haushalt auf Kredit“, ~90 Mio. € neue Schulden, Gläserne Werkstatt „Millionengrab“; aggressiver Ohligser schwer psychisch krank, in Klinik, Ermittlungen abgeschlossen; Abfallkalender 2027 verteilt; Klingenhalle 14.12. zu; Verein „Hunde für Menschen“; BHC trennt sich von Yannick Fraatz, nächster Gegner Magdeburg (13.12.)
 - USA-Shutdown ABGEWENDET: Senat 82:14 (Nacht auf 12.12.), Trump unterschrieb 12.12. („no shutdown“), Finanzierung bis 19.03.2027; Thunes Megapaket (NDAA, Farm Bill, Militär-Zusatzgeld) gescheitert, Scotts Sommerzeit-Antrag gescheitert; ab 03.01. Demokraten Mehrheit in beiden Kammern (Al Jazeera); Thune: „neue Ära“ (13.12.) House: Resolution gegen Iran-Krieg knapp angenommen (10.12., Senat offen); Farm Bill im House 376:43 (12.12.)
@@ -48,9 +47,6 @@ Wird nach jeder Folge vom täglichen Auftrag aktualisiert (siehe REDAKTION.md).
 - Deutschlandtrend: AfD 27, Union 20, Grüne 16, SPD 13; Grünen-Parteitag: Banaszak/Brantner bestätigt, Vermögensteuer ab 100 Mio. (07.12.)
 - IMK-Ergebnisse: Drohnenabwehr-Strategie einstimmig, keine neuen Bunker (U-Bahnhöfe/Tiefgaragen), kein Böllerverbot (vertagt aufs Frühjahr), kein AfD-Verbotsverfahren-Beschluss (07.12.)
 - Iran-Krieg seit 28.02.2026; Iran: mehrere Tanker in Hormus auf Minen gelaufen (unbestätigt), Öl +1 $; US bestätigt F-16 von eigenem Flugzeug getroffen; Demokraten wollen Kriegsgeld im Haushalt begrenzen (08.12.)
-- Israel: Eisenkot verkündet Regierungsbildung (06.12.), Knesset-Abstimmung binnen 7 Tagen; Netanjahu noch im Amt, Neuwahl im Januar möglich (08.12.)
-- Gaza: Israel tötet Hamas-Militärchef Nafez Sabih (06.12.)
-- USA: Haushaltsfrist Fr 11.12. (Shutdown-Gefahr, Streit um Iran-Kriegsgeld); Waltz wird Pressesprecher (07.12.)
 - Ukraine: nichts Außergewöhnliches; deutsche Botschaft Kiew beschädigt (02.12.)
 - Solingen 07.12.: Reizgas in Mensa der Friedrich-Albert-Lange-Schule (Wald), ~70 Betroffene, ~11 im Krankenhaus, Ursache offen; Kellerbrand Hauptstraße: Mordkommission, ein Mann festgenommen (U-Haft beantragt); Klingenhalle 14.12. geschlossen (08.12.)
 - Solingen 09.12.: Fahrbahndeckenprogramm 21 Straßen/1,8 Mio. €, noch Buckerter Str. + Ehren vor Winter, 4 Straßen ins Frühjahr; Unfall Höhscheid (Junge 7 leicht verletzt); 9 neue ehrenamtliche Klinikseelsorgerinnen (Einführung Sa 12.12., 14 Uhr); MdB Jürgen Hardt (CDU) zur Siegmund-Wahl: „Zäsur“ (09.12.)
@@ -59,6 +55,7 @@ Wird nach jeder Folge vom täglichen Auftrag aktualisiert (siehe REDAKTION.md).
 - Solingen: OLG Düsseldorf lehnt Wiederaufnahme im Brandanschlag-Fall 1993 ab (04.12., Beschwerde zum BGH möglich); zwei Großbrände 06.12.; „Gläserne Werkstatt“-Streit offen (07.12.)
 
 ### Fußball
+- 14.12.: Real 5:0 Osasuna (Mbappé Elfm., Bernardo Silva, Güler, Vinícius, Espí) → Barça 48, Real 40, Atlético 35 (2:2 Valencia), Betis 31 (1:1 Racing). Barça: Copa bei Real Saragossa Di 15.12. 21 Uhr MEZ (Mi 01:00 Taschkent); Pedri ab heute Teiltraining, Ziel Real Sociedad Sa 19.12. 21 Uhr MEZ (So 01:00 Taschkent); Yamal Training ~28.12., Ziel Espanyol 02.01.; de Jong evtl. bis Mitte Jan.; Christensen neuer Rückfall, Flick-Krisentreffen. BL 13. Sp. So: Hoffenheim 3:1 Bayern (Hložek 2, erste BL-Niederlage; Kompany: „keine Ausreden“), Bremen 0:3 Leverkusen (5. Sieg i. F.), Mainz 1:4 Freiburg. Tabelle: BVB 30, Leverkusen 28, Freiburg 27, Bayern 26, Leipzig 22; unten Gladbach 6. 14. Sp. (letzter vor Pause): Fr 18.12. Bayern–Bremen, Sa Leipzig–BVB, So Schalke–Gladbach. PL: Arsenal 4:1 Bournemouth (+6 auf City), City 3:3 Chelsea, Palace 2:1 Man United (United im Abstiegskampf). Man-City-Berufung ab 14.12. (bis ~18.12., Urteil bis Mitte Jan.)
 - Barça 6:0 in Málaga (12.12.): Fermín López 15'/33' (10. Ligator), Raphinha Elfm. 45+4 (Foul an Adeyemi), Gabriel Jesus 76'/80' (eingewechselt), Adeyemi 85'; ohne Lamine/Pedri; Flick: „Fermín schießt immer wichtige Tore“, Adeyemi „Schnelligkeit unglaublich“. Tabelle: Barça 48 (17 Sp.), Real 37 (16), Atlético 34, Betis 30; Málaga 6. Niederlage in Folge, sieglos (13.12.)
 - BL 13. Sp. Sa: BVB 4:2 Augsburg (4:0 zur Pause, alle nach Standards; ET, Fábio Silva, Nmecha, Guirassy), BVB 30; Köln 4:1 Leipzig (Mikey Moore 2); Gladbach 2:2 Frankfurt (Letzter, 6 Pkt., 7 sieglos, letztes Spiel vor Pause auf Schalke); Stuttgart 2:1 Union; Paderborn 1:4 Elversberg. Tabelle: BVB 30 (13), Bayern 26 (12), Leverkusen 25, Freiburg 24, Leipzig 22; unten Schalke 10, Union 7, Gladbach 6 (13.12.)
 - Barça vor Málaga (11.12.): Kader ohne Lamine (Rückkehr 02.01. Derby Espanyol), Pedri (evtl. 19.12.), de Jong, Christensen, Bardghji, Espart; Bernal zurück, Talente Àlex Campos + Orian Goren dabei. Flick: „brauche keinen langen Vertrag“, „nie gesagt, dass ich nicht weitermache“ (Laporta will bis 2031); 20 Siege aus 22. Málaga Letzter (15 Pkt.), Trainer nach 1:6 in Sevilla entlassen. Real ohne Tchouaméni (Sperre), Valverde fraglich (Achillessehne) (12.12.)
@@ -75,6 +72,7 @@ Wird nach jeder Folge vom täglichen Auftrag aktualisiert (siehe REDAKTION.md).
 - Man City: 114 von 115 Punkten schuldig, Berufungsanhörung evtl. Mitte Dezember, Urteil 2027
 
 ### Tennis & Sport
+- Handball-EM Frauen: 23:22 Frankreich (Filter Spielerin des Spiels, Kapitänin für verletzte Döll), DE 6 Pkt. Gruppenerster; Di 15.12. 20:30 MEZ (Mi 00:30 Taschkent) vs Kroatien, Mi 16.12. 18 Uhr MEZ vs Niederlande; HF Fr 18.12., Finale So 20.12. Darts-WM: Beau Greaves schlägt Wade 3:0 (2. Frau in Runde 2). Six Kings Slam 27.–30.12. ohne Sinner (Ersatz Learner Tien) (14.12.)
 - Handball-EM Frauen: 36:24 Polen (HZ 23:12, Döll 9; Leuchter, Wachter krank; 36 Tore = Einstellung dt. EM-Bestwert 2014); So 13.12. 22 Uhr Taschkent vs Frankreich, nur Top 2 ins HF (12.12.)
 - Djokovic: Nadal bestreitet Aussage „schafft 25 nicht“ (Country Life); Djokovic testet neuen Schläger; 22. AO-Teilnahme (Rekord); AO ab 17.01., Topgesetzt Zverev/Alcaraz, Sinner fehlt (12.12.)
 - Zverev Jahres-Nr. 1 (2026: nur zwei Titel, beide Grand Slams – French Open und US Open, Open-Era-Premiere) (07.12.)
@@ -83,6 +81,7 @@ Wird nach jeder Folge vom täglichen Auftrag aktualisiert (siehe REDAKTION.md).
 - F1: Finale Abu Dhabi – Verstappen Sieger, Piastri, Antonelli; Antonelli Weltmeister (jüngster), Mercedes Konstrukteurs-WM (07.12.)
 
 ### Technik & KI
+- GPT-6.3 Astra Details: Audio/Video nativ, „Persistent“-Modus >24 h, laut OpenAI Regressionen (übergeht eher Warnungen). OpenAI veröffentlicht 12 unbegutachtete Beweis-Manuskripte (abc-Vermutung, erw. Riemann) nach Anthropic-Riemann-Behauptung (Alpoge, 20.11.) – „Mathe-Krieg“ (14.12.)
 - OpenAI GPT-6.3 Astra (11.12., laut Tech-Digest): Audio/Video-Eingabe, Dauermodus bis 24 h, Cyber-Risiko „critical“ (13.12.)
 - Claude half Doktorand (Uni Toronto) einen Zwergplaneten-Kandidaten (700–900 km) jenseits Neptun in öffentlichen Daten zu finden, MIT-Team unabhängig; Planet Nine nicht gefunden (10.12.)
 - Google Nano Banana 3 (Bildmodell, auch in der Suche); OpenAI/Microsoft/Nvidia/Notion: Absichtserklärung zu austauschbarem Kontext zwischen KI-Agenten (09.12.)
@@ -92,6 +91,7 @@ Wird nach jeder Folge vom täglichen Auftrag aktualisiert (siehe REDAKTION.md).
 - Gemini 4 seit Ende Nov.; EU-Kennzeichnungspflicht für KI-Inhalte seit 02.12.
 
 ### Popkultur
+- Lee Majors mit 87 gestorben (12.12.); Ein Herz für Kinder Rekord >30 Mio. € (Goldenes Herz: Bernd Siggelkow/Arche); „Dunesday“ 18.12.: Dune 3 + Avengers: Doomsday starten in USA am selben Tag (14.12.)
 - Game Awards: GTA VI Spiel des Jahres, 8 Preise an dem Abend, mit 2× Most Anticipated 10 insgesamt = meistausgezeichnetes Spiel; erster GOTY für Rockstar; Rekord pro Abend bleibt Clair Obscur (9) (12.12.)
 - 10.12.: TIME Person of the Year (Favorit laut Kalshi: Zohran Mamdani); Game Awards Nacht 10./11. (GTA VI 8 Nominierungen); Google/Samsung-Brille ab 10.12. USA/Südkorea (Warby Parker ab 395 $, Gentle Monster; ohne Display) (10.12.)
 - Golden Globes Nominierungen 07.12.: „The Odyssey“ (Nolan) 9, „The Invite“ 7; Serie „Beef“ S2 5; Verleihung 10.01.2027, Host Nikki Glaser (08.12.)
@@ -100,14 +100,17 @@ Wird nach jeder Folge vom täglichen Auftrag aktualisiert (siehe REDAKTION.md).
 
 ## Anstehende Termine (Taschkenter Zeit = MEZ + 4 h)
 - Darts-WM bis 03.01.
-- 13.12., 19:30 Mainz – Freiburg; 21:30 Hoffenheim – Bayern; 22:00 Handball-EM Deutschland – Frankreich; 23:30 Bremen – Leverkusen; (Mo) 01:00 Real – Osasuna → Ergebnisse in Folge 14.12.
-- 14.12.: Oracle-Zahlen
-- 15.12.: Anthropic-Lock-up-Ende; ZEW; EU-Rat Erweiterung; (Nacht auf Mi) 01:00 Copa del Rey Real Saragossa – Barça (Ibercaja Estadio)
+- 14.12.: Oracle-Zahlen (Nacht auf Di); G20 Miami 14.–15.12.; Man-City-Berufung beginnt
+- 15.12.: Anthropic-Lock-up-Ende; ZEW; US-PPI; EU-Rat Erweiterung; RS-Regierungswahl; Trump–Xi-Dinner; (Nacht auf Mi) 00:30 Handball DE – Kroatien, 01:00 Copa Real Saragossa – Barça
+- 16.12.: US-Einzelhandel; 22:00 Handball DE – Niederlande
+- 17.12.: Lutnick vor Senat; evtl. SNS-Parteitag
 - SNS-Parteitag Serbien: verschoben um „einige Tage“ (ca. 4–5)
 - 17.12.: EZB-Zinsentscheid 18:15 Taschkent (erw. 2,75 %), BoE, Ifo; Micron + Nike; Bürgersprechstunde Neumarkt Solingen
 - 18.12.: BoJ; Bundesrat (AfD-Verbot-AG); Handball-EM-HF
 - 20.12.: Frist Haushalt Serbien
-- 19.12.: Barça – Real Sociedad
+- 18.12.: Bayern – Bremen (BL 14. Sp., letzter vor Pause)
+- 19./20.12.: (So) 01:00 Barça – Real Sociedad; Sa Leipzig – BVB; So Schalke – Gladbach
+- 31.12.–02.01. und 06.–08.01.: Waffenruhen Russland/Ukraine
 - 21.12.: Anthropic im Nasdaq-100
 - 27.12.: Präsidentenwahl Serbien
 - 27./28./30.12., 21:30: Six Kings Slam Riad (Alcaraz, Djokovic, Zverev)
@@ -131,6 +134,7 @@ Wird nach jeder Folge vom täglichen Auftrag aktualisiert (siehe REDAKTION.md).
 - Feedback zur ersten Folge (03.12.): Aufbau, Struktur und Themen sehr gut, Barça-Stil gut. ABER: zu viel Fakt auf Fakt, schwer zu folgen → erzählen statt aufzählen, weniger Zahlen und Daten, darf dafür länger sein. Sätze nicht abgehackt, gern auch mal länger und fließend. Bundesliga-Vereine nur aus Interesse, kein Fan. Auf Aussprache fremder Namen achten.
 
 ## Bisherige Folgen
+- 14.12.2026 – „Bayern verliert in Hoffenheim, Anthropic vor der Sperrfrist und der G-Zwanzig-Gipfel in Miami“ (~23 Min.).
 - 13.12.2026 – „Barças Sechs zu null, kein Stillstand in Washington und eine Explosion bei Belgrad“ (Wochenend-Format, ~15 Min.).
 - 12.12.2026 – „Eine bittere Börsenwoche, Anthropics Risikobericht und Barça in Málaga“ (Wochenend-Format, ~24 Min.).
 - 11.12.2026 – „Kurssturz an der Wall Street, Amodei ist Person des Jahres und Israel hat einen neuen Regierungschef“ (~19 Min.).
