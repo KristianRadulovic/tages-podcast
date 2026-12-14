@@ -1,0 +1,30 @@
+{
+  "version": "1.2.0",
+  "schluessel": "k2-8f4db35987f6",
+  "chapters": [
+    {
+      "startTime": 0.0,
+      "title": "Begrüßung und Börse"
+    },
+    {
+      "startTime": 285.1,
+      "title": "G-Zwanzig und Weltpolitik"
+    },
+    {
+      "startTime": 488.5,
+      "title": "Serbien und Bosnien"
+    },
+    {
+      "startTime": 664.4,
+      "title": "Solingen"
+    },
+    {
+      "startTime": 924.6,
+      "title": "Bundesliga und Sport"
+    },
+    {
+      "startTime": 1105.5,
+      "title": "Technik und Popkultur, Zusammenfassung"
+    }
+  ]
+}
