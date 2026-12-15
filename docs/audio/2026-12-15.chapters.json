@@ -1,0 +1,22 @@
+{
+  "version": "1.2.0",
+  "schluessel": "k2-0caa260d1b6c",
+  "chapters": [
+    {
+      "startTime": 0.0,
+      "title": "Begrüßung und Börse"
+    },
+    {
+      "startTime": 350.2,
+      "title": "G-Zwanzig und Politik"
+    },
+    {
+      "startTime": 494.9,
+      "title": "Serbien und Bosnien"
+    },
+    {
+      "startTime": 640.2,
+      "title": "Solingen und Zusammenfassung"
+    }
+  ]
+}
