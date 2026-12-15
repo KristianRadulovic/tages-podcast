@@ -139,7 +139,7 @@ Wird nach jeder Folge vom täglichen Auftrag aktualisiert (siehe REDAKTION.md).
 - Feedback zur ersten Folge (03.12.): Aufbau, Struktur und Themen sehr gut, Barça-Stil gut. ABER: zu viel Fakt auf Fakt, schwer zu folgen → erzählen statt aufzählen, weniger Zahlen und Daten, darf dafür länger sein. Sätze nicht abgehackt, gern auch mal länger und fließend. Bundesliga-Vereine nur aus Interesse, kein Fan. Auf Aussprache fremder Namen achten.
 
 ## Bisherige Folgen
-- 15.12.2026 – „Oracle überzeugt, Anthropics Sperrfrist endet und Barça im Pokal in Saragossa“ (~21 Min.).
+- 15.12.2026 – „Oracle überzeugt, Anthropics Sperrfrist endet und Barça im Pokal in Saragossa“ (~20 Min.).
 - 14.12.2026 – „Bayern verliert in Hoffenheim, Anthropic vor der Sperrfrist und der G-Zwanzig-Gipfel in Miami“ (~23 Min.).
 - 13.12.2026 – „Barças Sechs zu null, kein Stillstand in Washington und eine Explosion bei Belgrad“ (Wochenend-Format, ~15 Min.).
 - 12.12.2026 – „Eine bittere Börsenwoche, Anthropics Risikobericht und Barça in Málaga“ (Wochenend-Format, ~24 Min.).
