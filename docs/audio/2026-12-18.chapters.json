@@ -1,0 +1,30 @@
+{
+  "version": "1.2.0",
+  "schluessel": "k2-f68e4a6da2b3",
+  "chapters": [
+    {
+      "startTime": 0.0,
+      "title": "Begrüßung und Börse"
+    },
+    {
+      "startTime": 232.3,
+      "title": "Zinsen und Lutnick"
+    },
+    {
+      "startTime": 403.0,
+      "title": "Politik und Serbien"
+    },
+    {
+      "startTime": 596.6,
+      "title": "Solingen"
+    },
+    {
+      "startTime": 723.1,
+      "title": "Barça und Bundesliga"
+    },
+    {
+      "startTime": 924.0,
+      "title": "Technik und Popkultur, Zusammenfassung"
+    }
+  ]
+}
