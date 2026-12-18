@@ -6,14 +6,14 @@
       {
         "art": "wie geschrieben",
         "sprech": "Jensen Huang",
-        "punkte": -1.888,
+        "punkte": -1.763,
         "erkannt": 0.87,
         "transkript": "Heute geht es um Jensen-Hwang."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Dschensen Huang",
-        "punkte": -0.959,
+        "punkte": -0.951,
         "erkannt": 0.87,
         "transkript": "Heute geht es um Jensen Wang."
       }
@@ -26,14 +26,14 @@
       {
         "art": "wie geschrieben",
         "sprech": "Nvidia",
-        "punkte": -3.783,
+        "punkte": -3.385,
         "erkannt": 0.53,
         "transkript": "Heute geht es um ein Video."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Envidia",
-        "punkte": -1.116,
+        "punkte": -1.097,
         "erkannt": 1.0,
         "transkript": "Heute geht es um Nvidia."
       }
@@ -46,16 +46,16 @@
       {
         "art": "wie geschrieben",
         "sprech": "NVIDIA",
-        "punkte": -0.899,
+        "punkte": -1.147,
         "erkannt": 0.53,
         "transkript": "Heute geht es um ein Video."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Envidia",
-        "punkte": -0.874,
-        "erkannt": 1.0,
-        "transkript": "Heute geht es um Nvidia."
+        "punkte": -0.9,
+        "erkannt": 0.53,
+        "transkript": "Heute geht es um ein Video."
       }
     ]
   },
@@ -66,14 +66,14 @@
       {
         "art": "wie geschrieben",
         "sprech": "OpenAI",
-        "punkte": -2.044,
+        "punkte": -1.846,
         "erkannt": 0.55,
         "transkript": "Heute geht es um Obnay."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Open Ei Ei",
-        "punkte": -0.959,
+        "punkte": -0.898,
         "erkannt": 1.0,
         "transkript": "Heute geht es um OpenAI."
       }
@@ -86,16 +86,16 @@
       {
         "art": "wie geschrieben",
         "sprech": "ChatGPT",
-        "punkte": -0.608,
+        "punkte": -0.617,
         "erkannt": 0.93,
         "transkript": "Heute geht es um Chat GPT."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Tschätt Dschi Pi Ti",
-        "punkte": -0.758,
-        "erkannt": 0.93,
-        "transkript": "Heute geht es um chat GPT."
+        "punkte": -1.306,
+        "erkannt": 0.57,
+        "transkript": "Heute geht es um JackGPT."
       }
     ]
   },
@@ -106,14 +106,14 @@
       {
         "art": "wie geschrieben",
         "sprech": "Claude",
-        "punkte": -2.091,
+        "punkte": -2.035,
         "erkannt": 0.36,
         "transkript": "Heute geht es um Klood."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Klohd",
-        "punkte": -2.166,
+        "punkte": -2.147,
         "erkannt": 0.36,
         "transkript": "Heute geht es um Klood."
       }
@@ -126,14 +126,14 @@
       {
         "art": "wie geschrieben",
         "sprech": "iPhone",
-        "punkte": -0.18,
+        "punkte": -0.185,
         "erkannt": 1.0,
         "transkript": "Heute geht es um iPhone."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Ei-Phone",
-        "punkte": -0.174,
+        "punkte": -0.178,
         "erkannt": 1.0,
         "transkript": "Heute geht es um iPhone."
       }
@@ -146,14 +146,14 @@
       {
         "art": "wie geschrieben",
         "sprech": "iPad",
-        "punkte": -0.103,
+        "punkte": -0.097,
         "erkannt": 1.0,
         "transkript": "Heute geht es um iPad."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Ei-Päd",
-        "punkte": -0.229,
+        "punkte": -0.189,
         "erkannt": 1.0,
         "transkript": "Heute geht es um iPad."
       }
@@ -166,14 +166,14 @@
       {
         "art": "wie geschrieben",
         "sprech": "Apple",
-        "punkte": -0.069,
+        "punkte": -0.07,
         "erkannt": 1.0,
         "transkript": "Heute geht es um Apple."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Äppel",
-        "punkte": -0.075,
+        "punkte": -0.071,
         "erkannt": 1.0,
         "transkript": "Heute geht es um Apple."
       }
@@ -206,16 +206,16 @@
       {
         "art": "wie geschrieben",
         "sprech": "Satya Nadella",
-        "punkte": -2.034,
+        "punkte": -1.978,
         "erkannt": 0.75,
         "transkript": "Heute geht es um Satinadelle."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Satja Nadella",
-        "punkte": -0.462,
-        "erkannt": 1.0,
-        "transkript": "Heute geht es um Satya Nadella."
+        "punkte": -0.559,
+        "erkannt": 0.87,
+        "transkript": "Heute geht es um Satya-Nadel."
       }
     ]
   },
@@ -226,54 +226,54 @@
       {
         "art": "wie geschrieben",
         "sprech": "Sundar Pichai",
-        "punkte": -0.434,
+        "punkte": -0.466,
         "erkannt": 0.92,
         "transkript": "Heute geht es um Sunder Pichai."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Sundar Pitschai",
-        "punkte": -0.708,
+        "punkte": -0.735,
         "erkannt": 0.79,
         "transkript": "Heute geht es um Sunder Pitschei."
       }
     ]
   },
   "Sam Altman": {
-    "beste": "Säm Altmen",
-    "art": "Wörterbuch",
+    "beste": "Sam Altman",
+    "art": "wie geschrieben",
     "varianten": [
       {
         "art": "wie geschrieben",
         "sprech": "Sam Altman",
-        "punkte": -2.452,
+        "punkte": -2.373,
         "erkannt": 0.82,
         "transkript": "Heute geht es ums im Altmann."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Säm Altmen",
-        "punkte": -2.115,
-        "erkannt": 0.67,
-        "transkript": "Heute geht es ums Imm-Altmen."
+        "punkte": -2.528,
+        "erkannt": 0.48,
+        "transkript": "Heute geht es ums Imm-Eitmen."
       }
     ]
   },
   "Elon Musk": {
-    "beste": "Elon Musk",
-    "art": "wie geschrieben",
+    "beste": "Ilon Mask",
+    "art": "Wörterbuch",
     "varianten": [
       {
         "art": "wie geschrieben",
         "sprech": "Elon Musk",
-        "punkte": -0.013,
+        "punkte": -0.015,
         "erkannt": 1.0,
         "transkript": "Heute geht es um Elon Musk."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Ilon Mask",
-        "punkte": -0.015,
+        "punkte": -0.013,
         "erkannt": 1.0,
         "transkript": "Heute geht es um Elon Musk."
       }
@@ -286,14 +286,14 @@
       {
         "art": "wie geschrieben",
         "sprech": "Tim Cook",
-        "punkte": -0.166,
+        "punkte": -0.179,
         "erkannt": 1.0,
         "transkript": "Heute geht es um Tim Cook."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Tim Kuck",
-        "punkte": -0.158,
+        "punkte": -0.167,
         "erkannt": 1.0,
         "transkript": "Heute geht es um Tim Cook."
       }
@@ -306,14 +306,14 @@
       {
         "art": "wie geschrieben",
         "sprech": "Mark Zuckerberg",
-        "punkte": -2.477,
+        "punkte": -2.51,
         "erkannt": 0.73,
         "transkript": "Heute geht es um Marksacker Bürg."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Mark Sackerberg",
-        "punkte": -1.369,
+        "punkte": -1.258,
         "erkannt": 0.83,
         "transkript": "Heute geht es um Marksackerberg."
       }
@@ -326,14 +326,14 @@
       {
         "art": "wie geschrieben",
         "sprech": "Meta",
-        "punkte": -2.674,
-        "erkannt": 0.67,
-        "transkript": "Heute geht es um Meter."
+        "punkte": -2.821,
+        "erkannt": 0.6,
+        "transkript": "Heute geht es um Mieter."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Meta",
-        "punkte": -2.675,
+        "punkte": -3.005,
         "erkannt": 0.6,
         "transkript": "Heute geht es um Mieter."
       }
@@ -346,14 +346,14 @@
       {
         "art": "wie geschrieben",
         "sprech": "Wall Street",
-        "punkte": -0.95,
-        "erkannt": 0.86,
-        "transkript": "Heute geht es um Waldstreet."
+        "punkte": -0.91,
+        "erkannt": 1.0,
+        "transkript": "Heute geht es um Wall Street."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Uoll Street",
-        "punkte": -0.557,
+        "punkte": -0.457,
         "erkannt": 1.0,
         "transkript": "Heute geht es um Wall Street."
       }
@@ -366,47 +366,47 @@
       {
         "art": "wie geschrieben",
         "sprech": "Fed",
-        "punkte": -4.619,
+        "punkte": -4.674,
         "erkannt": 0.57,
         "transkript": "Heute geht es um Fett."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Fedd",
-        "punkte": -4.739,
+        "punkte": -4.744,
         "erkannt": 0.57,
         "transkript": "Heute geht es um Fett."
       }
     ]
   },
   "Jerome Powell": {
-    "beste": "Dscherome Pauell",
-    "art": "Wörterbuch",
+    "beste": "Jerome Powell",
+    "art": "wie geschrieben",
     "varianten": [
       {
         "art": "wie geschrieben",
         "sprech": "Jerome Powell",
-        "punkte": -1.657,
+        "punkte": -1.673,
         "erkannt": 0.75,
         "transkript": "Heute geht es um Jerome Paul."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Dscherome Pauell",
-        "punkte": -1.572,
-        "erkannt": 0.75,
-        "transkript": "Heute geht es um Jérôme Paul."
+        "punkte": -1.859,
+        "erkannt": 0.4,
+        "transkript": "Heute geht es um Gierung, Paul."
       }
     ]
   },
   "Donald Trump": {
     "beste": "Donald Trump",
-    "art": "Wörterbuch",
+    "art": "wie geschrieben",
     "varianten": [
       {
         "art": "wie geschrieben",
         "sprech": "Donald Trump",
-        "punkte": -0.007,
+        "punkte": -0.005,
         "erkannt": 1.0,
         "transkript": "Heute geht es um Donald Trump."
       },
@@ -426,42 +426,42 @@
       {
         "art": "wie geschrieben",
         "sprech": "Djokovic",
-        "punkte": -1.929,
+        "punkte": -1.975,
         "erkannt": 0.67,
         "transkript": "Heute geht es um Tukovic."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Djokowitsch",
-        "punkte": -1.865,
+        "punkte": -1.838,
         "erkannt": 0.67,
         "transkript": "Heute geht es um Tukovic."
       }
     ]
   },
   "Đoković": {
-    "beste": "Djokowitsch",
-    "art": "Wörterbuch",
+    "beste": "Dschokowitsch",
+    "art": "wie geschrieben",
     "varianten": [
       {
         "art": "wie geschrieben",
         "sprech": "Dschokowitsch",
-        "punkte": -3.537,
+        "punkte": -3.502,
         "erkannt": 0.77,
         "transkript": "Heute geht es um Tukovic."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Djokowitsch",
-        "punkte": -3.529,
+        "punkte": -3.518,
         "erkannt": 0.77,
         "transkript": "Heute geht es um Tukovic."
       }
     ]
   },
   "Manchester City": {
-    "beste": "Mäntschester Sitti",
-    "art": "Wörterbuch",
+    "beste": "Manchester City",
+    "art": "wie geschrieben",
     "varianten": [
       {
         "art": "wie geschrieben",
@@ -473,7 +473,7 @@
       {
         "art": "Wörterbuch",
         "sprech": "Mäntschester Sitti",
-        "punkte": -0.013,
+        "punkte": -0.015,
         "erkannt": 1.0,
         "transkript": "Heute geht es um Manchester City."
       }
@@ -493,7 +493,7 @@
       {
         "art": "Wörterbuch",
         "sprech": "Mäntschester Junaitid",
-        "punkte": -0.065,
+        "punkte": -0.088,
         "erkannt": 1.0,
         "transkript": "Heute geht es um Manchester United."
       }
@@ -506,14 +506,14 @@
       {
         "art": "wie geschrieben",
         "sprech": "Premier League",
-        "punkte": -0.251,
+        "punkte": -0.248,
         "erkannt": 1.0,
         "transkript": "Heute geht es um Premier League."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Premmier Lieg",
-        "punkte": -0.319,
+        "punkte": -0.306,
         "erkannt": 1.0,
         "transkript": "Heute geht es um Premier League."
       }
@@ -533,7 +533,7 @@
       {
         "art": "Wörterbuch",
         "sprech": "Tschämpiens Lieg",
-        "punkte": -0.062,
+        "punkte": -0.063,
         "erkannt": 1.0,
         "transkript": "Heute geht es um Champions League."
       }
@@ -546,14 +546,14 @@
       {
         "art": "wie geschrieben",
         "sprech": "Europa League",
-        "punkte": -0.042,
+        "punkte": -0.039,
         "erkannt": 1.0,
         "transkript": "Heute geht es um Europa League."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Europa Lieg",
-        "punkte": -0.05,
+        "punkte": -0.058,
         "erkannt": 1.0,
         "transkript": "Heute geht es um Europa League."
       }
@@ -566,14 +566,14 @@
       {
         "art": "wie geschrieben",
         "sprech": "LaLiga",
-        "punkte": -0.756,
+        "punkte": -0.727,
         "erkannt": 0.92,
         "transkript": "Heute geht es um La Liga."
       },
       {
         "art": "Wörterbuch",
         "sprech": "La Liga",
-        "punkte": -0.703,
+        "punkte": -0.722,
         "erkannt": 0.92,
         "transkript": "Heute geht es um La Liga."
       }
@@ -586,14 +586,14 @@
       {
         "art": "wie geschrieben",
         "sprech": "Spotify Wrapped",
-        "punkte": -4.419,
-        "erkannt": 0.5,
-        "transkript": "Heute geht es ums Party-Verreppelt."
+        "punkte": -4.515,
+        "erkannt": 0.48,
+        "transkript": "Heute geht es ums Party for Reppit."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Spotifai Räppt",
-        "punkte": -2.069,
+        "punkte": -1.932,
         "erkannt": 0.67,
         "transkript": "Heute geht es um Spotify-Rabbt."
       }
@@ -606,14 +606,14 @@
       {
         "art": "wie geschrieben",
         "sprech": "TikTok",
-        "punkte": -0.437,
+        "punkte": -0.572,
         "erkannt": 1.0,
         "transkript": "Heute geht es um TikTok."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Tick Tock",
-        "punkte": -0.185,
+        "punkte": -0.235,
         "erkannt": 1.0,
         "transkript": "Heute geht es um TikTok."
       }
@@ -633,7 +633,7 @@
       {
         "art": "Wörterbuch",
         "sprech": "Jutjub",
-        "punkte": -0.268,
+        "punkte": -0.272,
         "erkannt": 1.0,
         "transkript": "Heute geht es um YouTube."
       }
@@ -646,14 +646,14 @@
       {
         "art": "wie geschrieben",
         "sprech": "Instagram",
-        "punkte": -0.028,
+        "punkte": -0.027,
         "erkannt": 1.0,
         "transkript": "Heute geht es um Instagram."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Instagräm",
-        "punkte": -0.031,
+        "punkte": -0.029,
         "erkannt": 1.0,
         "transkript": "Heute geht es um Instagram."
       }
@@ -666,14 +666,14 @@
       {
         "art": "wie geschrieben",
         "sprech": "Warren Buffett",
-        "punkte": -1.748,
+        "punkte": -1.832,
         "erkannt": 0.83,
         "transkript": "Heute geht es um Warnbuffet."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Uorren Baffett",
-        "punkte": -1.48,
+        "punkte": -1.443,
         "erkannt": 0.64,
         "transkript": "Heute geht es um Warnbarfett."
       }
@@ -686,14 +686,14 @@
       {
         "art": "wie geschrieben",
         "sprech": "Buffett",
-        "punkte": -0.448,
+        "punkte": -0.456,
         "erkannt": 0.92,
         "transkript": "Heute geht es um Buffet."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Baffett",
-        "punkte": -0.268,
+        "punkte": -0.28,
         "erkannt": 1.0,
         "transkript": "Heute geht es um Buffett."
       }
@@ -706,14 +706,14 @@
       {
         "art": "wie geschrieben",
         "sprech": "Berkshire Hathaway",
-        "punkte": -3.605,
-        "erkannt": 0.57,
-        "transkript": "Heute geht es um Bergsheere-Hasewei."
+        "punkte": -3.624,
+        "erkannt": 0.54,
+        "transkript": "Heute geht es um Bergsheerehase weit."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Börkschier Häsewei",
-        "punkte": -2.15,
+        "punkte": -2.114,
         "erkannt": 0.67,
         "transkript": "Heute geht es um Berkshire Hessewei."
       }
@@ -726,14 +726,14 @@
       {
         "art": "wie geschrieben",
         "sprech": "Geico",
-        "punkte": -0.34,
+        "punkte": -0.33,
         "erkannt": 1.0,
         "transkript": "Heute geht es um Geico."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Geiko",
-        "punkte": -0.363,
+        "punkte": -0.351,
         "erkannt": 1.0,
         "transkript": "Heute geht es um Geico."
       }
@@ -746,14 +746,14 @@
       {
         "art": "wie geschrieben",
         "sprech": "Cybercab",
-        "punkte": -2.192,
+        "punkte": -2.194,
         "erkannt": 0.75,
         "transkript": "Heute geht es um CyberCip."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Saiberkäb",
-        "punkte": -2.237,
+        "punkte": -2.243,
         "erkannt": 0.82,
         "transkript": "Heute geht es um Cybercape."
       }
@@ -786,14 +786,14 @@
       {
         "art": "wie geschrieben",
         "sprech": "Crowdstrike",
-        "punkte": -3.628,
+        "punkte": -3.431,
         "erkannt": 0.52,
         "transkript": "Heute geht es um Krautstrecke."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Kraudstraik",
-        "punkte": -1.851,
+        "punkte": -1.748,
         "erkannt": 0.55,
         "transkript": "Heute geht es um Krautstreik."
       }
@@ -806,14 +806,14 @@
       {
         "art": "wie geschrieben",
         "sprech": "Palo Alto Networks",
-        "punkte": -0.118,
+        "punkte": -0.126,
         "erkannt": 1.0,
         "transkript": "Heute geht es um Palo Alto Networks."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Palo Alto Nettwörks",
-        "punkte": -0.062,
+        "punkte": -0.074,
         "erkannt": 1.0,
         "transkript": "Heute geht es um Palo Alto Networks."
       }
@@ -826,14 +826,14 @@
       {
         "art": "wie geschrieben",
         "sprech": "Cloudflare",
-        "punkte": -0.085,
+        "punkte": -0.087,
         "erkannt": 1.0,
         "transkript": "Heute geht es um Cloudflare."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Klaudfläer",
-        "punkte": -0.185,
+        "punkte": -0.209,
         "erkannt": 1.0,
         "transkript": "Heute geht es um Cloudflare."
       }
@@ -846,34 +846,34 @@
       {
         "art": "wie geschrieben",
         "sprech": "Marvell",
-        "punkte": -2.288,
-        "erkannt": 0.86,
-        "transkript": "Heute geht es um Marfell."
+        "punkte": -2.44,
+        "erkannt": 0.46,
+        "transkript": "Heute geht es um Muffel."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Marwell",
-        "punkte": -1.046,
-        "erkannt": 1.0,
-        "transkript": "Heute geht es um Marvell."
+        "punkte": -1.047,
+        "erkannt": 0.92,
+        "transkript": "Heute geht es um Marvel."
       }
     ]
   },
   "Jeff Dean": {
-    "beste": "Dschef Dien",
-    "art": "Wörterbuch",
+    "beste": "Jeff Dean",
+    "art": "wie geschrieben",
     "varianten": [
       {
         "art": "wie geschrieben",
         "sprech": "Jeff Dean",
-        "punkte": -1.389,
+        "punkte": -1.387,
         "erkannt": 0.59,
         "transkript": "Heute geht es um Chefdien."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Dschef Dien",
-        "punkte": -1.318,
+        "punkte": -1.476,
         "erkannt": 0.59,
         "transkript": "Heute geht es um Chefdien."
       }
@@ -886,14 +886,14 @@
       {
         "art": "wie geschrieben",
         "sprech": "Leeds",
-        "punkte": -2.062,
+        "punkte": -2.049,
         "erkannt": 0.8,
         "transkript": "Heute geht es um Lieds."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Lieds",
-        "punkte": -1.953,
+        "punkte": -2.003,
         "erkannt": 0.8,
         "transkript": "Heute geht es um Lieds."
       }
@@ -906,34 +906,34 @@
       {
         "art": "wie geschrieben",
         "sprech": "Celta Vigo",
-        "punkte": -0.545,
-        "erkannt": 0.9,
-        "transkript": "Heute geht es um Zelta Vigo."
+        "punkte": -0.571,
+        "erkannt": 0.84,
+        "transkript": "Heute geht es um Zeltavigo."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Selta Wigo",
-        "punkte": -0.969,
+        "punkte": -0.937,
         "erkannt": 0.9,
         "transkript": "Heute geht es um Selta Vigo."
       }
     ]
   },
   "Andreas Christensen": {
-    "beste": "Andreas Christensen",
-    "art": "wie geschrieben",
+    "beste": "Andreas Kristensen",
+    "art": "Wörterbuch",
     "varianten": [
       {
         "art": "wie geschrieben",
         "sprech": "Andreas Christensen",
-        "punkte": -0.105,
+        "punkte": -0.107,
         "erkannt": 1.0,
         "transkript": "Heute geht es um Andreas Christensen."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Andreas Kristensen",
-        "punkte": -0.119,
+        "punkte": -0.091,
         "erkannt": 1.0,
         "transkript": "Heute geht es um Andreas Christensen."
       }
@@ -946,14 +946,14 @@
       {
         "art": "wie geschrieben",
         "sprech": "Celta",
-        "punkte": -3.415,
+        "punkte": -3.491,
         "erkannt": 0.6,
         "transkript": "Heute geht es um Zelte."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Selta",
-        "punkte": -3.179,
+        "punkte": -2.991,
         "erkannt": 0.55,
         "transkript": "Heute geht es um Selter."
       }
@@ -966,14 +966,14 @@
       {
         "art": "wie geschrieben",
         "sprech": "New York Times",
-        "punkte": -0.048,
+        "punkte": -0.043,
         "erkannt": 1.0,
         "transkript": "Heute geht es um New York Times."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Nju Jork Taims",
-        "punkte": -0.291,
+        "punkte": -0.319,
         "erkannt": 1.0,
         "transkript": "Heute geht es um New York Times."
       }
@@ -986,36 +986,36 @@
       {
         "art": "wie geschrieben",
         "sprech": "Amazon",
-        "punkte": -0.036,
+        "punkte": -0.042,
         "erkannt": 1.0,
         "transkript": "Heute geht es um Amazon."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Amason",
-        "punkte": -0.011,
+        "punkte": -0.01,
         "erkannt": 1.0,
         "transkript": "Heute geht es um Amazon."
       }
     ]
   },
   "Broadcom": {
-    "beste": "Broadcom",
-    "art": "wie geschrieben",
+    "beste": "Brodkomm",
+    "art": "Wörterbuch",
     "varianten": [
       {
         "art": "wie geschrieben",
         "sprech": "Broadcom",
-        "punkte": -1.221,
+        "punkte": -1.479,
         "erkannt": 0.4,
         "transkript": "Heute geht es um Podcast."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Brodkomm",
-        "punkte": -1.238,
-        "erkannt": 0.4,
-        "transkript": "Heute geht es um Podcast."
+        "punkte": -1.021,
+        "erkannt": 0.5,
+        "transkript": "Heute geht es um Protokom."
       }
     ]
   },
@@ -1026,14 +1026,14 @@
       {
         "art": "wie geschrieben",
         "sprech": "Adobe",
-        "punkte": -0.584,
+        "punkte": -0.711,
         "erkannt": 1.0,
         "transkript": "Heute geht es um Adobe."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Ädobi",
-        "punkte": -0.093,
+        "punkte": -0.087,
         "erkannt": 1.0,
         "transkript": "Heute geht es um Adobe."
       }
@@ -1046,14 +1046,14 @@
       {
         "art": "wie geschrieben",
         "sprech": "Andrea Orcel",
-        "punkte": -1.946,
+        "punkte": -1.949,
         "erkannt": 0.92,
         "transkript": "Heute geht es um Andrea Orsel."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Andrea Ortschel",
-        "punkte": -2.088,
+        "punkte": -2.164,
         "erkannt": 0.86,
         "transkript": "Heute geht es um Andrea Ortschell."
       }
@@ -1066,14 +1066,14 @@
       {
         "art": "wie geschrieben",
         "sprech": "Raphinha",
-        "punkte": -1.598,
+        "punkte": -1.615,
         "erkannt": 0.47,
         "transkript": "Heute geht es um Raffinier."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Rafinja",
-        "punkte": -1.571,
+        "punkte": -1.596,
         "erkannt": 0.47,
         "transkript": "Heute geht es um Raffinier."
       }
@@ -1086,14 +1086,14 @@
       {
         "art": "wie geschrieben",
         "sprech": "Gavi",
-        "punkte": -0.182,
+        "punkte": -0.185,
         "erkannt": 1.0,
         "transkript": "Heute geht es um Gavi."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Gawi",
-        "punkte": -0.181,
+        "punkte": -0.178,
         "erkannt": 1.0,
         "transkript": "Heute geht es um Gavi."
       }
@@ -1106,14 +1106,14 @@
       {
         "art": "wie geschrieben",
         "sprech": "Aurélien Tchouaméni",
-        "punkte": -3.153,
+        "punkte": -3.171,
         "erkannt": 0.81,
         "transkript": "Heute geht es um Aurelien-Schwamenni."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Orelijeng Tschuameni",
-        "punkte": -2.817,
+        "punkte": -2.88,
         "erkannt": 0.57,
         "transkript": "Heute geht es um Orillian Turmini."
       }
@@ -1126,14 +1126,14 @@
       {
         "art": "wie geschrieben",
         "sprech": "Serhou Guirassy",
-        "punkte": -5.893,
-        "erkannt": 0.62,
-        "transkript": "Heute geht es um Syrokirassi."
+        "punkte": -5.985,
+        "erkannt": 0.59,
+        "transkript": "Heute geht es um Siruki Rassi."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Serhu Girassi",
-        "punkte": -4.274,
+        "punkte": -4.451,
         "erkannt": 0.71,
         "transkript": "Heute geht es um Serhuki Rassi."
       }
@@ -1146,14 +1146,14 @@
       {
         "art": "wie geschrieben",
         "sprech": "Brentford",
-        "punkte": -0.774,
+        "punkte": -0.79,
         "erkannt": 1.0,
         "transkript": "Heute geht es um Brentford."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Bräntford",
-        "punkte": -0.84,
+        "punkte": -1.275,
         "erkannt": 1.0,
         "transkript": "Heute geht es um Brentford."
       }
@@ -1173,7 +1173,7 @@
       {
         "art": "Wörterbuch",
         "sprech": "Tschelsi",
-        "punkte": -0.036,
+        "punkte": -0.033,
         "erkannt": 1.0,
         "transkript": "Heute geht es um Chelsea."
       }
@@ -1186,14 +1186,14 @@
       {
         "art": "wie geschrieben",
         "sprech": "Coventry",
-        "punkte": -0.548,
+        "punkte": -0.601,
         "erkannt": 1.0,
         "transkript": "Heute geht es um Coventry."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Kowentri",
-        "punkte": -0.24,
+        "punkte": -0.222,
         "erkannt": 1.0,
         "transkript": "Heute geht es um Coventry."
       }
@@ -1206,14 +1206,14 @@
       {
         "art": "wie geschrieben",
         "sprech": "Mauricio Pochettino",
-        "punkte": -0.86,
+        "punkte": -0.831,
         "erkannt": 0.95,
         "transkript": "Heute geht es um Maurizio Pochettino."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Mauricio Potschettino",
-        "punkte": -1.02,
+        "punkte": -1.034,
         "erkannt": 0.84,
         "transkript": "Heute geht es um Maurizio Pocce Tino."
       }
@@ -1233,7 +1233,7 @@
       {
         "art": "Wörterbuch",
         "sprech": "Max Ferstappen",
-        "punkte": -0.381,
+        "punkte": -0.404,
         "erkannt": 0.79,
         "transkript": "Heute geht es um Max-Fair-Stappen."
       }
@@ -1246,14 +1246,14 @@
       {
         "art": "wie geschrieben",
         "sprech": "Oscar Piastri",
-        "punkte": -0.824,
+        "punkte": -0.783,
         "erkannt": 0.89,
         "transkript": "Heute geht es um Oscar Piaz Tri."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Oskar Piastri",
-        "punkte": -0.83,
+        "punkte": -0.854,
         "erkannt": 0.89,
         "transkript": "Heute geht es um Oscar Piaz Tri."
       }
@@ -1266,14 +1266,14 @@
       {
         "art": "wie geschrieben",
         "sprech": "Carlos Alcaraz",
-        "punkte": -0.312,
+        "punkte": -0.309,
         "erkannt": 1.0,
         "transkript": "Heute geht es um Carlos Alcaraz."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Karlos Alkaras",
-        "punkte": -0.452,
+        "punkte": -0.46,
         "erkannt": 0.93,
         "transkript": "Heute geht es um Carlos Alcaras."
       }
@@ -1286,14 +1286,14 @@
       {
         "art": "wie geschrieben",
         "sprech": "Novak Djokovic",
-        "punkte": -0.749,
+        "punkte": -0.86,
         "erkannt": 0.62,
         "transkript": "Heute geht es um Nawak Czokowicz."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Nowak Djokowitsch",
-        "punkte": -0.664,
+        "punkte": -0.662,
         "erkannt": 0.69,
         "transkript": "Heute geht es um Nowak Czokowicz."
       }
@@ -1306,16 +1306,16 @@
       {
         "art": "wie geschrieben",
         "sprech": "Six Kings Slam",
-        "punkte": -0.921,
+        "punkte": -0.945,
         "erkannt": 0.75,
         "transkript": "Heute geht es um 6 Kingslam."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Sicks Kings Slämm",
-        "punkte": -0.96,
-        "erkannt": 0.85,
-        "transkript": "Heute geht es um 6 Kings Slam."
+        "punkte": -1.063,
+        "erkannt": 0.8,
+        "transkript": "Heute geht es um 6 King Slam."
       }
     ]
   },
@@ -1326,14 +1326,14 @@
       {
         "art": "wie geschrieben",
         "sprech": "Spotify",
-        "punkte": -0.393,
+        "punkte": -0.312,
         "erkannt": 1.0,
         "transkript": "Heute geht es um Spotify."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Spottifai",
-        "punkte": -0.075,
+        "punkte": -0.046,
         "erkannt": 1.0,
         "transkript": "Heute geht es um Spotify."
       }
@@ -1346,14 +1346,14 @@
       {
         "art": "wie geschrieben",
         "sprech": "Mr. Brightside",
-        "punkte": -3.453,
+        "punkte": -3.377,
         "erkannt": 0.64,
         "transkript": "Heute geht es um Mr. Brichzeit."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Mister Braitsaid",
-        "punkte": -1.72,
+        "punkte": -1.634,
         "erkannt": 0.59,
         "transkript": "Heute geht es um Mr. Breitzer-Eat."
       }
@@ -1366,14 +1366,14 @@
       {
         "art": "wie geschrieben",
         "sprech": "The Killers",
-        "punkte": -3.129,
+        "punkte": -3.077,
         "erkannt": 0.8,
         "transkript": "Heute geht es um Sekillers."
       },
       {
         "art": "Wörterbuch",
         "sprech": "De Killers",
-        "punkte": -2.158,
+        "punkte": -2.079,
         "erkannt": 0.73,
         "transkript": "Heute geht es um der Kielers."
       }
@@ -1393,7 +1393,7 @@
       {
         "art": "Wörterbuch",
         "sprech": "Gejm Awords",
-        "punkte": -2.133,
+        "punkte": -1.905,
         "erkannt": 0.6,
         "transkript": "Heute geht es um GEMA-Worts."
       }
@@ -1406,14 +1406,14 @@
       {
         "art": "wie geschrieben",
         "sprech": "Gemini",
-        "punkte": -0.596,
+        "punkte": -0.501,
         "erkannt": 1.0,
         "transkript": "Heute geht es um Gemini."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Dschemini",
-        "punkte": -0.601,
+        "punkte": -0.624,
         "erkannt": 1.0,
         "transkript": "Heute geht es um Gemini."
       }
@@ -1426,34 +1426,34 @@
       {
         "art": "wie geschrieben",
         "sprech": "Monte-Carlo",
-        "punkte": -1.759,
+        "punkte": -1.721,
         "erkannt": 0.95,
         "transkript": "Heute geht es um Monte Carlo."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Monte Karlo",
-        "punkte": -1.901,
+        "punkte": -1.907,
         "erkannt": 0.95,
         "transkript": "Heute geht es um Monte Carlo."
       }
     ]
   },
   "Stories": {
-    "beste": "Stories",
-    "art": "wie geschrieben",
+    "beste": "Storis",
+    "art": "Wörterbuch",
     "varianten": [
       {
         "art": "wie geschrieben",
         "sprech": "Stories",
-        "punkte": -5.994,
-        "erkannt": 0.71,
-        "transkript": "Heute geht es ums Tares."
+        "punkte": -5.701,
+        "erkannt": 0.53,
+        "transkript": "Heute geht es ums Taurus."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Storis",
-        "punkte": -6.059,
+        "punkte": -5.619,
         "erkannt": 0.77,
         "transkript": "Heute geht es um Sturis."
       }
@@ -1466,14 +1466,14 @@
       {
         "art": "wie geschrieben",
         "sprech": "Cloud",
-        "punkte": -0.16,
+        "punkte": -0.167,
         "erkannt": 1.0,
         "transkript": "Heute geht es um Cloud."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Klaud",
-        "punkte": -0.215,
+        "punkte": -0.208,
         "erkannt": 1.0,
         "transkript": "Heute geht es um Cloud."
       }
@@ -1486,14 +1486,14 @@
       {
         "art": "wie geschrieben",
         "sprech": "Sarajevo",
-        "punkte": -0.766,
+        "punkte": -0.825,
         "erkannt": 0.84,
         "transkript": "Heute geht es um Sarah Jeevo."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Sarajewo",
-        "punkte": -0.742,
+        "punkte": -0.754,
         "erkannt": 0.84,
         "transkript": "Heute geht es um Sarah Jeevo."
       }
@@ -1506,14 +1506,14 @@
       {
         "art": "wie geschrieben",
         "sprech": "Kosovo",
-        "punkte": -0.151,
+        "punkte": -0.134,
         "erkannt": 1.0,
         "transkript": "Heute geht es um Kosovo."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Kossowo",
-        "punkte": -0.131,
+        "punkte": -0.123,
         "erkannt": 1.0,
         "transkript": "Heute geht es um Kosovo."
       }
@@ -1526,14 +1526,14 @@
       {
         "art": "wie geschrieben",
         "sprech": "Vojvodina",
-        "punkte": -2.06,
-        "erkannt": 0.36,
-        "transkript": "Heute geht es um Wohlwurdiener."
+        "punkte": -2.128,
+        "erkannt": 0.57,
+        "transkript": "Heute geht es um Wohivo-Diener."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Wojwodina",
-        "punkte": -1.633,
+        "punkte": -1.651,
         "erkannt": 0.7,
         "transkript": "Heute geht es um Volvo-Diener."
       }
@@ -1546,14 +1546,14 @@
       {
         "art": "wie geschrieben",
         "sprech": "Aleksandar Wutschitsch",
-        "punkte": -1.534,
+        "punkte": -1.548,
         "erkannt": 0.65,
         "transkript": "Heute geht es um Alexander Wutschitsch."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Alexandar Wutschietsch",
-        "punkte": -0.929,
+        "punkte": -0.946,
         "erkannt": 0.65,
         "transkript": "Heute geht es um Alexander Wutschitsch."
       }
@@ -1566,14 +1566,14 @@
       {
         "art": "wie geschrieben",
         "sprech": "Edin Dscheko",
-        "punkte": -3.45,
+        "punkte": -3.434,
         "erkannt": 0.63,
         "transkript": "Heute geht es um Eden Giko."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Edinn Dschekko",
-        "punkte": -3.218,
+        "punkte": -3.234,
         "erkannt": 0.6,
         "transkript": "Heute geht es um Eden Jacko."
       }
@@ -1586,14 +1586,14 @@
       {
         "art": "wie geschrieben",
         "sprech": "Tuzla",
-        "punkte": -2.78,
+        "punkte": -2.814,
         "erkannt": 0.4,
         "transkript": "Heute geht es um Tusse."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Tusla",
-        "punkte": -2.016,
+        "punkte": -2.145,
         "erkannt": 0.55,
         "transkript": "Heute geht es um Tussle."
       }
@@ -1606,14 +1606,14 @@
       {
         "art": "wie geschrieben",
         "sprech": "Dario Amodei",
-        "punkte": -1.282,
+        "punkte": -1.381,
         "erkannt": 0.8,
         "transkript": "Heute geht es um Dario am Udai."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Dario Ammodej",
-        "punkte": -0.435,
+        "punkte": -0.429,
         "erkannt": 1.0,
         "transkript": "Heute geht es um Dario Amodei."
       }
@@ -1626,14 +1626,14 @@
       {
         "art": "wie geschrieben",
         "sprech": "Amodei",
-        "punkte": -1.706,
+        "punkte": -1.622,
         "erkannt": 0.71,
         "transkript": "Heute geht es um Ammo Dai."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Ammodej",
-        "punkte": -0.87,
+        "punkte": -0.872,
         "erkannt": 0.46,
         "transkript": "Heute geht es um Amur-Day."
       }
@@ -1646,14 +1646,14 @@
       {
         "art": "wie geschrieben",
         "sprech": "Muse",
-        "punkte": -1.042,
+        "punkte": -1.076,
         "erkannt": 1.0,
         "transkript": "Heute geht es um Muse."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Mjuhs",
-        "punkte": -0.783,
+        "punkte": -0.704,
         "erkannt": 1.0,
         "transkript": "Heute geht es um Muse."
       }
@@ -1666,16 +1666,16 @@
       {
         "art": "wie geschrieben",
         "sprech": "Cancelo",
-        "punkte": -1.001,
+        "punkte": -1.055,
         "erkannt": 0.57,
         "transkript": "Heute geht es um Kanzilo."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Kanselo",
-        "punkte": -1.364,
-        "erkannt": 0.67,
-        "transkript": "Heute geht es um Kanzelow."
+        "punkte": -1.4,
+        "erkannt": 0.71,
+        "transkript": "Heute geht es um Kanzel-O."
       }
     ]
   },
@@ -1686,14 +1686,14 @@
       {
         "art": "wie geschrieben",
         "sprech": "Fermín López",
-        "punkte": -2.637,
+        "punkte": -2.713,
         "erkannt": 0.64,
         "transkript": "Heute geht es um Familienlopes."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Fermien Lohpes",
-        "punkte": -2.317,
+        "punkte": -2.3,
         "erkannt": 0.96,
         "transkript": "Heute geht es um Fermin-Lopez."
       }
@@ -1706,14 +1706,14 @@
       {
         "art": "wie geschrieben",
         "sprech": "López",
-        "punkte": -1.272,
+        "punkte": -1.301,
         "erkannt": 1.0,
         "transkript": "Heute geht es um Lopez."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Lohpes",
-        "punkte": -1.37,
+        "punkte": -1.34,
         "erkannt": 1.0,
         "transkript": "Heute geht es um Lopez."
       }
@@ -1726,34 +1726,34 @@
       {
         "art": "wie geschrieben",
         "sprech": "Beşiktaş",
-        "punkte": -3.785,
+        "punkte": -3.9,
         "erkannt": 0.7,
         "transkript": "Heute geht es um Beschickters."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Beschiktasch",
-        "punkte": -2.279,
+        "punkte": -2.35,
         "erkannt": 0.76,
         "transkript": "Heute geht es um Beschicktasch."
       }
     ]
   },
   "Poincaré": {
-    "beste": "Poincaré",
-    "art": "wie geschrieben",
+    "beste": "Puankare",
+    "art": "Wörterbuch",
     "varianten": [
       {
         "art": "wie geschrieben",
         "sprech": "Poincaré",
-        "punkte": -0.675,
-        "erkannt": 1.0,
-        "transkript": "Heute geht es um Poincaré."
+        "punkte": -0.743,
+        "erkannt": 0.94,
+        "transkript": "Heute geht es um Point-Care."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Puankare",
-        "punkte": -0.746,
+        "punkte": -0.707,
         "erkannt": 1.0,
         "transkript": "Heute geht es um Poincaré."
       }
@@ -1766,14 +1766,14 @@
       {
         "art": "wie geschrieben",
         "sprech": "App Store",
-        "punkte": -1.292,
+        "punkte": -1.122,
         "erkannt": 0.82,
         "transkript": "Heute geht es um Appstour."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Äppstor",
-        "punkte": -0.279,
+        "punkte": -0.399,
         "erkannt": 1.0,
         "transkript": "Heute geht es um App Store."
       }
@@ -1786,14 +1786,14 @@
       {
         "art": "wie geschrieben",
         "sprech": "Golden Globes",
-        "punkte": -0.758,
-        "erkannt": 0.8,
-        "transkript": "Heute geht es um Geidenglobes."
+        "punkte": -0.862,
+        "erkannt": 0.85,
+        "transkript": "Heute geht es um Geiden Globes."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Golden Glohbs",
-        "punkte": -0.256,
+        "punkte": -0.299,
         "erkannt": 1.0,
         "transkript": "Heute geht es um Golden Globes."
       }
@@ -1806,34 +1806,34 @@
       {
         "art": "wie geschrieben",
         "sprech": "Beef",
-        "punkte": -0.45,
+        "punkte": -0.543,
         "erkannt": 1.0,
         "transkript": "Heute geht es um Beef."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Bief",
-        "punkte": -0.621,
+        "punkte": -0.624,
         "erkannt": 1.0,
         "transkript": "Heute geht es um Beef."
       }
     ]
   },
   "Ryan Gosling": {
-    "beste": "Ryan Gosling",
-    "art": "wie geschrieben",
+    "beste": "Raien Gosling",
+    "art": "Wörterbuch",
     "varianten": [
       {
         "art": "wie geschrieben",
         "sprech": "Ryan Gosling",
-        "punkte": -0.48,
+        "punkte": -0.454,
         "erkannt": 0.75,
         "transkript": "Heute geht es um Rhein-Gosling."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Raien Gosling",
-        "punkte": -0.49,
+        "punkte": -0.452,
         "erkannt": 0.75,
         "transkript": "Heute geht es um Rhein-Gosling."
       }
@@ -1846,54 +1846,54 @@
       {
         "art": "wie geschrieben",
         "sprech": "Václav Havel",
-        "punkte": -1.916,
+        "punkte": -1.953,
         "erkannt": 0.64,
         "transkript": "Heute geht es um Watzlarvhafel."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Waazlaw Hawel",
-        "punkte": -1.722,
+        "punkte": -1.761,
         "erkannt": 0.42,
         "transkript": "Heute geht es um Warzlerfabel."
       }
     ]
   },
   "Project Hail Mary": {
-    "beste": "Project Hail Mary",
-    "art": "wie geschrieben",
+    "beste": "Prodschekt Hejl Mäiri",
+    "art": "Wörterbuch",
     "varianten": [
       {
         "art": "wie geschrieben",
         "sprech": "Project Hail Mary",
-        "punkte": -0.994,
+        "punkte": -1.285,
         "erkannt": 0.88,
         "transkript": "Heute geht es um Project High Mary."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Prodschekt Hejl Mäiri",
-        "punkte": -1.275,
-        "erkannt": 0.76,
-        "transkript": "Heute geht es um Project Heil-Meere."
+        "punkte": -1.176,
+        "erkannt": 1.0,
+        "transkript": "Heute geht es um Project Hail Mary."
       }
     ]
   },
   "Camp Nou": {
-    "beste": "Kamp Nou",
-    "art": "Wörterbuch",
+    "beste": "Camp Nou",
+    "art": "wie geschrieben",
     "varianten": [
       {
         "art": "wie geschrieben",
         "sprech": "Camp Nou",
-        "punkte": -0.587,
-        "erkannt": 0.93,
-        "transkript": "Heute geht es um Camp No."
+        "punkte": -0.495,
+        "erkannt": 1.0,
+        "transkript": "Heute geht es um Camp Nou."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Kamp Nou",
-        "punkte": -0.571,
+        "punkte": -0.687,
         "erkannt": 1.0,
         "transkript": "Heute geht es um Camp Nou."
       }
@@ -1906,14 +1906,14 @@
       {
         "art": "wie geschrieben",
         "sprech": "Brad Smith",
-        "punkte": -3.6,
+        "punkte": -3.592,
         "erkannt": 0.32,
         "transkript": "Heute geht es um Prenzmiss."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Bräd Smiss",
-        "punkte": -2.232,
+        "punkte": -2.295,
         "erkannt": 0.5,
         "transkript": "Heute geht es um Breitsmiss."
       }
@@ -1926,14 +1926,14 @@
       {
         "art": "wie geschrieben",
         "sprech": "Bitcoin",
-        "punkte": -0.076,
+        "punkte": -0.083,
         "erkannt": 1.0,
         "transkript": "Heute geht es um Bitcoin."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Bittkoin",
-        "punkte": -0.081,
+        "punkte": -0.088,
         "erkannt": 1.0,
         "transkript": "Heute geht es um Bitcoin."
       }
@@ -1946,14 +1946,14 @@
       {
         "art": "wie geschrieben",
         "sprech": "Gianluigi Donnarumma",
-        "punkte": -1.479,
+        "punkte": -1.5,
         "erkannt": 0.7,
         "transkript": "Heute geht es um Chan-Louis Jit Donnaroma."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Dschan Luidschi Donarumma",
-        "punkte": -1.411,
+        "punkte": -1.401,
         "erkannt": 0.73,
         "transkript": "Heute geht es um Jean-Louis G. Donnaroma."
       }
@@ -1966,14 +1966,14 @@
       {
         "art": "wie geschrieben",
         "sprech": "Enzo Fernández",
-        "punkte": -0.883,
+        "punkte": -0.874,
         "erkannt": 1.0,
         "transkript": "Heute geht es um Enzo Fernandez."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Enzo Fernandess",
-        "punkte": -0.917,
+        "punkte": -0.954,
         "erkannt": 0.93,
         "transkript": "Heute geht es um Enzo Fernandes."
       }
@@ -1986,14 +1986,14 @@
       {
         "art": "wie geschrieben",
         "sprech": "Joan García",
-        "punkte": -3.491,
+        "punkte": -3.923,
         "erkannt": 0.5,
         "transkript": "Heute geht es um Tongasier."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Dschoan Garßia",
-        "punkte": -2.338,
+        "punkte": -2.333,
         "erkannt": 0.82,
         "transkript": "Heute geht es um Tone Garcia."
       }
@@ -2006,14 +2006,14 @@
       {
         "art": "wie geschrieben",
         "sprech": "Kylian Mbappé",
-        "punkte": -1.09,
+        "punkte": -1.092,
         "erkannt": 0.8,
         "transkript": "Heute geht es um Kylianen-Bapé."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Kilian Mbappeh",
-        "punkte": -1.077,
+        "punkte": -1.087,
         "erkannt": 0.83,
         "transkript": "Heute geht es um Kilian Bapé."
       }
@@ -2026,14 +2026,14 @@
       {
         "art": "wie geschrieben",
         "sprech": "Martín Zubimendi",
-        "punkte": -0.727,
+        "punkte": -0.706,
         "erkannt": 1.0,
         "transkript": "Heute geht es um Martin Zubimendi."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Martin Subimendi",
-        "punkte": -1.096,
+        "punkte": -1.111,
         "erkannt": 0.94,
         "transkript": "Heute geht es um Martin Subimendi."
       }
@@ -2046,14 +2046,14 @@
       {
         "art": "wie geschrieben",
         "sprech": "Harry Kane",
-        "punkte": -2.219,
+        "punkte": -2.269,
         "erkannt": 0.63,
         "transkript": "Heute geht es um Harri-Keen."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Härri Kehn",
-        "punkte": -2.459,
+        "punkte": -2.303,
         "erkannt": 0.56,
         "transkript": "Heute geht es um Herriken."
       }
@@ -2066,14 +2066,14 @@
       {
         "art": "wie geschrieben",
         "sprech": "Vincent Kompany",
-        "punkte": -1.069,
+        "punkte": -1.157,
         "erkannt": 0.83,
         "transkript": "Heute geht es um Wincentcompany."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Winsent Kompani",
-        "punkte": -1.013,
+        "punkte": -1.111,
         "erkannt": 0.69,
         "transkript": "Heute geht es um Winsenscompany."
       }
@@ -2086,14 +2086,14 @@
       {
         "art": "wie geschrieben",
         "sprech": "Pochettino",
-        "punkte": -0.24,
+        "punkte": -0.278,
         "erkannt": 1.0,
         "transkript": "Heute geht es um Pochettino."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Potschettino",
-        "punkte": -0.419,
+        "punkte": -0.424,
         "erkannt": 1.0,
         "transkript": "Heute geht es um Pochettino."
       }
@@ -2106,34 +2106,34 @@
       {
         "art": "wie geschrieben",
         "sprech": "Mike Mohring",
-        "punkte": -1.383,
+        "punkte": -1.531,
         "erkannt": 0.96,
         "transkript": "Heute geht es um Mike Moring."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Maik Mohring",
-        "punkte": -1.364,
+        "punkte": -1.514,
         "erkannt": 0.96,
         "transkript": "Heute geht es um Mike Moring."
       }
     ]
   },
   "Yan Diomande": {
-    "beste": "Jan Diomande",
-    "art": "Wörterbuch",
+    "beste": "Yan Diomande",
+    "art": "wie geschrieben",
     "varianten": [
       {
         "art": "wie geschrieben",
         "sprech": "Yan Diomande",
-        "punkte": -1.119,
+        "punkte": -1.064,
         "erkannt": 0.92,
         "transkript": "Heute geht es um Jan Diomande."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Jan Diomande",
-        "punkte": -1.109,
+        "punkte": -1.116,
         "erkannt": 0.92,
         "transkript": "Heute geht es um Jan Diomande."
       }
@@ -2146,14 +2146,14 @@
       {
         "art": "wie geschrieben",
         "sprech": "Martin Ødegaard",
-        "punkte": -3.785,
+        "punkte": -3.821,
         "erkannt": 0.9,
         "transkript": "Heute geht es um Martin de Garde."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Martin Ödegaard",
-        "punkte": -1.496,
+        "punkte": -1.503,
         "erkannt": 0.93,
         "transkript": "Heute geht es um Martin Ödegard."
       }
@@ -2166,14 +2166,14 @@
       {
         "art": "wie geschrieben",
         "sprech": "Ødegaard",
-        "punkte": -4.615,
+        "punkte": -4.557,
         "erkannt": 0.57,
         "transkript": "Heute geht es um Diggart."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Ödegaard",
-        "punkte": -2.283,
+        "punkte": -2.273,
         "erkannt": 0.86,
         "transkript": "Heute geht es um Ödegard."
       }
@@ -2186,14 +2186,14 @@
       {
         "art": "wie geschrieben",
         "sprech": "Viktor Gyökeres",
-        "punkte": -1.603,
+        "punkte": -1.634,
         "erkannt": 0.87,
-        "transkript": "Heute geht es um Viktor Gülkeres."
+        "transkript": "Heute geht es um Viktor Güekeres."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Wiktor Gjökeres",
-        "punkte": -0.866,
+        "punkte": -0.822,
         "erkannt": 0.73,
         "transkript": "Heute geht es um Victor Jürgeres."
       }
@@ -2206,14 +2206,14 @@
       {
         "art": "wie geschrieben",
         "sprech": "Mbappé",
-        "punkte": -1.773,
+        "punkte": -1.811,
         "erkannt": 0.91,
         "transkript": "Heute geht es um Bappé."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Mbappeh",
-        "punkte": -1.731,
+        "punkte": -1.739,
         "erkannt": 0.91,
         "transkript": "Heute geht es um Bappé."
       }
@@ -2226,14 +2226,14 @@
       {
         "art": "wie geschrieben",
         "sprech": "Micron",
-        "punkte": -1.751,
+        "punkte": -1.666,
         "erkannt": 0.83,
         "transkript": "Heute geht es um Mikron."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Maikron",
-        "punkte": -0.759,
+        "punkte": -0.888,
         "erkannt": 0.73,
         "transkript": "Heute geht es um MyCon."
       }
@@ -2246,74 +2246,74 @@
       {
         "art": "wie geschrieben",
         "sprech": "Gentle Monster",
-        "punkte": -4.298,
+        "punkte": -4.169,
         "erkannt": 0.89,
         "transkript": "Heute geht es um Gendle-Monster."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Dschentel Monster",
-        "punkte": -0.277,
+        "punkte": -0.281,
         "erkannt": 1.0,
         "transkript": "Heute geht es um Gentle Monster."
       }
     ]
   },
   "Time-Magazin": {
-    "beste": "Time-Magazin",
-    "art": "wie geschrieben",
-    "varianten": [
-      {
-        "art": "wie geschrieben",
-        "sprech": "Time-Magazin",
-        "punkte": -0.78,
-        "erkannt": 0.86,
-        "transkript": "Heute geht es um Teimagazin."
-      },
-      {
-        "art": "Wörterbuch",
-        "sprech": "Taim-Magazin",
-        "punkte": -0.841,
-        "erkannt": 0.86,
-        "transkript": "Heute geht es um Teimagazin."
-      }
-    ]
-  },
-  "Lille": {
-    "beste": "Lihl",
+    "beste": "Taim-Magazin",
     "art": "Wörterbuch",
     "varianten": [
       {
         "art": "wie geschrieben",
+        "sprech": "Time-Magazin",
+        "punkte": -0.793,
+        "erkannt": 0.82,
+        "transkript": "Heute geht es um Thai-Magazin."
+      },
+      {
+        "art": "Wörterbuch",
+        "sprech": "Taim-Magazin",
+        "punkte": -0.753,
+        "erkannt": 0.82,
+        "transkript": "Heute geht es um Thai-Magazin."
+      }
+    ]
+  },
+  "Lille": {
+    "beste": "Lille",
+    "art": "wie geschrieben",
+    "varianten": [
+      {
+        "art": "wie geschrieben",
         "sprech": "Lille",
-        "punkte": -2.568,
-        "erkannt": 0.5,
-        "transkript": "Heute geht es um Lih."
+        "punkte": -2.477,
+        "erkannt": 0.67,
+        "transkript": "Heute geht es um Lihl."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Lihl",
-        "punkte": -2.559,
+        "punkte": -2.543,
         "erkannt": 0.5,
         "transkript": "Heute geht es um Lih."
       }
     ]
   },
   "Times of Israel": {
-    "beste": "Taims of Israel",
-    "art": "Wörterbuch",
+    "beste": "Times of Israel",
+    "art": "wie geschrieben",
     "varianten": [
       {
         "art": "wie geschrieben",
         "sprech": "Times of Israel",
-        "punkte": -0.285,
+        "punkte": -0.278,
         "erkannt": 1.0,
         "transkript": "Heute geht es um Times of Israel."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Taims of Israel",
-        "punkte": -0.271,
+        "punkte": -0.281,
         "erkannt": 1.0,
         "transkript": "Heute geht es um Times of Israel."
       }
@@ -2326,14 +2326,14 @@
       {
         "art": "wie geschrieben",
         "sprech": "Financial Times",
-        "punkte": -0.117,
+        "punkte": -0.106,
         "erkannt": 1.0,
         "transkript": "Heute geht es um Financial Times."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Fainänschel Taims",
-        "punkte": -0.192,
+        "punkte": -0.182,
         "erkannt": 1.0,
         "transkript": "Heute geht es um Financial Times."
       }
@@ -2346,34 +2346,34 @@
       {
         "art": "wie geschrieben",
         "sprech": "Whistleblowern",
-        "punkte": -2.483,
+        "punkte": -2.462,
         "erkannt": 0.71,
         "transkript": "Heute geht es um Wistli Bluvern."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Wisselblouern",
-        "punkte": -2.203,
+        "punkte": -2.216,
         "erkannt": 0.64,
         "transkript": "Heute geht es um Wisseblauen."
       }
     ]
   },
   "Happy End": {
-    "beste": "Happy End",
-    "art": "wie geschrieben",
+    "beste": "Häppi End",
+    "art": "Wörterbuch",
     "varianten": [
       {
         "art": "wie geschrieben",
         "sprech": "Happy End",
-        "punkte": -0.553,
+        "punkte": -0.662,
         "erkannt": 1.0,
         "transkript": "Heute geht es um Happy End."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Häppi End",
-        "punkte": -0.604,
+        "punkte": -0.494,
         "erkannt": 1.0,
         "transkript": "Heute geht es um Happy End."
       }
@@ -2386,34 +2386,34 @@
       {
         "art": "wie geschrieben",
         "sprech": "Los Angeles",
-        "punkte": -0.015,
+        "punkte": -0.012,
         "erkannt": 1.0,
         "transkript": "Heute geht es um Los Angeles."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Loss Ändschelis",
-        "punkte": -0.088,
+        "punkte": -0.074,
         "erkannt": 1.0,
         "transkript": "Heute geht es um Los Angeles."
       }
     ]
   },
   "Seneca": {
-    "beste": "Seneca",
-    "art": "wie geschrieben",
+    "beste": "Seneka",
+    "art": "Wörterbuch",
     "varianten": [
       {
         "art": "wie geschrieben",
         "sprech": "Seneca",
-        "punkte": -0.737,
+        "punkte": -0.76,
         "erkannt": 1.0,
         "transkript": "Heute geht es um Seneca."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Seneka",
-        "punkte": -0.782,
+        "punkte": -0.736,
         "erkannt": 1.0,
         "transkript": "Heute geht es um Seneca."
       }
@@ -2426,14 +2426,14 @@
       {
         "art": "wie geschrieben",
         "sprech": "MIT",
-        "punkte": -5.704,
+        "punkte": -5.581,
         "erkannt": 1.0,
         "transkript": "Heute geht es um mit."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Em Ei Ti",
-        "punkte": -0.083,
+        "punkte": -0.074,
         "erkannt": 1.0,
         "transkript": "Heute geht es um MIT."
       }
@@ -2446,14 +2446,14 @@
       {
         "art": "wie geschrieben",
         "sprech": "Nscale",
-        "punkte": -5.654,
+        "punkte": -5.439,
         "erkannt": 0.5,
         "transkript": "Heute geht es um Enskil."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Enn-Skejl",
-        "punkte": -5.809,
+        "punkte": -5.566,
         "erkannt": 0.36,
         "transkript": "Heute geht es um EnSky."
       }
@@ -2466,14 +2466,14 @@
       {
         "art": "wie geschrieben",
         "sprech": "Ciena",
-        "punkte": -4.665,
+        "punkte": -4.46,
         "erkannt": 0.2,
         "transkript": "Heute geht es um Zähne."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Siena",
-        "punkte": -1.237,
+        "punkte": -1.317,
         "erkannt": 0.73,
         "transkript": "Heute geht es um Sienna."
       }
@@ -2486,14 +2486,14 @@
       {
         "art": "wie geschrieben",
         "sprech": "Avigdor Lieberman",
-        "punkte": -1.354,
-        "erkannt": 0.83,
-        "transkript": "Heute geht es um Avichtor Liebermann."
+        "punkte": -1.423,
+        "erkannt": 0.61,
+        "transkript": "Heute geht es um Erwichter-Liebermann."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Awigdor Liberman",
-        "punkte": -1.044,
+        "punkte": -1.014,
         "erkannt": 0.83,
         "transkript": "Heute geht es um Avichtor Liebermann."
       }
@@ -2506,14 +2506,14 @@
       {
         "art": "wie geschrieben",
         "sprech": "Yair Lapid",
-        "punkte": -2.082,
+        "punkte": -2.009,
         "erkannt": 0.48,
         "transkript": "Heute geht es um Ja-Jela Piet."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Jair Lapid",
-        "punkte": -1.773,
+        "punkte": -1.71,
         "erkannt": 0.5,
         "transkript": "Heute geht es um Jaela Piet."
       }
@@ -2526,16 +2526,16 @@
       {
         "art": "wie geschrieben",
         "sprech": "Yair Golan",
-        "punkte": -3.083,
-        "erkannt": 0.58,
-        "transkript": "Heute geht es um Ja hier Kulahn."
+        "punkte": -3.156,
+        "erkannt": 0.56,
+        "transkript": "Heute geht es um Ja hier Kularen."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Jair Golan",
-        "punkte": -1.178,
-        "erkannt": 0.9,
-        "transkript": "Heute geht es um Jair Golan."
+        "punkte": -1.354,
+        "erkannt": 0.56,
+        "transkript": "Heute geht es um Jaikulán."
       }
     ]
   },
@@ -2546,14 +2546,14 @@
       {
         "art": "wie geschrieben",
         "sprech": "Ben-Gvir",
-        "punkte": -2.41,
+        "punkte": -2.441,
         "erkannt": 0.86,
         "transkript": "Heute geht es um Bangvir."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Ben-Gwir",
-        "punkte": -2.387,
+        "punkte": -2.346,
         "erkannt": 0.86,
         "transkript": "Heute geht es um Bangvir."
       }
@@ -2566,16 +2566,16 @@
       {
         "art": "wie geschrieben",
         "sprech": "Dan Crenshaw",
-        "punkte": -4.295,
+        "punkte": -4.437,
         "erkannt": 0.61,
         "transkript": "Heute geht es um den Crencio."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Dän Krenschoh",
-        "punkte": -4.542,
-        "erkannt": 0.92,
-        "transkript": "Heute geht es um den Crenshaw."
+        "punkte": -4.823,
+        "erkannt": 0.64,
+        "transkript": "Heute geht es um den Krainshow."
       }
     ]
   },
@@ -2586,16 +2586,16 @@
       {
         "art": "wie geschrieben",
         "sprech": "John Thune",
-        "punkte": -1.225,
-        "erkannt": 0.33,
-        "transkript": "Heute geht es um Chantone."
+        "punkte": -0.767,
+        "erkannt": 0.84,
+        "transkript": "Heute geht es um John Tone."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Dschon Tjuhn",
-        "punkte": -0.595,
-        "erkannt": 0.95,
-        "transkript": "Heute geht es um John Tune."
+        "punkte": -0.611,
+        "erkannt": 1.0,
+        "transkript": "Heute geht es um John Thune."
       }
     ]
   },
@@ -2606,14 +2606,14 @@
       {
         "art": "wie geschrieben",
         "sprech": "Jeff Bezos",
-        "punkte": -0.154,
+        "punkte": -0.19,
         "erkannt": 1.0,
         "transkript": "Heute geht es um Jeff Bezos."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Dschef Besos",
-        "punkte": -0.369,
+        "punkte": -0.301,
         "erkannt": 1.0,
         "transkript": "Heute geht es um Jeff Bezos."
       }
@@ -2621,39 +2621,39 @@
   },
   "Adam Hložek": {
     "beste": "Adam Hloschek",
-    "art": "wie geschrieben",
+    "art": "Wörterbuch",
     "varianten": [
       {
         "art": "wie geschrieben",
         "sprech": "Adam Hloschek",
-        "punkte": -3.446,
+        "punkte": -3.487,
         "erkannt": 0.78,
         "transkript": "Heute geht es um Adam Loschek."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Adam Hloschek",
-        "punkte": -3.478,
+        "punkte": -3.445,
         "erkannt": 0.78,
         "transkript": "Heute geht es um Adam Loschek."
       }
     ]
   },
   "Frenkie de Jong": {
-    "beste": "Frenkie de Jong",
-    "art": "wie geschrieben",
+    "beste": "Frenki de Jong",
+    "art": "Wörterbuch",
     "varianten": [
       {
         "art": "wie geschrieben",
         "sprech": "Frenkie de Jong",
-        "punkte": -0.563,
+        "punkte": -0.764,
         "erkannt": 0.93,
         "transkript": "Heute geht es um Frankie de Jong."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Frenki de Jong",
-        "punkte": -0.608,
+        "punkte": -0.703,
         "erkannt": 0.93,
         "transkript": "Heute geht es um Frankie de Jong."
       }
@@ -2666,14 +2666,14 @@
       {
         "art": "wie geschrieben",
         "sprech": "Espanyol",
-        "punkte": -1.057,
+        "punkte": -1.102,
         "erkannt": 0.93,
         "transkript": "Heute geht es um Espanol."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Espanjol",
-        "punkte": -0.922,
+        "punkte": -0.952,
         "erkannt": 0.93,
         "transkript": "Heute geht es um Espanol."
       }
@@ -2686,14 +2686,14 @@
       {
         "art": "wie geschrieben",
         "sprech": "Valverde",
-        "punkte": -0.931,
+        "punkte": -1.062,
         "erkannt": 0.62,
         "transkript": "Heute geht es um Walweide."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Walwerde",
-        "punkte": -1.97,
+        "punkte": -1.974,
         "erkannt": 0.59,
         "transkript": "Heute geht es um Wahlwerte."
       }
@@ -2706,14 +2706,14 @@
       {
         "art": "wie geschrieben",
         "sprech": "Nike",
-        "punkte": -0.141,
+        "punkte": -0.133,
         "erkannt": 1.0,
         "transkript": "Heute geht es um Nike."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Naiki",
-        "punkte": -0.123,
+        "punkte": -0.12,
         "erkannt": 1.0,
         "transkript": "Heute geht es um Nike."
       }
@@ -2726,14 +2726,14 @@
       {
         "art": "wie geschrieben",
         "sprech": "Gabriel Jesus",
-        "punkte": -0.031,
+        "punkte": -0.03,
         "erkannt": 1.0,
         "transkript": "Heute geht es um Gabriel Jesus."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Gabriel Schesus",
-        "punkte": -0.054,
+        "punkte": -0.049,
         "erkannt": 1.0,
         "transkript": "Heute geht es um Gabriel Jesus."
       }
@@ -2746,36 +2746,36 @@
       {
         "art": "wie geschrieben",
         "sprech": "Mikey Moore",
-        "punkte": -4.086,
-        "erkannt": 0.7,
-        "transkript": "Heute geht es um Mickey-Mur."
+        "punkte": -4.084,
+        "erkannt": 0.56,
+        "transkript": "Heute geht es um Miki-Mur."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Maiki Muhr",
-        "punkte": -2.099,
+        "punkte": -2.14,
         "erkannt": 0.53,
         "transkript": "Heute geht es um Maikimur."
       }
     ]
   },
   "Yannick Fraatz": {
-    "beste": "Yannick Fraatz",
-    "art": "wie geschrieben",
+    "beste": "Jannick Fraatz",
+    "art": "Wörterbuch",
     "varianten": [
       {
         "art": "wie geschrieben",
         "sprech": "Yannick Fraatz",
-        "punkte": -1.031,
+        "punkte": -1.013,
         "erkannt": 0.8,
         "transkript": "Heute geht es um Janik Fratz."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Jannick Fraatz",
-        "punkte": -1.033,
-        "erkannt": 0.8,
-        "transkript": "Heute geht es um Janik Fratz."
+        "punkte": -1.011,
+        "erkannt": 0.85,
+        "transkript": "Heute geht es um Janik Fraatz."
       }
     ]
   },
@@ -2786,14 +2786,14 @@
       {
         "art": "wie geschrieben",
         "sprech": "GPT",
-        "punkte": -0.125,
+        "punkte": -0.108,
         "erkannt": 1.0,
         "transkript": "Heute geht es um GPT."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Dschi Pi Ti",
-        "punkte": -0.051,
+        "punkte": -0.05,
         "erkannt": 1.0,
         "transkript": "Heute geht es um GPT."
       }
@@ -2806,36 +2806,36 @@
       {
         "art": "wie geschrieben",
         "sprech": "Rick Scott",
-        "punkte": -2.271,
+        "punkte": -2.227,
         "erkannt": 0.59,
         "transkript": "Heute geht es um RexCott."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Rick Skott",
-        "punkte": -2.281,
+        "punkte": -2.298,
         "erkannt": 0.59,
-        "transkript": "Heute geht es um Rexkott."
+        "transkript": "Heute geht es um RexCott."
       }
     ]
   },
   "Đuro Macut": {
-    "beste": "Dschuro Mazut",
-    "art": "Wörterbuch",
+    "beste": "Dschuro Macut",
+    "art": "wie geschrieben",
     "varianten": [
       {
         "art": "wie geschrieben",
         "sprech": "Dschuro Macut",
-        "punkte": -7.777,
-        "erkannt": 0.67,
-        "transkript": "Heute geht es um Tuho MacKitt."
+        "punkte": -7.12,
+        "erkannt": 0.6,
+        "transkript": "Heute geht es um Turo Mekket."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Dschuro Mazut",
-        "punkte": -7.21,
-        "erkannt": 0.84,
-        "transkript": "Heute geht es um Turo Mazut."
+        "punkte": -7.225,
+        "erkannt": 0.7,
+        "transkript": "Heute geht es um Tshur-O-Mazut."
       }
     ]
   },
@@ -2846,16 +2846,16 @@
       {
         "art": "wie geschrieben",
         "sprech": "Obrenovac",
-        "punkte": -1.138,
+        "punkte": -1.176,
         "erkannt": 0.89,
         "transkript": "Heute geht es um Obrinovac."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Obrenowatz",
-        "punkte": -1.573,
-        "erkannt": 0.48,
-        "transkript": "Heute geht es um Ubrino Wärts."
+        "punkte": -1.486,
+        "erkannt": 0.84,
+        "transkript": "Heute geht es um Ubre Novac."
       }
     ]
   },
@@ -2866,14 +2866,14 @@
       {
         "art": "wie geschrieben",
         "sprech": "Prva iskra",
-        "punkte": -3.435,
-        "erkannt": 0.9,
-        "transkript": "Heute geht es um PRWa Iskra."
+        "punkte": -3.416,
+        "erkannt": 0.76,
+        "transkript": "Heute geht es um PRWer Iskra."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Prwa Iskra",
-        "punkte": -3.348,
+        "punkte": -3.279,
         "erkannt": 0.84,
         "transkript": "Heute geht es um Paa Iskra."
       }
@@ -2886,14 +2886,14 @@
       {
         "art": "wie geschrieben",
         "sprech": "Miami",
-        "punkte": -0.115,
+        "punkte": -0.079,
         "erkannt": 1.0,
         "transkript": "Heute geht es um Miami."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Maiami",
-        "punkte": -0.015,
+        "punkte": -0.014,
         "erkannt": 1.0,
         "transkript": "Heute geht es um Miami."
       }
@@ -2906,14 +2906,14 @@
       {
         "art": "wie geschrieben",
         "sprech": "Xi Jinping",
-        "punkte": -0.541,
+        "punkte": -0.63,
         "erkannt": 1.0,
         "transkript": "Heute geht es um Xi Jinping."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Schi Dschinping",
-        "punkte": -0.788,
+        "punkte": -0.755,
         "erkannt": 1.0,
         "transkript": "Heute geht es um Xi Jinping."
       }
@@ -2926,14 +2926,14 @@
       {
         "art": "wie geschrieben",
         "sprech": "Morgan Stanley",
-        "punkte": -2.538,
+        "punkte": -2.553,
         "erkannt": 0.77,
         "transkript": "Heute geht es um Morgenstände."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Morgen Stänli",
-        "punkte": -2.809,
+        "punkte": -2.682,
         "erkannt": 0.74,
         "transkript": "Heute geht es um Morgenständen."
       }
@@ -2946,16 +2946,16 @@
       {
         "art": "wie geschrieben",
         "sprech": "Wall Street Journal",
-        "punkte": -0.414,
+        "punkte": -0.425,
         "erkannt": 1.0,
         "transkript": "Heute geht es um Wall Street Journal."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Wall Street Journal",
-        "punkte": -0.439,
-        "erkannt": 1.0,
-        "transkript": "Heute geht es um Wall Street Journal."
+        "punkte": -0.56,
+        "erkannt": 0.97,
+        "transkript": "Heute geht es um Wallstreet Journal."
       }
     ]
   },
@@ -2966,14 +2966,14 @@
       {
         "art": "wie geschrieben",
         "sprech": "Bournemouth",
-        "punkte": -3.245,
+        "punkte": -3.493,
         "erkannt": 0.7,
         "transkript": "Heute geht es um Barne Mut."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Bornmuth",
-        "punkte": -3.657,
+        "punkte": -3.62,
         "erkannt": 0.56,
         "transkript": "Heute geht es um Bahnmut."
       }
@@ -2986,14 +2986,14 @@
       {
         "art": "wie geschrieben",
         "sprech": "Beau Greaves",
-        "punkte": -4.911,
-        "erkannt": 0.26,
-        "transkript": "Heute geht es um Burggriebes."
+        "punkte": -4.928,
+        "erkannt": 0.64,
+        "transkript": "Heute geht es um Burg Rives."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Bou Griefs",
-        "punkte": -3.664,
+        "punkte": -3.675,
         "erkannt": 0.6,
         "transkript": "Heute geht es um Bug-Riefs."
       }
@@ -3006,14 +3006,14 @@
       {
         "art": "wie geschrieben",
         "sprech": "Alcaraz",
-        "punkte": -0.95,
+        "punkte": -0.942,
         "erkannt": 0.86,
         "transkript": "Heute geht es um Al-Karaz."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Alkaras",
-        "punkte": -0.49,
+        "punkte": -0.506,
         "erkannt": 0.71,
         "transkript": "Heute geht es um Alkaras."
       }
@@ -3026,16 +3026,16 @@
       {
         "art": "wie geschrieben",
         "sprech": "Colt Seavers",
-        "punkte": -4.117,
+        "punkte": -4.004,
         "erkannt": 0.67,
         "transkript": "Heute geht es um Cold Service."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Kolt Siewers",
-        "punkte": -1.916,
-        "erkannt": 0.55,
-        "transkript": "Heute geht es um Kaltzivers."
+        "punkte": -2.066,
+        "erkannt": 0.75,
+        "transkript": "Heute geht es um Kalt sievers."
       }
     ]
   },
@@ -3046,14 +3046,14 @@
       {
         "art": "wie geschrieben",
         "sprech": "Farrah Fawcett",
-        "punkte": -1.439,
-        "erkannt": 0.72,
-        "transkript": "Heute geht es um Fara Fosett."
+        "punkte": -1.43,
+        "erkannt": 0.69,
+        "transkript": "Heute geht es um Phara Faucet."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Färra Fossit",
-        "punkte": -1.098,
+        "punkte": -1.23,
         "erkannt": 0.67,
         "transkript": "Heute geht es um Ferrafacit."
       }
@@ -3066,14 +3066,14 @@
       {
         "art": "wie geschrieben",
         "sprech": "Dune",
-        "punkte": -0.569,
+        "punkte": -0.564,
         "erkannt": 1.0,
         "transkript": "Heute geht es um Dune."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Djuhn",
-        "punkte": -0.347,
+        "punkte": -0.338,
         "erkannt": 1.0,
         "transkript": "Heute geht es um Dune."
       }
@@ -3086,14 +3086,14 @@
       {
         "art": "wie geschrieben",
         "sprech": "Avengers",
-        "punkte": -2.846,
+        "punkte": -2.87,
         "erkannt": 0.71,
         "transkript": "Heute geht es um Erwängers."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Äwendschers",
-        "punkte": -2.541,
+        "punkte": -2.665,
         "erkannt": 0.56,
         "transkript": "Heute geht es um Event-Chess."
       }
@@ -3106,14 +3106,14 @@
       {
         "art": "wie geschrieben",
         "sprech": "Bristol Myers Squibb",
-        "punkte": -0.988,
+        "punkte": -0.976,
         "erkannt": 0.86,
         "transkript": "Heute geht es um Bristol Myers-Quip."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Bristel Maiers Skwibb",
-        "punkte": -0.686,
+        "punkte": -0.708,
         "erkannt": 0.86,
         "transkript": "Heute geht es um Bristol Myers-Quip."
       }
@@ -3133,7 +3133,7 @@
       {
         "art": "Wörterbuch",
         "sprech": "Ronaldinjo",
-        "punkte": -0.199,
+        "punkte": -0.2,
         "erkannt": 1.0,
         "transkript": "Heute geht es um Ronaldinho."
       }
@@ -3146,14 +3146,14 @@
       {
         "art": "wie geschrieben",
         "sprech": "Pau Cubarsí",
-        "punkte": -3.866,
+        "punkte": -3.749,
         "erkannt": 0.82,
         "transkript": "Heute geht es um Paul Kubasi."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Pau Kubarsi",
-        "punkte": -3.645,
+        "punkte": -3.701,
         "erkannt": 0.82,
         "transkript": "Heute geht es um Paul Kubasi."
       }
@@ -3173,7 +3173,7 @@
       {
         "art": "Wörterbuch",
         "sprech": "Doktor Duhm",
-        "punkte": -2.222,
+        "punkte": -2.242,
         "erkannt": 0.78,
         "transkript": "Heute geht es um Dr. Doom."
       }
@@ -3186,14 +3186,14 @@
       {
         "art": "wie geschrieben",
         "sprech": "Dick Van Dyke",
-        "punkte": -1.157,
+        "punkte": -1.148,
         "erkannt": 1.0,
         "transkript": "Heute geht es um Dick van Dyke."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Dick Wenn Deik",
-        "punkte": -0.837,
+        "punkte": -0.857,
         "erkannt": 0.58,
         "transkript": "Heute geht es um Dickwendijk."
       }
@@ -3206,14 +3206,14 @@
       {
         "art": "wie geschrieben",
         "sprech": "Novak Dschokowitsch",
-        "punkte": -2.633,
+        "punkte": -2.442,
         "erkannt": 0.67,
         "transkript": "Heute geht es um Nawak Czokowicz."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Nowak Djokowitsch",
-        "punkte": -2.23,
+        "punkte": -2.207,
         "erkannt": 0.74,
         "transkript": "Heute geht es um Nowak Czokowicz."
       }
@@ -3226,16 +3226,16 @@
       {
         "art": "wie geschrieben",
         "sprech": "João Cancelo",
-        "punkte": -1.412,
+        "punkte": -1.393,
         "erkannt": 0.78,
         "transkript": "Heute geht es um Joe Cancilo."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Schuau Kanselo",
-        "punkte": -3.891,
-        "erkannt": 0.5,
-        "transkript": "Heute geht es um Schuhkanzel-O."
+        "punkte": -3.945,
+        "erkannt": 0.46,
+        "transkript": "Heute geht es um Schuhe, Kanzel-O."
       }
     ]
   },
@@ -3246,34 +3246,34 @@
       {
         "art": "wie geschrieben",
         "sprech": "Skydive",
-        "punkte": -2.008,
+        "punkte": -2.031,
         "erkannt": 0.86,
         "transkript": "Heute geht es um Skudive."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Skai-Daiw",
-        "punkte": -0.452,
+        "punkte": -0.479,
         "erkannt": 1.0,
         "transkript": "Heute geht es um Skydive."
       }
     ]
   },
   "Alina Grijseels": {
-    "beste": "Alina Grijseels",
-    "art": "wie geschrieben",
+    "beste": "Alina Greiseels",
+    "art": "Wörterbuch",
     "varianten": [
       {
         "art": "wie geschrieben",
         "sprech": "Alina Grijseels",
-        "punkte": -2.362,
-        "erkannt": 0.83,
-        "transkript": "Heute geht es um Alina Greiselz."
+        "punkte": -2.912,
+        "erkannt": 0.69,
+        "transkript": "Heute geht es um Alina Greisitz."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Alina Greiseels",
-        "punkte": -2.415,
+        "punkte": -2.461,
         "erkannt": 0.83,
         "transkript": "Heute geht es um Alina Greiselz."
       }
@@ -3286,16 +3286,16 @@
       {
         "art": "wie geschrieben",
         "sprech": "Jarell Quansah",
-        "punkte": -1.964,
+        "punkte": -1.995,
         "erkannt": 0.64,
         "transkript": "Heute geht es um Jarell Kvanzer."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Dscharell Kwansa",
-        "punkte": -3.352,
-        "erkannt": 0.5,
-        "transkript": "Heute geht es um Terrell Kwanze."
+        "punkte": -3.611,
+        "erkannt": 0.57,
+        "transkript": "Heute geht es um Terrell-Quanzer."
       }
     ]
   },
@@ -3306,14 +3306,14 @@
       {
         "art": "wie geschrieben",
         "sprech": "Tom Brown",
-        "punkte": -1.888,
+        "punkte": -1.841,
         "erkannt": 0.78,
         "transkript": "Heute geht es um Tom Braun."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Tom Braun",
-        "punkte": -1.791,
+        "punkte": -1.766,
         "erkannt": 0.78,
         "transkript": "Heute geht es um Tom Braun."
       }
@@ -3326,34 +3326,34 @@
       {
         "art": "wie geschrieben",
         "sprech": "Sky",
-        "punkte": -0.57,
+        "punkte": -0.465,
         "erkannt": 1.0,
         "transkript": "Heute geht es um Sky."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Skai",
-        "punkte": -0.447,
+        "punkte": -0.434,
         "erkannt": 1.0,
         "transkript": "Heute geht es um Sky."
       }
     ]
   },
   "Mac": {
-    "beste": "Mäck",
-    "art": "Wörterbuch",
+    "beste": "Mac",
+    "art": "wie geschrieben",
     "varianten": [
       {
         "art": "wie geschrieben",
         "sprech": "Mac",
-        "punkte": -1.007,
+        "punkte": -1.048,
         "erkannt": 1.0,
         "transkript": "Heute geht es um Mac."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Mäck",
-        "punkte": -1.004,
+        "punkte": -1.088,
         "erkannt": 1.0,
         "transkript": "Heute geht es um Mac."
       }
@@ -3366,14 +3366,14 @@
       {
         "art": "wie geschrieben",
         "sprech": "Xi",
-        "punkte": -15.704,
+        "punkte": -15.619,
         "erkannt": 0.0,
         "transkript": "Heute geht es um 11."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Schi",
-        "punkte": -7.685,
+        "punkte": -7.54,
         "erkannt": 0.4,
         "transkript": "Heute geht es um Ski."
       }
@@ -3386,14 +3386,14 @@
       {
         "art": "wie geschrieben",
         "sprech": "Real Sociedad",
-        "punkte": -1.293,
+        "punkte": -1.251,
         "erkannt": 0.88,
         "transkript": "Heute geht es um Realsociedat."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Real Sosiedad",
-        "punkte": -1.821,
+        "punkte": -1.776,
         "erkannt": 0.64,
         "transkript": "Heute geht es um real zu siedern."
       }
@@ -3406,14 +3406,14 @@
       {
         "art": "wie geschrieben",
         "sprech": "Lamine Yamal",
-        "punkte": -1.484,
+        "punkte": -1.695,
         "erkannt": 0.88,
         "transkript": "Heute geht es um Lamine ja mal."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Lamin Jamal",
-        "punkte": -2.466,
+        "punkte": -2.463,
         "erkannt": 0.92,
         "transkript": "Heute geht es um Lamine Jamal."
       }
@@ -3426,30 +3426,16 @@
       {
         "art": "wie geschrieben",
         "sprech": "Roony Bardghji",
-        "punkte": -5.874,
+        "punkte": -5.928,
         "erkannt": 0.56,
         "transkript": "Heute geht es um Rone Bartky."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Runi Bardschi",
-        "punkte": -5.605,
+        "punkte": -5.629,
         "erkannt": 0.72,
         "transkript": "Heute geht es um Roni Barchi."
-      },
-      {
-        "art": "Kandidat 1",
-        "sprech": "Runi Bardschi",
-        "punkte": -5.692,
-        "erkannt": 0.72,
-        "transkript": "Heute geht es um Roni Barchi."
-      },
-      {
-        "art": "Kandidat 2",
-        "sprech": "Ruhni Bardgi",
-        "punkte": -6.09,
-        "erkannt": 0.56,
-        "transkript": "Heute geht es um Rone Bartky."
       }
     ]
   },
@@ -3460,50 +3446,16 @@
       {
         "art": "wie geschrieben",
         "sprech": "Grand-Slam",
-        "punkte": -2.078,
+        "punkte": -2.109,
         "erkannt": 0.84,
         "transkript": "Heute geht es um Grain Slam."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Gränd-Slämm",
-        "punkte": -2.244,
+        "punkte": -2.241,
         "erkannt": 0.78,
         "transkript": "Heute geht es um Grainzlam."
-      }
-    ]
-  },
-  "Adelaide": {
-    "beste": "Adelaide",
-    "art": "wie geschrieben",
-    "varianten": [
-      {
-        "art": "wie geschrieben",
-        "sprech": "Adelaide",
-        "punkte": -0.102,
-        "erkannt": 1.0,
-        "transkript": "Heute geht es um Adelaide."
-      },
-      {
-        "art": "Wörterbuch",
-        "sprech": "Ädeleid",
-        "punkte": -2.04,
-        "erkannt": 0.5,
-        "transkript": "Heute geht es um Edelheit."
-      },
-      {
-        "art": "Kandidat 1",
-        "sprech": "Ädeleid",
-        "punkte": -1.999,
-        "erkannt": 0.5,
-        "transkript": "Heute geht es um Edelheit."
-      },
-      {
-        "art": "Kandidat 2",
-        "sprech": "Äddeläid",
-        "punkte": -0.319,
-        "erkannt": 1.0,
-        "transkript": "Heute geht es um Adelaide."
       }
     ]
   },
@@ -3514,14 +3466,14 @@
       {
         "art": "wie geschrieben",
         "sprech": "Australian Open",
-        "punkte": -2.474,
+        "punkte": -2.5,
         "erkannt": 0.87,
         "transkript": "Heute geht es um Australien oben."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Ostrejlien Open",
-        "punkte": -3.14,
+        "punkte": -3.146,
         "erkannt": 0.87,
         "transkript": "Heute geht es um Australien oben."
       }
@@ -3534,102 +3486,54 @@
       {
         "art": "wie geschrieben",
         "sprech": "Brisbane",
-        "punkte": -4.706,
-        "erkannt": 0.67,
-        "transkript": "Heute geht es um Bristen."
+        "punkte": -4.417,
+        "erkannt": 0.46,
+        "transkript": "Heute geht es um Prism."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Brisbän",
-        "punkte": -0.687,
+        "punkte": -0.55,
         "erkannt": 1.0,
         "transkript": "Heute geht es um Brisbane."
       }
     ]
   },
-  "Melbourne": {
-    "beste": "Melbourne",
-    "art": "wie geschrieben",
-    "varianten": [
-      {
-        "art": "wie geschrieben",
-        "sprech": "Melbourne",
-        "punkte": -2.662,
-        "erkannt": 0.59,
-        "transkript": "Heute geht es um Mailbarn."
-      },
-      {
-        "art": "Wörterbuch",
-        "sprech": "Melbörn",
-        "punkte": -5.303,
-        "erkannt": 0.59,
-        "transkript": "Heute geht es um Mailbarn."
-      }
-    ]
-  },
   "Copilot": {
     "beste": "Kopailott",
-    "art": "Kandidat 1",
+    "art": "Wörterbuch",
     "varianten": [
       {
         "art": "wie geschrieben",
         "sprech": "Copilot",
-        "punkte": -1.683,
+        "punkte": -1.661,
         "erkannt": 1.0,
         "transkript": "Heute geht es um Co-Pilot."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Kopailott",
-        "punkte": -1.422,
+        "punkte": -1.43,
         "erkannt": 0.75,
         "transkript": "Heute geht es um Kopailort."
-      },
-      {
-        "art": "Kandidat 1",
-        "sprech": "Kopailott",
-        "punkte": -1.307,
-        "erkannt": 0.86,
-        "transkript": "Heute geht es um Kopilot."
-      },
-      {
-        "art": "Kandidat 2",
-        "sprech": "Ko-Pailot",
-        "punkte": -5.418,
-        "erkannt": 0.8,
-        "transkript": "Heute geht es um K.O. Pilot."
       }
     ]
   },
   "Beal": {
-    "beste": "Biel",
-    "art": "Wörterbuch",
+    "beste": "Beal",
+    "art": "wie geschrieben",
     "varianten": [
       {
         "art": "wie geschrieben",
         "sprech": "Beal",
-        "punkte": -3.877,
+        "punkte": -3.83,
         "erkannt": 0.75,
         "transkript": "Heute geht es um Biel."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Biel",
-        "punkte": -3.81,
-        "erkannt": 0.75,
-        "transkript": "Heute geht es um Biel."
-      },
-      {
-        "art": "Kandidat 1",
-        "sprech": "Biel",
-        "punkte": -3.843,
-        "erkannt": 0.75,
-        "transkript": "Heute geht es um Biel."
-      },
-      {
-        "art": "Kandidat 2",
-        "sprech": "Bihl",
-        "punkte": -3.826,
+        "punkte": -3.84,
         "erkannt": 0.75,
         "transkript": "Heute geht es um Biel."
       }
@@ -3642,7 +3546,7 @@
       {
         "art": "wie geschrieben",
         "sprech": "Robert Downey Junior",
-        "punkte": -0.553,
+        "punkte": -0.547,
         "erkannt": 0.89,
         "transkript": "Heute geht es um Robert Downey Jr."
       },
@@ -3669,7 +3573,7 @@
       {
         "art": "Wörterbuch",
         "sprech": "Goldmän Säcks",
-        "punkte": -0.254,
+        "punkte": -0.185,
         "erkannt": 1.0,
         "transkript": "Heute geht es um Goldman Sachs."
       }
@@ -3689,75 +3593,27 @@
       {
         "art": "Wörterbuch",
         "sprech": "Bläckstoun",
-        "punkte": -0.201,
+        "punkte": -0.19,
         "erkannt": 1.0,
         "transkript": "Heute geht es um Blackstone."
       }
     ]
   },
-  "Heath Terry": {
-    "beste": "Heath Terry",
-    "art": "wie geschrieben",
-    "varianten": [
-      {
-        "art": "wie geschrieben",
-        "sprech": "Heath Terry",
-        "punkte": -3.075,
-        "erkannt": 0.8,
-        "transkript": "Heute geht es um hieß Terry."
-      },
-      {
-        "art": "Wörterbuch",
-        "sprech": "Hies Terri",
-        "punkte": -3.277,
-        "erkannt": 0.8,
-        "transkript": "Heute geht es um Hieß Terry."
-      },
-      {
-        "art": "Kandidat 1",
-        "sprech": "Hies Terri",
-        "punkte": -3.146,
-        "erkannt": 0.8,
-        "transkript": "Heute geht es um Hieß Terry."
-      },
-      {
-        "art": "Kandidat 2",
-        "sprech": "Hiehs Tärri",
-        "punkte": -3.113,
-        "erkannt": 0.8,
-        "transkript": "Heute geht es um hieß Terry."
-      }
-    ]
-  },
   "Piper Sandler": {
     "beste": "Paiper Sandler",
-    "art": "Kandidat 2",
+    "art": "Wörterbuch",
     "varianten": [
       {
         "art": "wie geschrieben",
         "sprech": "Piper Sandler",
-        "punkte": -0.901,
+        "punkte": -0.89,
         "erkannt": 0.92,
         "transkript": "Heute geht es um Piper-Sandle."
       },
       {
         "art": "Wörterbuch",
-        "sprech": "Paiper Sändler",
-        "punkte": -1.907,
-        "erkannt": 0.88,
-        "transkript": "Heute geht es um Piper-Sendler."
-      },
-      {
-        "art": "Kandidat 1",
-        "sprech": "Paiper Sändler",
-        "punkte": -1.878,
-        "erkannt": 0.88,
-        "transkript": "Heute geht es um Piper-Sendler."
-      },
-      {
-        "art": "Kandidat 2",
         "sprech": "Paiper Sandler",
-        "punkte": -0.659,
+        "punkte": -0.735,
         "erkannt": 0.92,
         "transkript": "Heute geht es um Piper-Sandle."
       }
@@ -3770,14 +3626,14 @@
       {
         "art": "wie geschrieben",
         "sprech": "Citigroup",
-        "punkte": -0.427,
+        "punkte": -0.341,
         "erkannt": 0.89,
         "transkript": "Heute geht es um Citigroop."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Sittigrup",
-        "punkte": -0.111,
+        "punkte": -0.129,
         "erkannt": 1.0,
         "transkript": "Heute geht es um Citigroup."
       }
@@ -3790,14 +3646,14 @@
       {
         "art": "wie geschrieben",
         "sprech": "Citi",
-        "punkte": -0.803,
+        "punkte": -0.849,
         "erkannt": 0.67,
         "transkript": "Heute geht es um CT."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Sitti",
-        "punkte": -1.571,
+        "punkte": -1.614,
         "erkannt": 0.75,
         "transkript": "Heute geht es um City."
       }
@@ -3810,50 +3666,582 @@
       {
         "art": "wie geschrieben",
         "sprech": "Thanksgiving",
-        "punkte": -0.601,
+        "punkte": -0.628,
         "erkannt": 1.0,
         "transkript": "Heute geht es um Thanksgiving."
       },
       {
         "art": "Wörterbuch",
         "sprech": "Sänksgiving",
-        "punkte": -1.253,
+        "punkte": -1.408,
         "erkannt": 1.0,
         "transkript": "Heute geht es um Thanksgiving."
       }
     ]
   },
-  "Christine Lagarde": {
-    "beste": "Christine Lagarde",
+  "Kompany": {
+    "beste": "Kompani",
+    "art": "Wörterbuch",
+    "varianten": [
+      {
+        "art": "wie geschrieben",
+        "sprech": "Kompany",
+        "punkte": -0.627,
+        "erkannt": 0.86,
+        "transkript": "Heute geht es um Kompani."
+      },
+      {
+        "art": "Wörterbuch",
+        "sprech": "Kompani",
+        "punkte": -0.626,
+        "erkannt": 0.86,
+        "transkript": "Heute geht es um Kompani."
+      }
+    ]
+  },
+  "Valjevo": {
+    "beste": "Waljewo",
+    "art": "Wörterbuch",
+    "varianten": [
+      {
+        "art": "wie geschrieben",
+        "sprech": "Valjevo",
+        "punkte": -0.379,
+        "erkannt": 1.0,
+        "transkript": "Heute geht es um Valjevo."
+      },
+      {
+        "art": "Wörterbuch",
+        "sprech": "Waljewo",
+        "punkte": -0.37,
+        "erkannt": 1.0,
+        "transkript": "Heute geht es um Valjevo."
+      }
+    ]
+  },
+  "Clearstream": {
+    "beste": "Clearstream",
     "art": "wie geschrieben",
     "varianten": [
       {
         "art": "wie geschrieben",
-        "sprech": "Christine Lagarde",
-        "punkte": -0.235,
-        "erkannt": 1.0,
-        "transkript": "Heute geht es um Christine Lagarde."
+        "sprech": "Clearstream",
+        "punkte": -2.585,
+        "erkannt": 0.76,
+        "transkript": "Heute geht es um Kliestream."
       },
       {
         "art": "Wörterbuch",
-        "sprech": "Kristin Lagard",
-        "punkte": -1.019,
-        "erkannt": 0.91,
-        "transkript": "Heute geht es um Christine Lagart."
+        "sprech": "Klierstriem",
+        "punkte": -3.194,
+        "erkannt": 0.73,
+        "transkript": "Heute geht es um Klärstremen."
       },
       {
         "art": "Kandidat 1",
-        "sprech": "Kristin Lagard",
-        "punkte": -1.051,
-        "erkannt": 0.91,
-        "transkript": "Heute geht es um Christine Lagart."
+        "sprech": "Klierstriem",
+        "punkte": -3.295,
+        "erkannt": 0.73,
+        "transkript": "Heute geht es um Klärstremen."
       },
       {
         "art": "Kandidat 2",
-        "sprech": "Kristien Lagarde",
-        "punkte": -1.936,
+        "sprech": "Kliehr-Striem",
+        "punkte": -3.428,
+        "erkannt": 0.48,
+        "transkript": "Heute geht es um Kliestring."
+      }
+    ]
+  },
+  "Howard Lutnick": {
+    "beste": "Howard Lutnick",
+    "art": "wie geschrieben",
+    "varianten": [
+      {
+        "art": "wie geschrieben",
+        "sprech": "Howard Lutnick",
+        "punkte": -0.775,
+        "erkannt": 0.93,
+        "transkript": "Heute geht es um Howard Ludnick."
+      },
+      {
+        "art": "Wörterbuch",
+        "sprech": "Hauard Lattnick",
+        "punkte": -2.016,
+        "erkannt": 0.86,
+        "transkript": "Heute geht es um Howard Ladnick."
+      }
+    ]
+  },
+  "Lutnick": {
+    "beste": "Lutnick",
+    "art": "wie geschrieben",
+    "varianten": [
+      {
+        "art": "wie geschrieben",
+        "sprech": "Lutnick",
+        "punkte": -1.421,
+        "erkannt": 0.77,
+        "transkript": "Heute geht es um Ludnik."
+      },
+      {
+        "art": "Wörterbuch",
+        "sprech": "Lattnick",
+        "punkte": -2.608,
+        "erkannt": 0.57,
+        "transkript": "Heute geht es um Lappnik."
+      },
+      {
+        "art": "Kandidat 1",
+        "sprech": "Lattnick",
+        "punkte": -2.48,
+        "erkannt": 0.77,
+        "transkript": "Heute geht es um LATNIK."
+      },
+      {
+        "art": "Kandidat 2",
+        "sprech": "Lötnick",
+        "punkte": -2.205,
+        "erkannt": 0.92,
+        "transkript": "Heute geht es um Lütnik."
+      }
+    ]
+  },
+  "Greer": {
+    "beste": "Greer",
+    "art": "wie geschrieben",
+    "varianten": [
+      {
+        "art": "wie geschrieben",
+        "sprech": "Greer",
+        "punkte": -0.728,
+        "erkannt": 1.0,
+        "transkript": "Heute geht es um Greer."
+      },
+      {
+        "art": "Wörterbuch",
+        "sprech": "Grier",
+        "punkte": -0.942,
+        "erkannt": 0.67,
+        "transkript": "Heute geht es um Grie."
+      }
+    ]
+  },
+  "Washington Post": {
+    "beste": "Washington Post",
+    "art": "wie geschrieben",
+    "varianten": [
+      {
+        "art": "wie geschrieben",
+        "sprech": "Washington Post",
+        "punkte": -0.067,
+        "erkannt": 1.0,
+        "transkript": "Heute geht es um Washington Post."
+      },
+      {
+        "art": "Wörterbuch",
+        "sprech": "Uoschington Poust",
+        "punkte": -0.211,
+        "erkannt": 1.0,
+        "transkript": "Heute geht es um Washington Post."
+      }
+    ]
+  },
+  "Pablo Hernández de Cos": {
+    "beste": "Pablo Hernández de Cos",
+    "art": "wie geschrieben",
+    "varianten": [
+      {
+        "art": "wie geschrieben",
+        "sprech": "Pablo Hernández de Cos",
+        "punkte": -0.547,
+        "erkannt": 1.0,
+        "transkript": "Heute geht es um Pablo Hernandez de Cos."
+      },
+      {
+        "art": "Wörterbuch",
+        "sprech": "Pablo Ernandes de Kos",
+        "punkte": -0.988,
+        "erkannt": 0.81,
+        "transkript": "Heute geht es um Pablo Anandes de Kos."
+      }
+    ]
+  },
+  "Bank of England": {
+    "beste": "Bank of England",
+    "art": "wie geschrieben",
+    "varianten": [
+      {
+        "art": "wie geschrieben",
+        "sprech": "Bank of England",
+        "punkte": -0.134,
+        "erkannt": 1.0,
+        "transkript": "Heute geht es um Bank of England."
+      },
+      {
+        "art": "Wörterbuch",
+        "sprech": "Bänk of Ingländ",
+        "punkte": -0.171,
+        "erkannt": 1.0,
+        "transkript": "Heute geht es um Bank of England."
+      },
+      {
+        "art": "Kandidat 1",
+        "sprech": "Bänk of Ingländ",
+        "punkte": -0.165,
+        "erkannt": 1.0,
+        "transkript": "Heute geht es um Bank of England."
+      },
+      {
+        "art": "Kandidat 2",
+        "sprech": "Bänk off Ingland",
+        "punkte": -0.27,
+        "erkannt": 1.0,
+        "transkript": "Heute geht es um Bank of England."
+      }
+    ]
+  },
+  "Siemens Energy": {
+    "beste": "Siemens Energy",
+    "art": "wie geschrieben",
+    "varianten": [
+      {
+        "art": "wie geschrieben",
+        "sprech": "Siemens Energy",
+        "punkte": -0.118,
+        "erkannt": 1.0,
+        "transkript": "Heute geht es um Siemens Energy."
+      },
+      {
+        "art": "Wörterbuch",
+        "sprech": "Siemens Enerdschi",
+        "punkte": -0.332,
+        "erkannt": 1.0,
+        "transkript": "Heute geht es um Siemens Energy."
+      }
+    ]
+  },
+  "Xavi Espart": {
+    "beste": "Xavi Espart",
+    "art": "wie geschrieben",
+    "varianten": [
+      {
+        "art": "wie geschrieben",
+        "sprech": "Xavi Espart",
+        "punkte": -0.345,
+        "erkannt": 1.0,
+        "transkript": "Heute geht es um Xavi Espart."
+      },
+      {
+        "art": "Wörterbuch",
+        "sprech": "Schawi Espart",
+        "punkte": -2.263,
+        "erkannt": 0.64,
+        "transkript": "Heute geht es um Schawe-Spart."
+      },
+      {
+        "art": "Kandidat 1",
+        "sprech": "Schawi Espart",
+        "punkte": -2.505,
+        "erkannt": 0.64,
+        "transkript": "Heute geht es um Schawe-Spart."
+      },
+      {
+        "art": "Kandidat 2",
+        "sprech": "Tschawi Espart",
+        "punkte": -1.748,
+        "erkannt": 0.78,
+        "transkript": "Heute geht es um Chavies Part."
+      }
+    ]
+  },
+  "Jules Koundé": {
+    "beste": "Jules Koundé",
+    "art": "wie geschrieben",
+    "varianten": [
+      {
+        "art": "wie geschrieben",
+        "sprech": "Jules Koundé",
+        "punkte": -2.564,
+        "erkannt": 0.64,
+        "transkript": "Heute geht es um Schülkunde."
+      },
+      {
+        "art": "Wörterbuch",
+        "sprech": "Schül Kundee",
+        "punkte": -5.635,
+        "erkannt": 0.64,
+        "transkript": "Heute geht es um Schulkunde."
+      },
+      {
+        "art": "Kandidat 1",
+        "sprech": "Schül Kundee",
+        "punkte": -5.587,
+        "erkannt": 0.64,
+        "transkript": "Heute geht es um Schulkunde."
+      },
+      {
+        "art": "Kandidat 2",
+        "sprech": "Schüll Kundeh",
+        "punkte": -5.257,
+        "erkannt": 0.64,
+        "transkript": "Heute geht es um Schulkunde."
+      }
+    ]
+  },
+  "Koundé": {
+    "beste": "Koundé",
+    "art": "wie geschrieben",
+    "varianten": [
+      {
+        "art": "wie geschrieben",
+        "sprech": "Koundé",
+        "punkte": -2.911,
+        "erkannt": 0.91,
+        "transkript": "Heute geht es um Kunde."
+      },
+      {
+        "art": "Wörterbuch",
+        "sprech": "Kundee",
+        "punkte": -5.977,
+        "erkannt": 0.91,
+        "transkript": "Heute geht es um Kunde."
+      }
+    ]
+  },
+  "Olise": {
+    "beste": "Olise",
+    "art": "wie geschrieben",
+    "varianten": [
+      {
+        "art": "wie geschrieben",
+        "sprech": "Olise",
+        "punkte": -2.204,
+        "erkannt": 0.73,
+        "transkript": "Heute geht es um Uliese."
+      },
+      {
+        "art": "Wörterbuch",
+        "sprech": "Olies",
+        "punkte": -7.548,
+        "erkannt": 0.8,
+        "transkript": "Heute geht es um Oleis."
+      },
+      {
+        "art": "Kandidat 1",
+        "sprech": "Olies",
+        "punkte": -7.509,
+        "erkannt": 0.8,
+        "transkript": "Heute geht es um Oleis."
+      },
+      {
+        "art": "Kandidat 2",
+        "sprech": "Olihs",
+        "punkte": -7.1,
+        "erkannt": 0.67,
+        "transkript": "Heute geht es um Ulis."
+      }
+    ]
+  },
+  "Kane": {
+    "beste": "Kejn",
+    "art": "Wörterbuch",
+    "varianten": [
+      {
+        "art": "wie geschrieben",
+        "sprech": "Kane",
+        "punkte": -9.822,
+        "erkannt": 0.5,
+        "transkript": "Heute geht es um Kehn."
+      },
+      {
+        "art": "Wörterbuch",
+        "sprech": "Kejn",
+        "punkte": -9.506,
+        "erkannt": 0.5,
+        "transkript": "Heute geht es um kein."
+      }
+    ]
+  },
+  "Titanium": {
+    "beste": "Taiteiniem",
+    "art": "Kandidat 2",
+    "varianten": [
+      {
+        "art": "wie geschrieben",
+        "sprech": "Titanium",
+        "punkte": -0.663,
+        "erkannt": 1.0,
+        "transkript": "Heute geht es um Titanium."
+      },
+      {
+        "art": "Wörterbuch",
+        "sprech": "Taitäjniem",
+        "punkte": -2.211,
+        "erkannt": 0.8,
+        "transkript": "Heute geht es um Titanin."
+      },
+      {
+        "art": "Kandidat 1",
+        "sprech": "Taitäjniem",
+        "punkte": -2.416,
+        "erkannt": 0.8,
+        "transkript": "Heute geht es um Titanin."
+      },
+      {
+        "art": "Kandidat 2",
+        "sprech": "Taiteiniem",
+        "punkte": -0.567,
+        "erkannt": 1.0,
+        "transkript": "Heute geht es um Titanium."
+      }
+    ]
+  },
+  "Chrome": {
+    "beste": "Chrome",
+    "art": "wie geschrieben",
+    "varianten": [
+      {
+        "art": "wie geschrieben",
+        "sprech": "Chrome",
+        "punkte": -1.832,
+        "erkannt": 0.6,
+        "transkript": "Heute geht es um Krom."
+      },
+      {
+        "art": "Wörterbuch",
+        "sprech": "Kroum",
+        "punkte": -3.609,
+        "erkannt": 0.4,
+        "transkript": "Heute geht es um Krum."
+      }
+    ]
+  },
+  "Rotten Tomatoes": {
+    "beste": "Rotten Tomatoes",
+    "art": "wie geschrieben",
+    "varianten": [
+      {
+        "art": "wie geschrieben",
+        "sprech": "Rotten Tomatoes",
+        "punkte": -0.348,
+        "erkannt": 1.0,
+        "transkript": "Heute geht es um Rotten Tomatoes."
+      },
+      {
+        "art": "Wörterbuch",
+        "sprech": "Rotten Tomejtous",
+        "punkte": -1.356,
+        "erkannt": 0.87,
+        "transkript": "Heute geht es um Rotten Tome Tos."
+      },
+      {
+        "art": "Kandidat 1",
+        "sprech": "Rotten Tomejtous",
+        "punkte": -1.426,
+        "erkannt": 0.87,
+        "transkript": "Heute geht es um Rotten Tome Tos."
+      },
+      {
+        "art": "Kandidat 2",
+        "sprech": "Rotten Tomätos",
+        "punkte": -0.552,
+        "erkannt": 0.97,
+        "transkript": "Heute geht es um Rotten Tomatos."
+      }
+    ]
+  },
+  "Marvel": {
+    "beste": "Marvel",
+    "art": "wie geschrieben",
+    "varianten": [
+      {
+        "art": "wie geschrieben",
+        "sprech": "Marvel",
+        "punkte": -0.058,
+        "erkannt": 1.0,
+        "transkript": "Heute geht es um Marvel."
+      },
+      {
+        "art": "Wörterbuch",
+        "sprech": "Marwel",
+        "punkte": -0.058,
+        "erkannt": 1.0,
+        "transkript": "Heute geht es um Marvel."
+      }
+    ]
+  },
+  "Dunesday": {
+    "beste": "Dunesday",
+    "art": "wie geschrieben",
+    "varianten": [
+      {
+        "art": "wie geschrieben",
+        "sprech": "Dunesday",
+        "punkte": -2.266,
+        "erkannt": 0.62,
+        "transkript": "Heute geht es um tunes de."
+      },
+      {
+        "art": "Wörterbuch",
+        "sprech": "Djuhnsdej",
+        "punkte": -2.491,
         "erkannt": 0.94,
-        "transkript": "Heute geht es um Christian Lagarde."
+        "transkript": "Heute geht es um Dune's Day."
+      }
+    ]
+  },
+  "Doomsday": {
+    "beste": "Duhmsdej",
+    "art": "Wörterbuch",
+    "varianten": [
+      {
+        "art": "wie geschrieben",
+        "sprech": "Doomsday",
+        "punkte": -1.946,
+        "erkannt": 0.5,
+        "transkript": "Heute geht es um Domestik."
+      },
+      {
+        "art": "Wörterbuch",
+        "sprech": "Duhmsdej",
+        "punkte": -0.331,
+        "erkannt": 1.0,
+        "transkript": "Heute geht es um Doomsday."
+      },
+      {
+        "art": "Kandidat 1",
+        "sprech": "Duhmsdej",
+        "punkte": -0.36,
+        "erkannt": 1.0,
+        "transkript": "Heute geht es um Doomsday."
+      },
+      {
+        "art": "Kandidat 2",
+        "sprech": "Duumsdäi",
+        "punkte": -2.351,
+        "erkannt": 0.56,
+        "transkript": "Heute geht es um Do-um Style."
+      }
+    ]
+  },
+  "ING": {
+    "beste": "ING",
+    "art": "wie geschrieben",
+    "varianten": [
+      {
+        "art": "wie geschrieben",
+        "sprech": "ING",
+        "punkte": -0.134,
+        "erkannt": 1.0,
+        "transkript": "Heute geht es um ING."
+      },
+      {
+        "art": "Wörterbuch",
+        "sprech": "I-En-Ge",
+        "punkte": -0.159,
+        "erkannt": 1.0,
+        "transkript": "Heute geht es um ING."
       }
     ]
   }
