@@ -1,0 +1,30 @@
+{
+  "version": "1.2.0",
+  "schluessel": "k2-9bb539dfe83a",
+  "chapters": [
+    {
+      "startTime": 0.0,
+      "title": "Begrüßung und Börse"
+    },
+    {
+      "startTime": 288.6,
+      "title": "Chips, Iran und Autos"
+    },
+    {
+      "startTime": 515.1,
+      "title": "Aus Serbien"
+    },
+    {
+      "startTime": 681.2,
+      "title": "Solingen"
+    },
+    {
+      "startTime": 833.6,
+      "title": "Barça und Bundesliga"
+    },
+    {
+      "startTime": 981.9,
+      "title": "Tennis, Technik und Raumfahrt"
+    }
+  ]
+}
