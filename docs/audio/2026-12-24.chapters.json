@@ -1,0 +1,30 @@
+{
+  "version": "1.2.0",
+  "schluessel": "k2-5aab46cd7fd4",
+  "chapters": [
+    {
+      "startTime": 0.0,
+      "title": "Begrüßung und Börse"
+    },
+    {
+      "startTime": 419.9,
+      "title": "Deutschland: Sprit und AfD"
+    },
+    {
+      "startTime": 559.1,
+      "title": "Aus Serbien"
+    },
+    {
+      "startTime": 755.6,
+      "title": "Solingen"
+    },
+    {
+      "startTime": 918.7,
+      "title": "Barça und Bundesliga"
+    },
+    {
+      "startTime": 1047.2,
+      "title": "Raumfahrt, KI und Netz"
+    }
+  ]
+}
