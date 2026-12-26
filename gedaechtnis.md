@@ -138,7 +138,7 @@ Wird nach jeder Folge vom täglichen Auftrag aktualisiert (siehe REDAKTION.md).
 - Feedback zur ersten Folge (03.12.): Aufbau, Struktur und Themen sehr gut, Barça-Stil gut. ABER: zu viel Fakt auf Fakt, schwer zu folgen → erzählen statt aufzählen, weniger Zahlen und Daten, darf dafür länger sein. Sätze nicht abgehackt, gern auch mal länger und fließend. Bundesliga-Vereine nur aus Interesse, kein Fan. Auf Aussprache fremder Namen achten.
 
 ## Bisherige Folgen
-- 26.12.2026 – „Eine Rally zu Weihnachten, das Ende der Waffenruhe und Serbien vor der Wahl“ (Wochenend-Format, 2. Weihnachtstag, ~20 Min.).
+- 26.12.2026 – „Eine Rally zu Weihnachten, das Ende der Waffenruhe und Serbien vor der Wahl“ (Wochenend-Format, 2. Weihnachtstag, ~18 Min.; Barça-Kapitel wurde mit Solingen zusammengelegt, weil <2 Min. → Barça-Kapitel künftig etwas länger).
 - 25.12.2026 – „Trump unterschreibt das Chipgesetz, eine Waffenruhe zu Weihnachten und Anthropic auf Rekordhoch“ (1. Weihnachtstag, ~18 Min.).
 - 24.12.2026 – „Ein doppelter Raketenfang, Anthropics Achterbahn und ein neuer Regierungschef für Serbien“ (Heiligabend, holt Di+Mi nach, ~22 Min.).
 - 23.12.2026 – keine Folge erschienen.
