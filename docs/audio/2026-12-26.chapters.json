@@ -1,0 +1,26 @@
+{
+  "version": "1.2.0",
+  "schluessel": "k2-8bdee7235ec9",
+  "chapters": [
+    {
+      "startTime": 0.0,
+      "title": "Begrüßung und Börsenwoche"
+    },
+    {
+      "startTime": 269.4,
+      "title": "Waffenruhe und Serbien-Wahl"
+    },
+    {
+      "startTime": 474.6,
+      "title": "Solingen zum Jahresende"
+    },
+    {
+      "startTime": 716.5,
+      "title": "Sport nach Weihnachten"
+    },
+    {
+      "startTime": 956.4,
+      "title": "Kino und Zusammenfassung"
+    }
+  ]
+}
