@@ -136,7 +136,7 @@ Wird nach jeder Folge vom täglichen Auftrag aktualisiert (siehe REDAKTION.md).
 - Feedback zur ersten Folge (03.12.): Aufbau, Struktur und Themen sehr gut, Barça-Stil gut. ABER: zu viel Fakt auf Fakt, schwer zu folgen → erzählen statt aufzählen, weniger Zahlen und Daten, darf dafür länger sein. Sätze nicht abgehackt, gern auch mal länger und fließend. Bundesliga-Vereine nur aus Interesse, kein Fan. Auf Aussprache fremder Namen achten.
 
 ## Bisherige Folgen
-- 29.12.2026 – „Amerika greift Kuba an, ein Hauseinsturz in Leverkusen und Barça trainiert wieder“ (Dienstag, ~19 Min.).
+- 29.12.2026 – „Amerika greift Kuba an, ein Hauseinsturz in Leverkusen und Barça trainiert wieder“ (Dienstag, ~18 Min.).
 - 28.12.2026 – „Saičić gewinnt in Serbien, Trump lässt das Chipgesetz durch und ein Neun-Darter für Schindler“ (Montag, ~21 Min.).
 - 27.12.2026 – „Serbien wählt, Haaland trifft am Boxing Day und Jumanji knackt einen Weihnachtsrekord“ (Wochenend-Format, Sonntag, ~17 Min.).
 - 26.12.2026 – „Eine Rally zu Weihnachten, das Ende der Waffenruhe und Serbien vor der Wahl“ (Wochenend-Format, 2. Weihnachtstag, ~18 Min.; Barça-Kapitel wurde mit Solingen zusammengelegt, weil <2 Min. → Barça-Kapitel künftig etwas länger).
