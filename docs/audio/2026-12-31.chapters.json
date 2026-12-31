@@ -1,0 +1,30 @@
+{
+  "version": "1.2.0",
+  "schluessel": "k2-5b4602ff5c93",
+  "chapters": [
+    {
+      "startTime": 0.0,
+      "title": "Begrüßung und Leverkusen"
+    },
+    {
+      "startTime": 122.5,
+      "title": "Kuba und Washington"
+    },
+    {
+      "startTime": 266.4,
+      "title": "Börse zum Jahresende"
+    },
+    {
+      "startTime": 487.1,
+      "title": "Solingen und Serbien"
+    },
+    {
+      "startTime": 675.2,
+      "title": "Barça vor dem Derby"
+    },
+    {
+      "startTime": 803.7,
+      "title": "Darts und Riad"
+    }
+  ]
+}
