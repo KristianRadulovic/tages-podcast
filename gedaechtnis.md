@@ -133,7 +133,7 @@ Wird nach jeder Folge vom täglichen Auftrag aktualisiert (siehe REDAKTION.md).
 - Feedback zur ersten Folge (03.12.): Aufbau, Struktur und Themen sehr gut, Barça-Stil gut. ABER: zu viel Fakt auf Fakt, schwer zu folgen → erzählen statt aufzählen, weniger Zahlen und Daten, darf dafür länger sein. Sätze nicht abgehackt, gern auch mal länger und fließend. Bundesliga-Vereine nur aus Interesse, kein Fan. Auf Aussprache fremder Namen achten.
 
 ## Bisherige Folgen
-- 02.01.2027 – „Neue Angriffe auf Iran, eine schwache Börsenwoche und Barça im Derby“ (Wochenend-Format, Samstag, ~23 Min.).
+- 02.01.2027 – „Neue Angriffe auf Iran, eine schwache Börsenwoche und Barça im Derby“ (Wochenend-Format, Samstag, ~22 Min.).
 - 01.01.2027 – „Ein holpriger Jahresabschluss an der Wall Street, Trumps Iran-Überlegungen und Barça vor dem Derby“ (Neujahr, Freitag, ~21 Min.).
 - 31.12.2026 – „Ein Haftbefehl in Leverkusen, Kubas Dementi und Barça vor dem Derby“ (Silvester, Donnerstag, ~20 Min.).
 - 30.12.2026 – „Kuba vor der UNO, Ermittlungen in Leverkusen und Yamal ist zurück“ (Mittwoch, ~19 Min.).
